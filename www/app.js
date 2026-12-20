@@ -1,4 +1,4 @@
-import { normalizeReviewEntry, scheduleReview, getDueReviews, buildWordTimeline, pickRandomUnread, parseCustomEnglish } from './memory_core.js';
+import { normalizeReviewEntry, scheduleReview, getDueReviews, buildWordTimeline, pickRandomUnread, parseCustomEnglish, buildPostReadPractice } from './memory_core.js';
 import { tokenize, lookup, normalize, recordTap, toggleKnown, selectMeaning, importBook, articlePhrases } from './reader_core.js';
 import { landscape } from './landscape.js';
 
@@ -135,7 +135,7 @@ function stopAudio() {
   window.speechSynthesis?.cancel();
   setPlaying(false);
 }
-function speak(text, done, speed=prefs.speed) {
+function speak(text, done, speed=prefs.speed, localOnly=false) {
   const id = audioId;
   if (isNative) {
     nativeCall('speak',{text, speed})
@@ -149,8 +149,10 @@ function speak(text, done, speed=prefs.speed) {
   }
   const utterance = new SpeechSynthesisUtterance(text);
   const voices = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
-  utterance.voice = voices.find(v => v.localService && v.lang === 'en-US') ||
-    voices.find(v => v.localService) || voices[0] || null;
+  const local = voices.find(v => v.localService && v.lang === 'en-US') ||
+    voices.find(v => v.localService);
+  if (localOnly && !local) return notice('請先安裝裝置的離線英文語音。');
+  utterance.voice = local || voices[0] || null;
   utterance.lang = utterance.voice?.lang || 'en-US';
   utterance.rate = speed;
   utterance.onend = () => { if(id === audioId) done?.(); };
@@ -284,6 +286,7 @@ function rememberTap(text,entry,sentence) {
     ...updated[key], exampleZh:sentence.zh, sourceTitle:current.title, sourceDate:current.date,
     srsStage:old?.srsStage ?? 0, nextReviewAt:old?.nextReviewAt, lastReviewed:old?.lastReviewed
   });
+  updated[key].lastTappedArticle = current.id;
   book = updated;
   return old?.status === 'learning' && old.sourceDate && old.sourceDate !== current.date
     ? String(old.sourceTitle || old.sourceDate) : '';
@@ -466,6 +469,80 @@ all('#difficulty button').forEach((button,i)=>button.onclick = () => {
   renderText();
 });
 
+function setupPractice(article) {
+  const card = $('#practice');
+  let items = buildPostReadPractice(article, book);
+  card.hidden = !items.length;
+  if (!items.length) return;
+  let index = 0;
+  const heading = () => `<h2>🎯 讀完 30 秒小練習<small>（${items.length} 題免打字）</small></h2>`;
+  card.innerHTML = heading() + '<button class="primary">開始練習</button>';
+  card.querySelector('button').onclick = () => {
+    stopAudio();
+    items = buildPostReadPractice(article, book);
+    show();
+    card.scrollIntoView({block:'nearest'});
+  };
+  function advance() {
+    stopAudio();
+    index++;
+    show();
+  }
+  function show() {
+    const item = items[index];
+    if (!item) {
+      card.innerHTML = '<strong>✨ 完成這篇的 30 秒鞏固！</strong><button class="primary">🎲 馬上讀下一篇</button>';
+      card.querySelector('button').onclick = () => {
+        const next = pickRandomUnread(articles, new Set(articles.filter(a => read[a.id]).map(a => a.id)), topicPrefs, current.id);
+        if (next) loadArticle(next.id);
+      };
+      return;
+    }
+    const play = () => { stopAudio(); speak(item.sentenceEn, undefined, 0.9, true); };
+    const original = `<p lang="en">${esc(item.sentenceEn)}</p><p>${esc(item.sentenceZh)}</p>`;
+    const header = heading() + `<progress max="${items.length}" value="${index+1}" aria-label="第 ${index+1} 題"></progress>`;
+    if (item.kind === 'listen') {
+      card.innerHTML = header + '<button class="primary">🔊 先盲聽這一句</button><button class="secondary">揭曉原文與中文</button>';
+      card.querySelector('.primary').onclick = play;
+      card.querySelector('.secondary').onclick = () => {
+        card.innerHTML = header + original + '<div class="practiceRow"><button class="primary">聽懂了 ✓</button><button class="secondary">再聽一次</button></div>';
+        card.querySelector('.primary').onclick = advance;
+        card.querySelector('.secondary').onclick = play;
+      };
+      return;
+    }
+    card.innerHTML = header + `<p>${esc(item.sentenceZh)}</p><p lang="en">${esc(item.masked)}</p>
+      <div class="practiceRow" lang="en">${item.choices.map(c => `<button class="secondary">${esc(c)}</button>`).join('')}</div>
+      <small></small><div class="practiceRow"><button class="audio">🔊 聽原句</button><button class="primary" hidden>下一題 →</button></div>`;
+    card.querySelector('.audio').onclick = play;
+    const next = card.querySelector('.primary');
+    next.onclick = advance;
+    const hint = card.querySelector('small:empty');
+    const pills = card.querySelectorAll('.secondary');
+    let saved = false;
+    pills.forEach((pill,i) => pill.onclick = () => {
+      if (item.choices[i] === item.answer) {
+        pills.forEach(b => b.disabled = true);
+        pill.classList.add('correct');
+        hint.textContent = item.answer + ' · ' + item.answerZh;
+        next.hidden = false;
+        play();
+      } else {
+        pill.classList.add('retry');
+        pill.onanimationend = () => pill.classList.remove('retry');
+        hint.textContent = '提示是「' + item.answerZh + '」，再試一次吧！';
+        if (saved) return;
+        const entry = lookup(item.answer, article.glossary, article.phrases) || book[item.key];
+        rememberTap(item.answer, { ...entry, lemma:item.key, zh:item.answerZh, pos:entry?.pos || 'word' },
+          {en:item.sentenceEn, zh:item.sentenceZh});
+        book = scheduleReview(book, item.key, 'fuzzy');
+        refreshBook();
+        saved = true;
+      }
+    });
+  }
+}
+
 function render(article) {
   observer.disconnect();
   stopAudio();
@@ -483,9 +560,10 @@ function render(article) {
     $('#source').href = /^https:\/\//.test(article.source_url) ? article.source_url : '#';
     $('#source').title = article.source_title;
     $('#like').setAttribute('aria-pressed',!!topicPrefs[article.category]);
-    observer.observe($('#source'));
+    observer.observe($('#like'));
   }
   $('h1').innerHTML = marked(article.title);
+  setupPractice(article);
   renderText();
   reviews();
   $('article').hidden = false;

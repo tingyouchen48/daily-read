@@ -1,6 +1,6 @@
 // Scope the cache by path so other Pages projects on this origin stay independent.
 const prefix = 'daily-read:' + self.registration.scope + ':';
-const version = prefix + 'v2';
+const version = prefix + 'v3';
 const shell = ['./', './index.html', './styles.css', './app.js', './reader_core.js', './memory_core.js',
   './landscape.js', './manifest.webmanifest', './icon.svg', './icons/icon-192.png',
   './icons/icon-512.png', './art/creeper.png', './articles/index.json'];

@@ -90,6 +90,66 @@ export function buildClozeSentence(sentenceEn, targetText) {
   return { masked, answer: match[0], matched: true };
 }
 
+export function buildPostReadPractice(article, book, maxItems = 3) {
+  const lines = (article?.sentences || []).filter(s => s?.en?.trim());
+  if (!lines.length || maxItems < 1) return [];
+  const pool = new Map();
+  const fromArticle = w => w && ((article.id && w.lastTappedArticle === article.id) ||
+    (article.date && w.sourceDate === article.date) || lines.some(s => s.en === w.example));
+  function add(text, entry, rank) {
+    const form = normalize(text);
+    if (!form || pool.has(form) || !entry?.zh) return;
+    const key = normalize(entry.lemma || form);
+    const saved = Object.hasOwn(book || {}, key) && book[key];
+    pool.set(form, {form, key, entry, rank: fromArticle(saved) ? 0 : rank});
+  }
+  for (const [form, p] of Object.entries(article.phrases || {})) add(form, {...p, pos:'phrase'}, 1);
+  for (const [form, w] of Object.entries(article.glossary || {})) {
+    add(form, w, /^(n|v|adj|adv)\b/.test(w?.pos) || form.length >= 5 ? 2 : 3);
+  }
+  // A saved selection may have no dictionary entry in this article.
+  for (const [key, w] of Object.entries(book || {})) {
+    if (fromArticle(w) && lines.some(s => buildClozeSentence(s.en, w.text || key).matched)) {
+      add(w.text || key, w, 0);
+    }
+  }
+  const terms = [...pool.values()].sort((a,b) => a.rank - b.rank);
+  const items = [];
+  for (const term of terms) {
+    if (items.length >= Math.min(2, maxItems)) break;
+    if (items.some(i => i.key === term.key)) continue;
+    const line = lines.find(s => buildClozeSentence(s.en, term.form).matched);
+    if (!line) continue;
+    const {masked, answer} = buildClozeSentence(line.en, term.form);
+    if (buildClozeSentence(masked, answer).matched) continue;
+    const penalty = t => (t.entry.pos === term.entry.pos ? 0 : 10) +
+      (items.some(i => i.choices.some(c => normalize(c) === t.form)) ? 6 : 0) +
+      (masked.toLowerCase().includes(t.form) ? 5 : 0) + Math.abs(t.form.length - answer.length);
+    const others = terms.filter(t => t.key !== term.key && t.entry.zh !== term.entry.zh)
+      .sort((a,b) => penalty(a) - penalty(b));
+    const second = others.find(t => t.key !== others[0].key);
+    if (!second) continue;
+    const option = t => /^[A-Z]/.test(answer) ? t.form[0].toUpperCase() + t.form.slice(1) : t.form;
+    const choices = [answer, option(others[0]), option(second)];
+    // Stable shuffle so the helper stays pure.
+    let seed = 0;
+    for (const c of line.en + answer) seed = (seed * 31 + c.charCodeAt(0)) >>> 0;
+    for (let i = 2; i > 0; i--) {
+      const j = seed % (i + 1);
+      [choices[i], choices[j]] = [choices[j], choices[i]];
+      seed = Math.floor(seed / (i + 1));
+    }
+    items.push({kind:'cloze', sentenceEn:line.en, sentenceZh:line.zh || '', masked,
+      answer, answerZh:term.entry.zh, key:term.key, choices});
+  }
+  const score = s => (items.some(i => i.sentenceEn === s.en) ? -30 : 0) +
+    (/[!?]|\b(hear|see|feel|imagine|suddenly|you)\b/i.test(s.en) ? 5 : 0) -
+    Math.abs(9 - s.en.trim().split(/\s+/).length);
+  const line = lines.sort((a,b) => score(b) - score(a))[0];
+  items.push({kind:'listen', sentenceEn:line.en, sentenceZh:line.zh || '', simpleEn:line.simple_en || line.en});
+  return items.slice(0, maxItems);
+}
+
 /**
  * Return up to maxCards due 'learning' review cards (most overdue first).
  * Stage 0 (Day 1) uses 'recognize' (English sentence -> recall Chinese).

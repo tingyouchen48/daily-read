@@ -309,3 +309,37 @@ test('pasted text escapes tags, reuses the wordbook, and stays separate from top
   assert.match(node('#panel').innerHTML,/archiveItem/);
   assert.doesNotMatch(node('#panel').innerHTML,/How a Pig/);
 });
+
+test('post-read practice saves a miss once, speaks, reveals, then opens another article',()=>{
+  const {context,run,node,speech,storage}=readerUI();
+  const card=node('#practice');
+  const pills=[0,1,2].map(i=>node('choice'+i));
+  card.querySelector=node;
+  card.querySelectorAll=()=>pills;
+  run('setupPractice(article); loadArticle=id=>globalThis.nextId=id');
+  node('button').click();
+  const items=memory.buildPostReadPractice(context.article,{});
+  for(const item of items.slice(0,2)){
+    const wrong=pills[item.choices.findIndex(c=>c!==item.answer)];
+    wrong.click();
+    wrong.click();
+    const saved=JSON.parse(storage.get('daily.words'))[item.key];
+    assert.equal(saved.status,'learning');
+    assert.equal(saved.count,1);
+    assert.equal(Date.parse(saved.nextReviewAt)-Date.parse(saved.lastReviewed),86400000);
+    pills[item.choices.indexOf(item.answer)].click();
+    assert.equal(speech.at(-1).text,item.sentenceEn);
+    node('.primary').click();
+  }
+  assert.ok(!card.innerHTML.includes(items[2].sentenceEn));
+  node('.primary').click();
+  assert.equal(speech.at(-1).speed,0.9);
+  node('.secondary').click();
+  assert.ok(card.innerHTML.includes(items[2].sentenceZh));
+  node('.secondary').click();
+  assert.equal(speech.at(-1).text,items[2].sentenceEn);
+  node('.primary').click();
+  assert.match(card.innerHTML,/完成這篇/);
+  node('button').click();
+  assert.ok(context.nextId && context.nextId!==context.article.id);
+});

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   SRS_DAYS,
   buildClozeSentence,
+  buildPostReadPractice,
   buildWordTimeline,
   getDueReviews,
   normalizeReviewEntry,
@@ -13,6 +14,46 @@ import {
 
 const NOW = Date.parse('2026-12-20T10:00:00.000Z');
 const DAY = 86400_000;
+
+const practiceArticle = {
+  id:'today', date:'2026-12-20',
+  sentences:[
+    {en:'Stay away from the fire.', zh:'離火遠一點。'},
+    {en:'You hear a hiss!', zh:'你聽見嘶嘶聲！', simple_en:'It hisses.'},
+    {en:'The wind shakes the trees.', zh:'風吹得樹木搖晃。'},
+  ],
+  phrases:{'stay away':{zh:'遠離'}},
+  glossary:{fire:{zh:'火'}, hiss:{zh:'嘶嘶聲'}, wind:{zh:'風'}, trees:{lemma:'tree', zh:'樹木'}},
+};
+
+test('practice prioritizes taps in this article and preserves lemma keys', () => {
+  const book = {fire:{sourceDate:'yesterday'}, tree:{lastTappedArticle:'today'}, hiss:{sourceDate:practiceArticle.date}};
+  const items = buildPostReadPractice(practiceArticle, book);
+  assert.deepEqual(items.slice(0,2).map(i => i.key), ['hiss','tree']);
+  assert.equal(items[1].masked,'The wind shakes the ____.');
+  assert.equal(items[1].answerZh,'樹木');
+});
+
+test('practice has two distinct three-way clozes and a listening check', () => {
+  const items = buildPostReadPractice(practiceArticle, {});
+  assert.deepEqual(items.map(i => i.kind), ['cloze','cloze','listen']);
+  assert.equal(items[0].answer,'Stay away');
+  for (const i of items.slice(0,2)) {
+    assert.equal(i.choices.length,3);
+    assert.equal(new Set(i.choices.map(c => c.toLowerCase())).size,3);
+    assert.ok(i.choices.includes(i.answer));
+  }
+  assert.equal(items[2].simpleEn,'It hisses.');
+  assert.equal(items[2].sentenceZh,'你聽見嘶嘶聲！');
+});
+
+test('practice safely scales down for short reads and respects limits', () => {
+  assert.deepEqual(buildPostReadPractice(null), []);
+  assert.deepEqual(buildPostReadPractice({sentences:[]}), []);
+  assert.deepEqual(buildPostReadPractice({sentences:[{en:'Hi!'}]}).map(i=>i.kind), ['listen']);
+  assert.equal(buildPostReadPractice(practiceArticle, {}, 1).length,1);
+  assert.deepEqual(buildPostReadPractice(practiceArticle, {}, 0), []);
+});
 
 test('SRS scheduleReview progresses 1d -> 3d -> 7d -> 14d -> known, and fuzzy resets to 1d', () => {
   let book = {
