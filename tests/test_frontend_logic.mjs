@@ -66,8 +66,8 @@ test('learning phrases travel between articles and keep the new context',()=>{
   assert.equal(book['work out'].status,'learning');
 });
 test('all starter titles, words, stopwords and phrases have an offline lookup',()=>{
-  const seeds=read('index').filter(a=>a.date>='2026-12-07' && a.date<='2026-12-20');
-  assert.equal(seeds.length,14);
+  const seeds=read('index').filter(a=>a.date>='2026-12-05' && a.date<='2026-12-20');
+  assert.equal(seeds.length,16);
   for(const {id} of seeds){
     const a=read(id), matched=new Set();
     let count=0;
@@ -131,6 +131,9 @@ test('service worker preserves the shell, deep links and new reads offline under
   files.delete(originPath(path));
   await request(path);
   online=false;
+  for (const id of ['2026-12-05','2026-12-06']) {
+    assert.equal((await (await request('articles/'+id+'.json')).json()).category,'Challenge');
+  }
   assert.match(await (await request('?article=2026-12-07')).text(),/Daily Read/);
   assert.equal((await (await request(path)).json()).id,'2026-12-07');
   assert.ok((await (await request('articles/index.json')).json()).length>=14);
@@ -142,7 +145,7 @@ test('reader startup, title taps and request timers tolerate older WebViews and 
   const source = readFileSync(new URL('../www/app.js',import.meta.url),'utf8')
     .replace(/^import .*$/gm,'').replace(/^init\(\);$/m,'');
   const storage = {
-    'daily.settings':{size:'constructor',speed:'1',theme:'sepia',tap:1,bilingual:'false',worker:42},
+    'daily.settings':{size:'constructor',speed:'1',theme:'sepia',tap:1,gradualScaffolding:'false',bilingual:'false',worker:42},
     'daily.words':{bad:{status:'learning',lastSeen:42}}
   };
   const el = {setAttribute(){},addEventListener(){},classList:{remove(){}}};
@@ -165,7 +168,7 @@ test('reader startup, title taps and request timers tolerate older WebViews and 
   const run = code=>vm.runInContext(code,context);
   run(source);
   assert.equal(bodySize,'20px');
-  assert.deepEqual({...run('prefs')},{size:'M',speed:0.9,theme:'sepia',tap:true,bilingual:false,worker:'',passcode:''});
+  assert.deepEqual({...run('prefs')},{size:'M',speed:0.9,theme:'sepia',tap:true,gradualScaffolding:true,bilingual:false,worker:'',passcode:''});
   assert.deepEqual(Object.keys(run('book')),[]);
   assert.match(run("icon('constructor')"),/<path d=""/);
   run("current={title:'A title',hook_zh:'Hook',sentences:[{en:'Body'}]}");
@@ -211,7 +214,7 @@ test('simple mode has offline definitions for every starter token and speaks the
   const {context,run,node,speech}=readerUI();
   run('simple=true');
   const missing = new Set();
-  for (const {id} of read('index').filter(a=>a.date>='2026-12-07' && a.date<='2026-12-20')) {
+  for (const {id} of read('index').filter(a=>a.date>='2026-12-05' && a.date<='2026-12-20')) {
     const a=read(id);
     context.sample=a;
     run('current=sample');
@@ -342,4 +345,35 @@ test('post-read practice saves a miss once, speaks, reveals, then opens another 
   assert.match(card.innerHTML,/完成這篇/);
   node('button').click();
   assert.ok(context.nextId && context.nextId!==context.article.id);
+});
+
+test('familiar words offer escaped English after two taps, with recall taking priority',()=>{
+  const {run,node,storage,context}=readerUI();
+  context.getSelection=()=>({isCollapsed:true});
+  run(`article.sentences[0]={en:'If you hear a <hiss>, move away.',zh:'走開',simple_en:'Move <away>.'};
+    const term={textContent:'hiss',classList:{add(){}},closest:q=>q==='.term'?term:{dataset:{sentence:0}}};
+    const tapWord=()=>wordTap({target:term});
+    tapWord(); tapWord()`);
+  const html=()=>node('#panel').innerHTML;
+  assert.doesNotMatch(html(),/englishHint/);
+  run('tapWord()');
+  assert.match(html(),/englishHint.*Move &lt;away&gt;/);
+  assert.match(html(),/id="definition" hidden/);
+  assert.match(html(),/核心主幹/);
+  assert.doesNotMatch(html(),/<hiss>/);
+  node('#guessShow').click();
+  assert.equal(node('#definition').hidden,false);
+  assert.equal(node('#articleTaps').textContent,'本篇查詞 3 次');
+  assert.deepEqual(JSON.parse(storage.get('daily.articleTaps')),{'2026-12-20':3});
+  run('read[current.id]=true; archive()');
+  assert.match(html(),/✓ Read · 查詞 3 次/);
+  assert.match(html(),/真實攻略挑戰/);
+  run("change('gradualScaffolding',false); tapWord()");
+  assert.doesNotMatch(html(),/englishHint/);
+  run("prefs.gradualScaffolding=true; current={...article,id:'2026-12-19',date:'2026-12-19'}; tapWord()");
+  assert.match(html(),/還記得嗎/);
+  assert.doesNotMatch(html(),/englishHint/);
+  assert.equal(node('#articleTaps').textContent,'本篇查詞 1 次');
+  storage.set('daily.articleTaps','{"bad":4,"2026-12-18":-1,"2026-12-19":"5","2026-12-20":3}');
+  assert.deepEqual({...run('loadArticleTaps()')},{'2026-12-20':3});
 });

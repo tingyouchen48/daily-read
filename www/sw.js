@@ -1,6 +1,7 @@
 // Scope the cache by path so other Pages projects on this origin stay independent.
 const prefix = 'daily-read:' + self.registration.scope + ':';
-const version = prefix + 'v3';
+// Earlier builds already used the bare v3 key. Keep their cache separate during install.
+const version = prefix + 'graduation:v3';
 const shell = ['./', './index.html', './styles.css', './app.js', './reader_core.js', './memory_core.js',
   './landscape.js', './manifest.webmanifest', './icon.svg', './icons/icon-192.png',
   './icons/icon-512.png', './art/creeper.png', './articles/index.json'];
@@ -9,7 +10,9 @@ self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(version);
   await cache.addAll(shell.map(path => new Request(path,{cache:'reload'})));
   const index = await (await cache.match('./articles/index.json')).json();
-  await Promise.allSettled(index.slice(0,14).map(a=>cache.add('./articles/'+a.id+'.json')));
+  const challenges = index.filter(a=>a.category==='Challenge').slice(0,2);
+  const offline = new Set([...index.slice(0,14), ...challenges]);
+  await Promise.allSettled([...offline].map(a=>cache.add('./articles/'+a.id+'.json')));
   await self.skipWaiting();
 })()));
 self.addEventListener('activate', event => event.waitUntil((async () => {

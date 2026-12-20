@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   SRS_DAYS,
+  analyzeSentenceSkeleton,
   buildClozeSentence,
   buildPostReadPractice,
   buildWordTimeline,
@@ -10,6 +11,7 @@ import {
   parseCustomEnglish,
   pickRandomUnread,
   scheduleReview,
+  shouldShowEnglishFirst,
 } from '../www/memory_core.js';
 
 const NOW = Date.parse('2026-12-20T10:00:00.000Z');
@@ -138,4 +140,19 @@ test('normalizeReviewEntry safely handles missing timestamps', () => {
   const e = normalizeReviewEntry({ text: 'test' }, NOW);
   assert.equal(e.srsStage, 0);
   assert.ok(Date.parse(e.nextReviewAt) > NOW);
+});
+
+test('analyzeSentenceSkeleton splits long sentences into labeled core and modifier chunks', () => {
+  const chunks = analyzeSentenceSkeleton('When VRAM fills up, the GPU falls back to system memory, which causes sudden frame drops.');
+  assert.equal(chunks.length, 3);
+  assert.equal(chunks[0].role, 'condition');
+  assert.equal(chunks[1].role, 'core');
+  assert.equal(chunks[2].role, 'modifier');
+});
+
+test('shouldShowEnglishFirst enables gradual scaffolding only for familiar words', () => {
+  assert.equal(shouldShowEnglishFirst({ count: 1, srsStage: 0 }, true), false);
+  assert.equal(shouldShowEnglishFirst({ count: 2, srsStage: 0 }, true), true);
+  assert.equal(shouldShowEnglishFirst({ count: 1, srsStage: 1 }, true), true);
+  assert.equal(shouldShowEnglishFirst({ count: 5, srsStage: 2 }, false), false);
 });

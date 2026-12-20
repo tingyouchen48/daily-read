@@ -37,7 +37,7 @@ main,.top { width:min(100% - 40px, 700px); margin:auto }
 main { padding-bottom:calc(124px + var(--bottom)) }
 .cover { aspect-ratio:2.42; border-radius:18px; overflow:hidden; background:var(--surface) }
 .cover img { display:block; width:100%; height:100%; object-fit:cover }
-.meta { font-size:13px; color:var(--muted); gap:11px; margin:20px 0 11px; font-weight:500 }
+.meta { flex-wrap:wrap; font-size:13px; color:var(--muted); gap:11px; margin:20px 0 11px; font-weight:500 }
 .pill { color:var(--accent); background:var(--chip); font-size:12px; padding:4px 10px; gap:6px; border-radius:30px; font-weight:650; width:fit-content }
 .pill svg { width:16px; height:16px }
 .meta i { border-radius:50%; background:currentColor; opacity:.62; width:3px; height:3px }
@@ -99,7 +99,7 @@ h3,fieldset>legend { font-size:14px; color:var(--muted); padding:0; margin:0 0 9
 .primary { border-radius:12px }
 .toggle,.archiveItem,.entry { border-bottom:1px solid var(--rule); width:100%; text-align:left; padding:15px 0; border-radius:0 }
 .toggle { font-weight:500 }
-.toggle:after { content:""; border:3px solid var(--border); border-radius:16px; width:37px; height:20px; background:radial-gradient(circle at 10px,var(--ink) 9px,transparent 10px) var(--border) }
+.toggle:after { flex-shrink:0; content:""; border:3px solid var(--border); border-radius:16px; width:37px; height:20px; background:radial-gradient(circle at 10px,var(--ink) 9px,transparent 10px) var(--border) }
 .toggle[aria-checked=true]:after { background:radial-gradient(circle at 27px,var(--on) 9px,transparent 10px) var(--accent); border-color:var(--accent) }
 fieldset { border:none; padding:0; margin:0 0 19px; min-width:0 }
 details { margin-top:20px }
@@ -169,6 +169,12 @@ textarea { width:100%; resize:vertical; padding:14px; color:var(--ink); backgrou
 .timeline p { border-left:2px solid var(--accent); padding-left:12px; margin-top:16px }
 .timeline small { display:block }
 #guess { padding:12px 0 }
+#articleTaps { background:var(--soft); border-radius:16px; padding:4px 9px; font-size:12px }
+.skeleton { display:flex; flex-wrap:wrap; gap:6px; margin:12px 0 }
+.chunk,.englishHint { padding:9px 12px; border-radius:12px; background:var(--soft); line-height:1.5; overflow-wrap:anywhere }
+.chunk span { display:block; font-size:11px; color:var(--muted) }
+.chunk.core { background:var(--chip); font-weight:600 }
+.chunk.core span { color:var(--accent) }
 #slow { font-size:14px }
 @media (max-width:365px) {
   #review { padding-inline:9px }

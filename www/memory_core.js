@@ -257,3 +257,74 @@ export function parseCustomEnglish(rawText) {
   }
   return sentences;
 }
+
+const CLAUSE_HEADS = [
+  { re: /^(if|when|while|unless|until|before|after|once|whenever)\b/i, role: 'condition', label: '條件／時間' },
+  { re: /^(because|since|so that|in order to)\b/i, role: 'reason', label: '原因／目的' },
+  { re: /^(but|however|although|though|yet|instead|even though)\b/i, role: 'contrast', label: '轉折／對比' },
+  { re: /^(which|who|that|where|whose)\b/i, role: 'modifier', label: '補充子句' },
+  { re: /^(and|so|then|or)\b/i, role: 'connector', label: '接續' },
+];
+
+/**
+ * Break an English sentence into clean visual skeleton chunks (core vs condition/contrast/modifier/prep)
+ * so learners can immediately see who-did-what in longer 15-30 word real-world sentences.
+ */
+export function analyzeSentenceSkeleton(sentenceEn) {
+  const raw = String(sentenceEn || '').trim();
+  if (!raw) return [];
+  // First split on commas/semicolons/em-dashes while preserving punctuation on the preceding chunk,
+  // then split overly long chunks before clear clause/preposition markers.
+  const rough = raw
+    .split(/(?<=[,;—:])\s+/)
+    .map(s => s.trim())
+    .filter(Boolean);
+
+  const pieces = [];
+  for (const part of rough) {
+    const words = part.split(/\s+/);
+    if (words.length >= 11) {
+      const sub = part
+        .split(/\s+(?=(?:because|although|though|while|unless|until|which|where|without|instead of|in order to)\b)/i)
+        .map(s => s.trim())
+        .filter(Boolean);
+      pieces.push(...sub);
+    } else {
+      pieces.push(part);
+    }
+  }
+
+  let hasCore = false;
+  const chunks = pieces.map((text, idx) => {
+    for (const rule of CLAUSE_HEADS) {
+      if (rule.re.test(text)) {
+        return { text, role: rule.role, label: rule.label };
+      }
+    }
+    if (/^(in|on|at|with|from|for|by|during|under|over|between|through)\b/i.test(text) && pieces.length > 1) {
+      return { text, role: 'prep', label: '背景／細節' };
+    }
+    if (!hasCore) {
+      hasCore = true;
+      return { text, role: 'core', label: '核心主幹' };
+    }
+    return { text, role: idx === 0 ? 'core' : 'modifier', label: idx === 0 ? '核心主幹' : '補充說明' };
+  });
+
+  if (!hasCore && chunks.length) {
+    const coreIdx = chunks.length > 1 ? 1 : 0;
+    chunks[coreIdx] = { ...chunks[coreIdx], role: 'core', label: '核心主幹' };
+  }
+  return chunks;
+}
+
+/**
+ * Gradual scaffolding removal: once a word has been seen >= 2 times (or reached SRS stage >= 1)
+ * and the user has gradual scaffolding enabled, show a Simple English hint first before Chinese.
+ */
+export function shouldShowEnglishFirst(entry, enabled = true) {
+  if (!enabled || !entry) return false;
+  const count = Number(entry.count || 0);
+  const stage = Number(entry.srsStage || 0);
+  return count >= 2 || stage >= 1;
+}

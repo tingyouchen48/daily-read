@@ -125,5 +125,27 @@
     "category": "Gaming",
     "word_count": 100,
     "reading_seconds": 50
+  },
+  {
+    "id": "2026-12-06",
+    "date": "2026-12-06",
+    "title": "Patch 2.4 Notes: Fixing Stutter on 8GB GPUs",
+    "hook_zh": "模擬更新公告｜進城就卡一下？用同一段路測試貼圖設定。",
+    "category": "Challenge",
+    "word_count": 123,
+    "reading_seconds": 62,
+    "difficulty": "real",
+    "original_ratio": 100
+  },
+  {
+    "id": "2026-12-05",
+    "date": "2026-12-05",
+    "title": "Why a Shader Cache Can Reduce Hitching in Open-World Games",
+    "hook_zh": "第一次過橋會頓，第二次卻很順？試試這個 Steam 遊戲排查方法。",
+    "category": "Challenge",
+    "word_count": 122,
+    "reading_seconds": 61,
+    "difficulty": "real",
+    "original_ratio": 100
   }
 ]

@@ -1,4 +1,4 @@
-import { normalizeReviewEntry, scheduleReview, getDueReviews, buildWordTimeline, pickRandomUnread, parseCustomEnglish, buildPostReadPractice } from './memory_core.js';
+import { analyzeSentenceSkeleton, shouldShowEnglishFirst, normalizeReviewEntry, scheduleReview, getDueReviews, buildWordTimeline, pickRandomUnread, parseCustomEnglish, buildPostReadPractice } from './memory_core.js';
 import { tokenize, lookup, normalize, recordTap, toggleKnown, selectMeaning, importBook, articlePhrases } from './reader_core.js';
 import { landscape } from './landscape.js';
 
@@ -17,6 +17,7 @@ const paths = {
   clock:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M12 6v6l4 2',
   touch:'M8 10a6 6 0 1 1 10 0M10 15V7a2 2 0 0 1 4 0v5l4 1q3 1 2 5l-1 4h-8l-6-7q-1-3 2-2z',
   speak:'M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q6 7 0 14',
+  Challenge:'M5 21V3m0 1h14l-4 5 4 5H5',
   Gaming:'M7 6h10q3 0 4 6l1 6q-1 4-6-1H8q-5 5-6 1l1-6q1-6 4-6zM6 11.5h4M8 9.5v4M15 12.5h.2M17 10.5h.2',
   AI:'M11 3q0 8 9 9-9 1-9 10-1-9-9-10 8-1 9-9zM19 2v5m-2.5-2.5h5',
   Hardware:'M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3',
@@ -55,6 +56,7 @@ function loadSettings() {
     size: Object.keys(sizes).includes(saved.size) ? saved.size : 'M',
     speed: speeds.includes(saved.speed) ? saved.speed : 0.9,
     tap: typeof saved.tap === 'boolean' ? saved.tap : true,
+    gradualScaffolding: saved.gradualScaffolding !== false,
     bilingual: saved.bilingual === true,
     worker,
     passcode: worker && typeof saved.passcode === 'string' ? saved.passcode : ''
@@ -66,12 +68,28 @@ try { book = importBook(get('words',{})); }
 catch { book = {}; }
 const savedRead = get('read',{});
 const read = typeof savedRead === 'object' && !Array.isArray(savedRead) ? savedRead : {};
+function loadArticleTaps() {
+  const saved = get('articleTaps', {});
+  const counts = Object.create(null);
+  if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
+    for (const [id, n] of Object.entries(saved)) {
+      if (/^\d{4}-\d\d-\d\d$/.test(id) && Number.isSafeInteger(n) && n >= 0) counts[id] = n;
+    }
+  }
+  return counts;
+}
+const articleTaps = loadArticleTaps();
+function updateTapBadge() {
+  const badge = $('#articleTaps');
+  if (badge && current) badge.textContent = `本篇查詞 ${articleTaps[current.id] ?? 0} 次`;
+}
 let articles = [], current, requestId = 0, remote = '', listening = false;
 const isNative = window.Capacitor?.isNativePlatform?.();
 const nativeCall = (method, options={}) => window.Capacitor.nativePromise('Reader', method, options);
 const dateLabel = id => new Date(id + 'T12:00:00').toLocaleDateString('en-US',
   {year:'numeric',month:'short',day:'numeric'});
-const pill = a => `<span class="pill">${icon(a.category)} ${esc(a.category)}</span>`;
+const categoryLabel = category => category === 'Challenge' ? '真實攻略挑戰' : esc(category);
+const pill = a => `<span class="pill">${icon(a.category)} ${categoryLabel(a.category)}</span>`;
 const markNav = id => all('nav button').forEach(b => {
   if (b.id === id) b.setAttribute('aria-current','page');
   else b.removeAttribute('aria-current');
@@ -297,27 +315,38 @@ function refreshBook() {
   reviews();
   all('.term').forEach(el => el.classList.toggle('learning', book[el.dataset.key]?.status === 'learning'));
 }
+function skeletonHtml(en) {
+  const chunks = analyzeSentenceSkeleton(en);
+  if (chunks.length < 2) return '';
+  return `<div class="skeleton" aria-label="拆解句子骨架">${chunks.map(chunk =>
+    `<div class="chunk${chunk.role === 'core' ? ' core' : ''}"><span lang="zh-Hant">${esc(chunk.label)}</span>${esc(chunk.text)}</div>`
+  ).join('')}</div>`;
+}
+
 function translated(text, entry, sentence, target) {
   const key = normalize(entry.lemma || text);
   const saveable = entry.pos !== 'sentence' && entry.pos !== 'selection';
+  const englishFirst = saveable && shouldShowEnglishFirst(book[key], prefs.gradualScaffolding);
   const prior = saveable ? rememberTap(text,entry,sentence) : '';
+  const hint = prior ? `你在《${esc(prior)}》查過這個詞，還記得嗎？`
+    : englishFirst ? `<div class="englishHint" lang="en">${esc(sentence.simple_en || sentence.en)}</div>` : '';
   if (saveable) refreshBook();
   target?.classList.add('selected');
   show(text, `<div class="row">
     <div class="lemma">${esc(entry.lemma)} ${entry.lemma?' · ':''}${esc(entry.pos)}</div>
     <button class="circle" id="speak" aria-label="Pronounce">${icon('speak')}</button></div>
     <button id="slow" aria-label="慢速重播整句">${icon('speak')} 0.75×</button>
-    ${prior ? `<div id="guess">你在《${esc(prior)}》查過這個詞，還記得嗎？<button class="secondary" id="guessShow">顯示中文</button></div>` : ''}
-    <div id="definition" ${prior?'hidden':''}>
+    ${hint ? `<div id="guess">${hint}<button class="secondary" id="guessShow">顯示中文</button></div>` : ''}
+    <div id="definition" ${hint?'hidden':''}>
     <p class="meaning" lang="zh-Hant">${esc(entry.zh)}</p>
     ${entry.note?`<p class="fine" lang="zh-Hant">${esc(entry.note)}</p>`:''}
-    <div class="explain" hidden><p lang="zh-Hant">${esc(sentence.zh)}</p>
+    <div class="explain" hidden>${skeletonHtml(sentence.en)}<p lang="zh-Hant">${esc(sentence.zh)}</p>
     <small>Simpler English</small><p>${esc(sentence.simple_en)}</p></div>
     <div class="pair" lang="zh-Hant">
     <button class="secondary" id="explain" aria-expanded="false">看整句解析</button>
     ${saveable?'<button class="primary" id="known"></button>':''}</div></div>`);
   $('#slow').onclick = () => { stopAudio(); speak(sentence.en,null,0.75); };
-  if (prior) $('#guessShow').onclick = () => {
+  if (hint) $('#guessShow').onclick = () => {
     $('#guess').hidden = true;
     $('#definition').hidden = false;
   };
@@ -351,7 +380,13 @@ function wordTap(e) {
     $('#slow').onclick = () => { stopAudio(); speak(s.en,null,0.75); };
     return pronounce(el.textContent);
   }
-  if (result) translated(result.text,result.entry,s,el);
+  if (!result) return;
+  if (current.id !== 'paste') {
+    articleTaps[current.id] = Math.min(Number.MAX_SAFE_INTEGER, (articleTaps[current.id] ?? 0) + 1);
+    save('articleTaps', articleTaps);
+    updateTapBadge();
+  }
+  translated(result.text,result.entry,s,el);
 }
 $('article').onclick = wordTap;
 $('article').onkeydown = e => {
@@ -550,10 +585,14 @@ function render(article) {
   current = {...article,phrases:articlePhrases(article.phrases,book)};
   if (article.id === articles[0]?.id) todayArticle = article;
   document.title = current.title + ' · Daily Read';
-  for (const selector of ['.cover','.meta','#difficulty','#like','#source']) $(selector).hidden = pasted;
+  for (const selector of ['.cover','.meta','#difficulty','#like','#source','#articleTaps']) {
+    const node = $(selector);
+    if (node) node.hidden = pasted;
+  }
   if (!pasted) {
+    updateTapBadge();
     $('#cover').src = article.cover === 'creeper' ? './art/creeper.png' : landscape(article);
-    $('#category').innerHTML = icon(article.category)+' '+esc(article.category);
+    $('#category').innerHTML = icon(article.category)+' '+categoryLabel(article.category);
     $('time').textContent = dateLabel(article.date);
     $('time').dateTime = article.date;
     $('#duration').innerHTML = icon('clock')+'~'+Number(article.reading_seconds)+'s';
@@ -572,7 +611,7 @@ function render(article) {
   window.scrollTo(0,0);
 }
 
-const categories = ['全部','Gaming','AI','Hardware','Tech'];
+const categories = ['全部','Challenge','Gaming','AI','Hardware','Tech'];
 let topicPrefs = {};
 try {
   const saved = JSON.parse(localStorage.getItem('topicPrefs'));
@@ -603,11 +642,11 @@ $('#paste').onclick = () => {
 function archive(filter='全部') {
   const list = articles.filter(a=>filter==='全部' || a.category===filter);
   show('Archive',`<div id="categories" class="line">${categories.map(c=>
-    `<button data-category="${c}" aria-pressed="${filter===c}">${c}</button>`).join('')}</div>
+    `<button data-category="${c}" aria-pressed="${filter===c}">${c === 'Challenge' ? '真實挑戰' : c}</button>`).join('')}</div>
     <button id="random" class="secondary" ${list.length?'':'disabled'}>🎲 隨機來一篇</button>`+
     list.map(a=>`<button class="row archiveItem ${a.id===current?.id?'current':''}" data-id="${esc(a.id)}">
     <span><span class="line">${pill(a)}<small>${dateLabel(a.date)} · ~${Number(a.reading_seconds)}s</small>
-    <small>${read[a.id]?'✓ Read':'Unread'}</small></span>
+    <small>${read[a.id] ? `✓ Read · 查詞 ${articleTaps[a.id] ?? 0} 次` : 'Unread'}</small></span>
     <strong>${esc(a.title)}</strong></span>${icon('next')}</button>`).join(''),'archive');
   panel.onclick = e => {
     const b = e.target.closest('button');
@@ -719,6 +758,7 @@ function settings(appearance=false) {
     (appearance?`<p id="sample">${esc(current?.sentences[0].en || 'Daily Read')}</p>`:
     choices('Speech speed','speed',speeds.map(n=>[n,n===1?'1.0×':n+'×']))+
     `<button class="toggle row" role="switch" data-toggle="tap" aria-checked="${prefs.tap}">Tap to translate</button>
+     <button class="toggle row" role="switch" data-toggle="gradualScaffolding" aria-checked="${prefs.gradualScaffolding}">漸進撤中文（熟詞先給簡單英文提示）</button>
      <button class="toggle row" role="switch" data-toggle="bilingual" aria-checked="${prefs.bilingual}">全篇中英對照</button>
      <details><summary>選取翻譯 · Worker v2（選填）</summary>
      <p class="fine">留空時完全離線。設定後，按下「翻譯選取內容」時會把查不到的選取文字及通行碼送往此網址。通行碼以明文保存在本機。</p>

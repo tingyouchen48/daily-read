@@ -29,7 +29,7 @@ worst:bad children:child men:man women:woman people:person mice:mouse feet:foot
 teeth:tooth leaves:leave lying:lie dying:die uses:use using:use used:use hidden:hide
 """.split())
 TOKEN = re.compile(r"[a-zA-Z0-9]+(?:['’-][a-zA-Z0-9]+)*")
-CATEGORIES = ("Gaming", "Hardware", "AI", "Tech")
+CATEGORIES = ("Gaming", "Hardware", "AI", "Tech", "Challenge")
 
 
 def words(text):
@@ -85,9 +85,13 @@ def resolve(word, glossary):
     return next((glossary[k] for k in [word, *candidates(word)] if k in glossary), None)
 
 
-def analyze_article(article_dict):
+def analyze_article(article_dict, mode=None):
     a = article_dict if isinstance(article_dict, dict) else {}
+    challenge = mode == "challenge" or (mode is None and a.get("category") == "Challenge")
+    max_words, max_oov = (165, 0.22) if challenge else (145, 0.15)
     errors = []
+    if mode == "standard" and a.get("category") == "Challenge":
+        errors.append("Challenge requires challenge mode")
     def filled(obj, fields):
         return isinstance(obj, dict) and all(isinstance(obj.get(k), str) and
                                              obj[k].strip() for k in fields.split())
@@ -117,8 +121,8 @@ def analyze_article(article_dict):
 
     tokens = words(" ".join(s["en"] for s in sentences))
     count = len(tokens)
-    if not 75 <= count <= 145 or a.get("word_count") != count:
-        errors.append(f"Actual word count {count} must match metadata and be 75..145")
+    if not 75 <= count <= max_words or a.get("word_count") != count:
+        errors.append(f"Actual word count {count} must match metadata and be 75..{max_words}")
     if type(a.get("reading_seconds")) is not int or a["reading_seconds"] < 1:
         errors.append("Invalid reading_seconds")
 
@@ -130,7 +134,7 @@ def analyze_article(article_dict):
                 for k, v in mapping.items()):
             errors.append("Invalid " + key)
     glossary = a.get("glossary") if isinstance(a.get("glossary"), dict) else {}
-    required = set(tokens) - STOP
+    required = set(tokens) if challenge else set(tokens) - STOP
     if isinstance(a.get("title"), str):
         required.update(words(a["title"]))
     missing = sorted(w for w in required if not filled(resolve(w, glossary), "lemma zh pos"))
@@ -138,8 +142,8 @@ def analyze_article(article_dict):
         errors.append("Missing glosses: " + ", ".join(missing))
     unknown = [w for w in tokens if not is_familiar(w)]
     ratio = len(unknown) / max(1, count)
-    if ratio > 0.15:
-        errors.append(f"OOV {ratio:.1%} exceeds 15%: " + ", ".join(sorted(set(unknown))))
+    if ratio > max_oov:
+        errors.append(f"OOV {ratio:.1%} exceeds {max_oov:.0%}: " + ", ".join(sorted(set(unknown))))
     return dict(ok=not errors, errors=errors, word_count=count, oov_ratio=ratio,
                 oov_words=sorted(set(unknown)), missing_glossary=missing,
                 coverage=1 - len(missing) / max(1, len(required)))

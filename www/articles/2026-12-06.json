@@ -1,0 +1,674 @@
+{
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "title": "Patch 2.4 Notes: Fixing Stutter on 8GB GPUs",
+  "hook_zh": "模擬更新公告｜進城就卡一下？用同一段路測試貼圖設定。",
+  "category": "Challenge",
+  "difficulty": "real",
+  "original_ratio": 100,
+  "source_title": "Technical background · Unreal Engine Texture Streaming Overview",
+  "source_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/texture-streaming-overview-for-unreal-engine",
+  "sentences": [
+    {
+      "en": "We fixed an issue that caused a brief pause when players rode through the east gate with texture quality set to High.",
+      "zh": "我們修正了貼圖品質設為「高」時，玩家騎馬穿過東門會短暫卡頓的問題。",
+      "simple_en": "The game used to stop briefly at the east gate on High."
+    },
+    {
+      "en": "The game now loads smaller versions of distant shop signs first, which leaves more room in video memory for nearby buildings.",
+      "zh": "遊戲現在會先載入遠處商店招牌的低解析度版本，讓顯示記憶體有更多空間留給附近的建築。",
+      "simple_en": "Faraway signs use less memory, so nearby buildings can use more."
+    },
+    {
+      "en": "On cards with 8GB of VRAM, some signs may look soft for a second as you turn the corner.",
+      "zh": "使用配備 8GB 顯示記憶體的顯示卡時，轉彎時有些招牌可能會模糊一秒鐘。",
+      "simple_en": "Some signs may look blurry for a moment on an 8GB card."
+    },
+    {
+      "en": "If you still notice a drop in frame rate, load a save outside the gate and ride to the market twice.",
+      "zh": "如果你仍發現幀率下降，請讀取城門外的存檔，再騎到市場，重複兩次。",
+      "simple_en": "If the game slows down, try the same ride twice."
+    },
+    {
+      "en": "Lower texture quality by one step, then repeat the same route at the same speed without changing your resolution.",
+      "zh": "把貼圖品質調低一級，接著維持原本的解析度，再以相同速度走一次相同路線。",
+      "simple_en": "Turn textures down one level and ride the same way again."
+    },
+    {
+      "en": "If the pause persists, please include your graphics driver version and a screenshot of the frame time graph in your report.",
+      "zh": "如果卡頓持續發生，請在回報時附上顯示卡驅動程式版本和每幀耗時圖的截圖。",
+      "simple_en": "Still seeing a pause? Send us your driver version and a picture of the graph."
+    }
+  ],
+  "phrases": {
+    "set to high": {
+      "zh": "設為高",
+      "note": "用 set to 接設定值，這裡描述貼圖品質。"
+    },
+    "video memory": {
+      "zh": "顯示記憶體",
+      "note": "顯示卡用來存放貼圖等資料的記憶體，也稱 VRAM。"
+    },
+    "frame rate": {
+      "zh": "幀率",
+      "note": "每秒顯示的畫面數，常以 FPS 表示。"
+    },
+    "by one step": {
+      "zh": "一個級距",
+      "note": "by 後面的數量表示調整幅度。"
+    },
+    "frame time graph": {
+      "zh": "每幀耗時圖",
+      "note": "圖上的尖峰代表某一幀花了較長的時間。"
+    }
+  },
+  "word_count": 123,
+  "reading_seconds": 62,
+  "glossary": {
+    "2": {
+      "lemma": "2",
+      "zh": "二",
+      "pos": "num."
+    },
+    "4": {
+      "lemma": "4",
+      "zh": "四",
+      "pos": "num."
+    },
+    "8gb": {
+      "lemma": "8gb",
+      "zh": "8 GB 的顯示記憶體容量",
+      "pos": "num."
+    },
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "art."
+    },
+    "again": {
+      "lemma": "again",
+      "zh": "再次",
+      "pos": "adv."
+    },
+    "an": {
+      "lemma": "an",
+      "zh": "一個",
+      "pos": "art."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和、並且",
+      "pos": "conj."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "當…時",
+      "pos": "conj."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在、以",
+      "pos": "prep."
+    },
+    "blurry": {
+      "lemma": "blurry",
+      "zh": "模糊的",
+      "pos": "adj."
+    },
+    "brief": {
+      "lemma": "brief",
+      "zh": "短暫的",
+      "pos": "adj."
+    },
+    "briefly": {
+      "lemma": "briefly",
+      "zh": "短暫地",
+      "pos": "adv."
+    },
+    "buildings": {
+      "lemma": "building",
+      "zh": "建築物",
+      "pos": "n."
+    },
+    "by": {
+      "lemma": "by",
+      "zh": "以…的幅度",
+      "pos": "prep."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "能夠",
+      "pos": "aux."
+    },
+    "card": {
+      "lemma": "card",
+      "zh": "顯示卡",
+      "pos": "n."
+    },
+    "cards": {
+      "lemma": "card",
+      "zh": "顯示卡",
+      "pos": "n."
+    },
+    "caused": {
+      "lemma": "cause",
+      "zh": "導致",
+      "pos": "v."
+    },
+    "changing": {
+      "lemma": "change",
+      "zh": "更改",
+      "pos": "v."
+    },
+    "corner": {
+      "lemma": "corner",
+      "zh": "轉角",
+      "pos": "n."
+    },
+    "distant": {
+      "lemma": "distant",
+      "zh": "遠處的",
+      "pos": "adj."
+    },
+    "down": {
+      "lemma": "down",
+      "zh": "往下",
+      "pos": "adv."
+    },
+    "driver": {
+      "lemma": "driver",
+      "zh": "驅動程式",
+      "pos": "n."
+    },
+    "drop": {
+      "lemma": "drop",
+      "zh": "下降",
+      "pos": "n."
+    },
+    "east": {
+      "lemma": "east",
+      "zh": "東邊的",
+      "pos": "adj."
+    },
+    "faraway": {
+      "lemma": "faraway",
+      "zh": "遙遠的",
+      "pos": "adj."
+    },
+    "first": {
+      "lemma": "first",
+      "zh": "首先",
+      "pos": "adv."
+    },
+    "fixed": {
+      "lemma": "fix",
+      "zh": "修正",
+      "pos": "v."
+    },
+    "fixing": {
+      "lemma": "fix",
+      "zh": "修正",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了、持續",
+      "pos": "prep."
+    },
+    "frame": {
+      "lemma": "frame",
+      "zh": "一幀畫面",
+      "pos": "n."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "gate": {
+      "lemma": "gate",
+      "zh": "城門",
+      "pos": "n."
+    },
+    "gpus": {
+      "lemma": "gpu",
+      "zh": "圖形處理器",
+      "pos": "n."
+    },
+    "graph": {
+      "lemma": "graph",
+      "zh": "圖表",
+      "pos": "n."
+    },
+    "graphics": {
+      "lemma": "graphics",
+      "zh": "圖形",
+      "pos": "n."
+    },
+    "high": {
+      "lemma": "high",
+      "zh": "高的",
+      "pos": "adj."
+    },
+    "if": {
+      "lemma": "if",
+      "zh": "如果",
+      "pos": "conj."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在…裡",
+      "pos": "prep."
+    },
+    "include": {
+      "lemma": "include",
+      "zh": "附上",
+      "pos": "v."
+    },
+    "issue": {
+      "lemma": "issue",
+      "zh": "問題",
+      "pos": "n."
+    },
+    "leaves": {
+      "lemma": "leave",
+      "zh": "留下",
+      "pos": "v."
+    },
+    "less": {
+      "lemma": "less",
+      "zh": "更少的",
+      "pos": "adj."
+    },
+    "level": {
+      "lemma": "level",
+      "zh": "等級",
+      "pos": "n."
+    },
+    "load": {
+      "lemma": "load",
+      "zh": "讀取",
+      "pos": "v."
+    },
+    "loads": {
+      "lemma": "load",
+      "zh": "載入",
+      "pos": "v."
+    },
+    "look": {
+      "lemma": "look",
+      "zh": "看起來",
+      "pos": "v."
+    },
+    "lower": {
+      "lemma": "lower",
+      "zh": "降低",
+      "pos": "v."
+    },
+    "market": {
+      "lemma": "market",
+      "zh": "市場",
+      "pos": "n."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "memory": {
+      "lemma": "memory",
+      "zh": "記憶體",
+      "pos": "n."
+    },
+    "moment": {
+      "lemma": "moment",
+      "zh": "片刻",
+      "pos": "n."
+    },
+    "more": {
+      "lemma": "more",
+      "zh": "更多的",
+      "pos": "adj."
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "zh": "附近的",
+      "pos": "adj."
+    },
+    "notes": {
+      "lemma": "note",
+      "zh": "說明",
+      "pos": "n."
+    },
+    "notice": {
+      "lemma": "notice",
+      "zh": "注意到",
+      "pos": "v."
+    },
+    "now": {
+      "lemma": "now",
+      "zh": "現在",
+      "pos": "adv."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "…的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在…上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "outside": {
+      "lemma": "outside",
+      "zh": "在…外",
+      "pos": "prep."
+    },
+    "patch": {
+      "lemma": "patch",
+      "zh": "更新檔",
+      "pos": "n."
+    },
+    "pause": {
+      "lemma": "pause",
+      "zh": "短暫停頓",
+      "pos": "n."
+    },
+    "persists": {
+      "lemma": "persist",
+      "zh": "持續發生",
+      "pos": "v."
+    },
+    "picture": {
+      "lemma": "picture",
+      "zh": "圖片",
+      "pos": "n."
+    },
+    "players": {
+      "lemma": "player",
+      "zh": "玩家",
+      "pos": "n."
+    },
+    "please": {
+      "lemma": "please",
+      "zh": "請",
+      "pos": "adv."
+    },
+    "quality": {
+      "lemma": "quality",
+      "zh": "品質",
+      "pos": "n."
+    },
+    "rate": {
+      "lemma": "rate",
+      "zh": "速率",
+      "pos": "n."
+    },
+    "repeat": {
+      "lemma": "repeat",
+      "zh": "重複",
+      "pos": "v."
+    },
+    "report": {
+      "lemma": "report",
+      "zh": "問題回報",
+      "pos": "n."
+    },
+    "resolution": {
+      "lemma": "resolution",
+      "zh": "解析度",
+      "pos": "n."
+    },
+    "ride": {
+      "lemma": "ride",
+      "zh": "騎馬",
+      "pos": "v."
+    },
+    "rode": {
+      "lemma": "ride",
+      "zh": "騎馬",
+      "pos": "v."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "route": {
+      "lemma": "route",
+      "zh": "路線",
+      "pos": "n."
+    },
+    "same": {
+      "lemma": "same",
+      "zh": "相同的",
+      "pos": "adj."
+    },
+    "save": {
+      "lemma": "save",
+      "zh": "遊戲存檔",
+      "pos": "n."
+    },
+    "screenshot": {
+      "lemma": "screenshot",
+      "zh": "螢幕截圖",
+      "pos": "n."
+    },
+    "second": {
+      "lemma": "second",
+      "zh": "秒",
+      "pos": "n."
+    },
+    "seeing": {
+      "lemma": "see",
+      "zh": "看見",
+      "pos": "v."
+    },
+    "send": {
+      "lemma": "send",
+      "zh": "傳送",
+      "pos": "v."
+    },
+    "set": {
+      "lemma": "set",
+      "zh": "設定",
+      "pos": "v."
+    },
+    "shop": {
+      "lemma": "shop",
+      "zh": "商店",
+      "pos": "n."
+    },
+    "signs": {
+      "lemma": "sign",
+      "zh": "招牌",
+      "pos": "n."
+    },
+    "slows": {
+      "lemma": "slow",
+      "zh": "變慢",
+      "pos": "v."
+    },
+    "smaller": {
+      "lemma": "small",
+      "zh": "較小的",
+      "pos": "adj."
+    },
+    "so": {
+      "lemma": "so",
+      "zh": "以便",
+      "pos": "conj."
+    },
+    "soft": {
+      "lemma": "soft",
+      "zh": "模糊的",
+      "pos": "adj."
+    },
+    "some": {
+      "lemma": "some",
+      "zh": "有些",
+      "pos": "det."
+    },
+    "speed": {
+      "lemma": "speed",
+      "zh": "速度",
+      "pos": "n."
+    },
+    "step": {
+      "lemma": "step",
+      "zh": "級距",
+      "pos": "n."
+    },
+    "still": {
+      "lemma": "still",
+      "zh": "仍然",
+      "pos": "adv."
+    },
+    "stop": {
+      "lemma": "stop",
+      "zh": "停住",
+      "pos": "v."
+    },
+    "stutter": {
+      "lemma": "stutter",
+      "zh": "卡頓",
+      "pos": "n."
+    },
+    "texture": {
+      "lemma": "texture",
+      "zh": "貼圖",
+      "pos": "n."
+    },
+    "textures": {
+      "lemma": "texture",
+      "zh": "貼圖",
+      "pos": "n."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "指前面提到的問題",
+      "pos": "conj."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "該、這個",
+      "pos": "art."
+    },
+    "then": {
+      "lemma": "then",
+      "zh": "接著",
+      "pos": "adv."
+    },
+    "through": {
+      "lemma": "through",
+      "zh": "穿過",
+      "pos": "prep."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間、次",
+      "pos": "n."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "到、用來",
+      "pos": "prep."
+    },
+    "try": {
+      "lemma": "try",
+      "zh": "嘗試",
+      "pos": "v."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉向",
+      "pos": "v."
+    },
+    "twice": {
+      "lemma": "twice",
+      "zh": "兩次",
+      "pos": "adv."
+    },
+    "us": {
+      "lemma": "we",
+      "zh": "我們",
+      "pos": "pron."
+    },
+    "use": {
+      "lemma": "use",
+      "zh": "使用",
+      "pos": "v."
+    },
+    "used": {
+      "lemma": "use",
+      "zh": "過去常常",
+      "pos": "v."
+    },
+    "version": {
+      "lemma": "version",
+      "zh": "版本",
+      "pos": "n."
+    },
+    "versions": {
+      "lemma": "version",
+      "zh": "版本",
+      "pos": "n."
+    },
+    "video": {
+      "lemma": "video",
+      "zh": "影像",
+      "pos": "n."
+    },
+    "vram": {
+      "lemma": "vram",
+      "zh": "顯示記憶體",
+      "pos": "n."
+    },
+    "way": {
+      "lemma": "way",
+      "zh": "路線",
+      "pos": "n."
+    },
+    "we": {
+      "lemma": "we",
+      "zh": "我們",
+      "pos": "pron."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當…時",
+      "pos": "conj."
+    },
+    "which": {
+      "lemma": "which",
+      "zh": "指前面提到的事",
+      "pos": "pron."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有、使用",
+      "pos": "prep."
+    },
+    "without": {
+      "lemma": "without",
+      "zh": "不做…",
+      "pos": "prep."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

@@ -1,0 +1,594 @@
+{
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "title": "Why a Shader Cache Can Reduce Hitching in Open-World Games",
+  "hook_zh": "第一次過橋會頓，第二次卻很順？試試這個 Steam 遊戲排查方法。",
+  "category": "Challenge",
+  "difficulty": "real",
+  "original_ratio": 100,
+  "source_title": "NVIDIA Control Panel · Shader Cache Size",
+  "source_url": "https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-gb/mergedProjects/nv3dENG/Manage_3D_Settings_%28reference%29.htm",
+  "sentences": [
+    {
+      "en": "If your game freezes for a split second the first time you cross a bridge, turn around and cross it again.",
+      "zh": "如果你第一次過橋時遊戲瞬間卡住，請掉頭再過一次橋。",
+      "simple_en": "Does the game stop briefly on the bridge? Go back and try again."
+    },
+    {
+      "en": "When the sun hits the water, your PC may need to compile a shader that draws the light on the waves.",
+      "zh": "當陽光照到水面時，電腦可能需要編譯一個著色器來畫出波浪上的光影。",
+      "simple_en": "Your PC may need to prepare a small program to show light on water."
+    },
+    {
+      "en": "A shader cache stores the result on disk so the driver can reuse it the next time you launch the game.",
+      "zh": "著色器快取會把結果存在磁碟上，讓驅動程式在你下次啟動遊戲時重複使用。",
+      "simple_en": "Your computer saves the work for later."
+    },
+    {
+      "en": "Before you clear the cache, close the game and start it again from your Steam library.",
+      "zh": "清除快取之前，先關閉遊戲，再從 Steam 收藏庫重新啟動。",
+      "simple_en": "Restart the game from Steam before you delete anything."
+    },
+    {
+      "en": "Load the same save and check whether the pause returns at the same spot with the same camera angle.",
+      "zh": "讀取同一個存檔，維持相同的鏡頭角度，看看是否還會在同一個地點卡頓。",
+      "simple_en": "Go to the same place and see if it happens again."
+    },
+    {
+      "en": "If the second run feels smooth, leave the cache alone, since clearing it can force your PC to do that work all over again.",
+      "zh": "如果第二次跑起來很順，就別動快取，因為清除後電腦可能得把那些工作全部重做一次。",
+      "simple_en": "Keep the saved work if the game runs well now."
+    }
+  ],
+  "phrases": {
+    "a split second": {
+      "zh": "一瞬間",
+      "note": "指非常短的時間，常搭配 for。"
+    },
+    "turn around": {
+      "zh": "掉頭",
+      "note": "在這裡指轉身往回走。"
+    },
+    "shader cache": {
+      "zh": "著色器快取",
+      "note": "用來保存已編譯的著色器，方便下次取用。"
+    },
+    "leave the cache alone": {
+      "zh": "別去動快取",
+      "note": "leave 加上受詞和 alone，表示讓它保持原狀。"
+    },
+    "all over again": {
+      "zh": "從頭再來一次",
+      "note": "強調得把整件事重做一遍。"
+    }
+  },
+  "word_count": 122,
+  "reading_seconds": 61,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "art."
+    },
+    "again": {
+      "lemma": "again",
+      "zh": "再次",
+      "pos": "adv."
+    },
+    "all": {
+      "lemma": "all",
+      "zh": "完全、全部",
+      "pos": "adv."
+    },
+    "alone": {
+      "lemma": "alone",
+      "zh": "不受干擾地",
+      "pos": "adv."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和、並且",
+      "pos": "conj."
+    },
+    "angle": {
+      "lemma": "angle",
+      "zh": "角度",
+      "pos": "n."
+    },
+    "anything": {
+      "lemma": "anything",
+      "zh": "任何東西",
+      "pos": "pron."
+    },
+    "around": {
+      "lemma": "around",
+      "zh": "往回",
+      "pos": "adv."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在、以",
+      "pos": "prep."
+    },
+    "back": {
+      "lemma": "back",
+      "zh": "回去",
+      "pos": "adv."
+    },
+    "before": {
+      "lemma": "before",
+      "zh": "在…之前",
+      "pos": "conj."
+    },
+    "bridge": {
+      "lemma": "bridge",
+      "zh": "橋",
+      "pos": "n."
+    },
+    "briefly": {
+      "lemma": "briefly",
+      "zh": "短暫地",
+      "pos": "adv."
+    },
+    "cache": {
+      "lemma": "cache",
+      "zh": "快取",
+      "pos": "n."
+    },
+    "camera": {
+      "lemma": "camera",
+      "zh": "鏡頭",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "能夠",
+      "pos": "aux."
+    },
+    "check": {
+      "lemma": "check",
+      "zh": "確認",
+      "pos": "v."
+    },
+    "clear": {
+      "lemma": "clear",
+      "zh": "清除",
+      "pos": "v."
+    },
+    "clearing": {
+      "lemma": "clear",
+      "zh": "清除",
+      "pos": "v."
+    },
+    "close": {
+      "lemma": "close",
+      "zh": "關閉",
+      "pos": "v."
+    },
+    "compile": {
+      "lemma": "compile",
+      "zh": "編譯",
+      "pos": "v."
+    },
+    "computer": {
+      "lemma": "computer",
+      "zh": "電腦",
+      "pos": "n."
+    },
+    "cross": {
+      "lemma": "cross",
+      "zh": "穿過",
+      "pos": "v."
+    },
+    "delete": {
+      "lemma": "delete",
+      "zh": "刪除",
+      "pos": "v."
+    },
+    "disk": {
+      "lemma": "disk",
+      "zh": "磁碟",
+      "pos": "n."
+    },
+    "do": {
+      "lemma": "do",
+      "zh": "做",
+      "pos": "v."
+    },
+    "does": {
+      "lemma": "do",
+      "zh": "用來構成疑問句",
+      "pos": "aux."
+    },
+    "draws": {
+      "lemma": "draw",
+      "zh": "繪製",
+      "pos": "v."
+    },
+    "driver": {
+      "lemma": "driver",
+      "zh": "驅動程式",
+      "pos": "n."
+    },
+    "feels": {
+      "lemma": "feel",
+      "zh": "感覺起來",
+      "pos": "v."
+    },
+    "first": {
+      "lemma": "first",
+      "zh": "第一次的",
+      "pos": "adj."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了、持續",
+      "pos": "prep."
+    },
+    "force": {
+      "lemma": "force",
+      "zh": "迫使",
+      "pos": "v."
+    },
+    "freezes": {
+      "lemma": "freeze",
+      "zh": "卡住",
+      "pos": "v."
+    },
+    "from": {
+      "lemma": "from",
+      "zh": "從",
+      "pos": "prep."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "games": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "go": {
+      "lemma": "go",
+      "zh": "前往",
+      "pos": "v."
+    },
+    "happens": {
+      "lemma": "happen",
+      "zh": "發生",
+      "pos": "v."
+    },
+    "hitching": {
+      "lemma": "hitch",
+      "zh": "間歇性卡頓",
+      "pos": "n."
+    },
+    "hits": {
+      "lemma": "hit",
+      "zh": "照到",
+      "pos": "v."
+    },
+    "if": {
+      "lemma": "if",
+      "zh": "如果",
+      "pos": "conj."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在…裡",
+      "pos": "prep."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "keep": {
+      "lemma": "keep",
+      "zh": "保留",
+      "pos": "v."
+    },
+    "later": {
+      "lemma": "later",
+      "zh": "稍後",
+      "pos": "adv."
+    },
+    "launch": {
+      "lemma": "launch",
+      "zh": "啟動",
+      "pos": "v."
+    },
+    "leave": {
+      "lemma": "leave",
+      "zh": "讓…保持原狀",
+      "pos": "v."
+    },
+    "library": {
+      "lemma": "library",
+      "zh": "遊戲收藏庫",
+      "pos": "n."
+    },
+    "light": {
+      "lemma": "light",
+      "zh": "光線",
+      "pos": "n."
+    },
+    "load": {
+      "lemma": "load",
+      "zh": "讀取",
+      "pos": "v."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "need": {
+      "lemma": "need",
+      "zh": "需要",
+      "pos": "v."
+    },
+    "next": {
+      "lemma": "next",
+      "zh": "下一次的",
+      "pos": "adj."
+    },
+    "now": {
+      "lemma": "now",
+      "zh": "現在",
+      "pos": "adv."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在…上",
+      "pos": "prep."
+    },
+    "open-world": {
+      "lemma": "open-world",
+      "zh": "開放世界的",
+      "pos": "adj."
+    },
+    "over": {
+      "lemma": "over",
+      "zh": "重新",
+      "pos": "adv."
+    },
+    "pause": {
+      "lemma": "pause",
+      "zh": "短暫停頓",
+      "pos": "n."
+    },
+    "pc": {
+      "lemma": "pc",
+      "zh": "個人電腦",
+      "pos": "n."
+    },
+    "place": {
+      "lemma": "place",
+      "zh": "地點",
+      "pos": "n."
+    },
+    "prepare": {
+      "lemma": "prepare",
+      "zh": "準備",
+      "pos": "v."
+    },
+    "program": {
+      "lemma": "program",
+      "zh": "程式",
+      "pos": "n."
+    },
+    "reduce": {
+      "lemma": "reduce",
+      "zh": "減少",
+      "pos": "v."
+    },
+    "restart": {
+      "lemma": "restart",
+      "zh": "重新啟動",
+      "pos": "v."
+    },
+    "result": {
+      "lemma": "result",
+      "zh": "結果",
+      "pos": "n."
+    },
+    "returns": {
+      "lemma": "return",
+      "zh": "再次出現",
+      "pos": "v."
+    },
+    "reuse": {
+      "lemma": "reuse",
+      "zh": "重複使用",
+      "pos": "v."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "一次測試",
+      "pos": "n."
+    },
+    "runs": {
+      "lemma": "run",
+      "zh": "運作",
+      "pos": "v."
+    },
+    "same": {
+      "lemma": "same",
+      "zh": "相同的",
+      "pos": "adj."
+    },
+    "save": {
+      "lemma": "save",
+      "zh": "遊戲存檔",
+      "pos": "n."
+    },
+    "saved": {
+      "lemma": "save",
+      "zh": "已儲存的",
+      "pos": "adj."
+    },
+    "saves": {
+      "lemma": "save",
+      "zh": "儲存",
+      "pos": "v."
+    },
+    "second": {
+      "lemma": "second",
+      "zh": "秒、第二次的",
+      "pos": "n."
+    },
+    "see": {
+      "lemma": "see",
+      "zh": "查看",
+      "pos": "v."
+    },
+    "shader": {
+      "lemma": "shader",
+      "zh": "著色器",
+      "pos": "n."
+    },
+    "show": {
+      "lemma": "show",
+      "zh": "顯示",
+      "pos": "v."
+    },
+    "since": {
+      "lemma": "since",
+      "zh": "因為",
+      "pos": "conj."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "smooth": {
+      "lemma": "smooth",
+      "zh": "流暢的",
+      "pos": "adj."
+    },
+    "so": {
+      "lemma": "so",
+      "zh": "以便",
+      "pos": "conj."
+    },
+    "split": {
+      "lemma": "split",
+      "zh": "極短的",
+      "pos": "adj."
+    },
+    "spot": {
+      "lemma": "spot",
+      "zh": "地點",
+      "pos": "n."
+    },
+    "start": {
+      "lemma": "start",
+      "zh": "啟動",
+      "pos": "v."
+    },
+    "steam": {
+      "lemma": "steam",
+      "zh": "Steam遊戲平台",
+      "pos": "n."
+    },
+    "stop": {
+      "lemma": "stop",
+      "zh": "停住",
+      "pos": "v."
+    },
+    "stores": {
+      "lemma": "store",
+      "zh": "儲存",
+      "pos": "v."
+    },
+    "sun": {
+      "lemma": "sun",
+      "zh": "太陽",
+      "pos": "n."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "指前面的著色器、那個",
+      "pos": "conj."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "該、這個",
+      "pos": "art."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間、次",
+      "pos": "n."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "到、用來",
+      "pos": "prep."
+    },
+    "try": {
+      "lemma": "try",
+      "zh": "嘗試",
+      "pos": "v."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉向",
+      "pos": "v."
+    },
+    "water": {
+      "lemma": "water",
+      "zh": "水面",
+      "pos": "n."
+    },
+    "waves": {
+      "lemma": "wave",
+      "zh": "波浪",
+      "pos": "n."
+    },
+    "well": {
+      "lemma": "well",
+      "zh": "順利地",
+      "pos": "adv."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當…時",
+      "pos": "conj."
+    },
+    "whether": {
+      "lemma": "whether",
+      "zh": "是否",
+      "pos": "conj."
+    },
+    "why": {
+      "lemma": "why",
+      "zh": "為什麼",
+      "pos": "adv."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有、使用",
+      "pos": "prep."
+    },
+    "work": {
+      "lemma": "work",
+      "zh": "工作",
+      "pos": "n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}
