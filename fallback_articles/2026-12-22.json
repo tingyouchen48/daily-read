@@ -1,0 +1,384 @@
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "How Far Should a Key Travel?",
+  "hook_zh": "為什麼字母已經打出來，按鍵還能往下壓？",
+  "category": "Hardware",
+  "source_title": "CHERRY MX Standard Switches",
+  "source_url": "https://www.cherry.de/en-us/products/switches/mx-standard",
+  "sentences": [
+    {
+      "en": "Rest a finger on a key and press down very slowly.",
+      "zh": "把一根手指放在按鍵上，慢慢地往下壓。",
+      "simple_en": "Push a key down slowly."
+    },
+    {
+      "en": "Stop as soon as a letter appears on the screen.",
+      "zh": "螢幕上一出現字母就停手。",
+      "simple_en": "Stop when you see the letter."
+    },
+    {
+      "en": "Now press a little more.",
+      "zh": "現在再往下按一點。",
+      "simple_en": "Push a bit farther."
+    },
+    {
+      "en": "On many mechanical keyboards, the key still has space to move.",
+      "zh": "許多機械鍵盤的按鍵這時還有移動空間。",
+      "simple_en": "Many keys can still go down."
+    },
+    {
+      "en": "The point where the switch sends a signal can be well above the bottom.",
+      "zh": "軸體送出訊號的位置可以比底部高出不少。",
+      "simple_en": "The signal can come before the key stops."
+    },
+    {
+      "en": "Some switches send that signal after a very short push.",
+      "zh": "有些軸體只要輕按一小段距離就會送出訊號。",
+      "simple_en": "Some keys need very little movement."
+    },
+    {
+      "en": "That can help you move quickly in a game.",
+      "zh": "這能幫助你在遊戲裡快速移動。",
+      "simple_en": "You may act faster in a game."
+    },
+    {
+      "en": "It can also turn a resting finger into a surprise letter in the middle of a word.",
+      "zh": "但休息中的手指也可能讓單字中間突然多出一個字母。",
+      "simple_en": "A light touch can type a letter by mistake."
+    }
+  ],
+  "phrases": {
+    "as soon as": {
+      "zh": "一……就",
+      "note": "強調立刻做出反應。"
+    },
+    "well above": {
+      "zh": "遠高於",
+      "note": "well 在此強調距離。"
+    },
+    "in the middle of": {
+      "zh": "在……中間",
+      "note": "指出位置。"
+    }
+  },
+  "word_count": 87,
+  "reading_seconds": 44,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "above": {
+      "lemma": "above",
+      "zh": "在……上方",
+      "pos": "prep."
+    },
+    "after": {
+      "lemma": "after",
+      "zh": "在……之後",
+      "pos": "prep."
+    },
+    "also": {
+      "lemma": "also",
+      "zh": "也",
+      "pos": "adv."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "appears": {
+      "lemma": "appear",
+      "zh": "出現",
+      "pos": "v."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "如同",
+      "pos": "prep."
+    },
+    "be": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "bottom": {
+      "lemma": "bottom",
+      "zh": "底部",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "down": {
+      "lemma": "down",
+      "zh": "往下",
+      "pos": "adv."
+    },
+    "far": {
+      "lemma": "far",
+      "zh": "遠",
+      "pos": "adv."
+    },
+    "finger": {
+      "lemma": "finger",
+      "zh": "手指",
+      "pos": "n."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "help": {
+      "lemma": "help",
+      "zh": "幫助",
+      "pos": "v."
+    },
+    "how": {
+      "lemma": "how",
+      "zh": "如何",
+      "pos": "adv."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "into": {
+      "lemma": "into",
+      "zh": "進入",
+      "pos": "prep."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "key": {
+      "lemma": "key",
+      "zh": "按鍵",
+      "pos": "n."
+    },
+    "keyboards": {
+      "lemma": "keyboard",
+      "zh": "鍵盤",
+      "pos": "n."
+    },
+    "letter": {
+      "lemma": "letter",
+      "zh": "字母",
+      "pos": "n."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "many": {
+      "lemma": "many",
+      "zh": "許多",
+      "pos": "adj."
+    },
+    "mechanical": {
+      "lemma": "mechanical",
+      "zh": "機械式的",
+      "pos": "adj."
+    },
+    "middle": {
+      "lemma": "middle",
+      "zh": "中間",
+      "pos": "n."
+    },
+    "more": {
+      "lemma": "more",
+      "zh": "更多",
+      "pos": "adv."
+    },
+    "move": {
+      "lemma": "move",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "now": {
+      "lemma": "now",
+      "zh": "現在",
+      "pos": "adv."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "point": {
+      "lemma": "point",
+      "zh": "位置",
+      "pos": "n."
+    },
+    "press": {
+      "lemma": "press",
+      "zh": "按下",
+      "pos": "v."
+    },
+    "push": {
+      "lemma": "push",
+      "zh": "按壓",
+      "pos": "n."
+    },
+    "quickly": {
+      "lemma": "quick",
+      "zh": "快速地",
+      "pos": "adv."
+    },
+    "rest": {
+      "lemma": "rest",
+      "zh": "輕放",
+      "pos": "v."
+    },
+    "resting": {
+      "lemma": "rest",
+      "zh": "放著休息的",
+      "pos": "v."
+    },
+    "screen": {
+      "lemma": "screen",
+      "zh": "螢幕",
+      "pos": "n."
+    },
+    "send": {
+      "lemma": "send",
+      "zh": "送出",
+      "pos": "v."
+    },
+    "sends": {
+      "lemma": "send",
+      "zh": "送出",
+      "pos": "v."
+    },
+    "short": {
+      "lemma": "short",
+      "zh": "短的",
+      "pos": "adj."
+    },
+    "should": {
+      "lemma": "should",
+      "zh": "應該",
+      "pos": "aux."
+    },
+    "signal": {
+      "lemma": "signal",
+      "zh": "訊號",
+      "pos": "n."
+    },
+    "slowly": {
+      "lemma": "slow",
+      "zh": "慢慢地",
+      "pos": "adv."
+    },
+    "some": {
+      "lemma": "some",
+      "zh": "一些",
+      "pos": "det."
+    },
+    "soon": {
+      "lemma": "soon",
+      "zh": "很快",
+      "pos": "adv."
+    },
+    "space": {
+      "lemma": "space",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "still": {
+      "lemma": "still",
+      "zh": "仍然",
+      "pos": "adv."
+    },
+    "stop": {
+      "lemma": "stop",
+      "zh": "停止",
+      "pos": "v."
+    },
+    "surprise": {
+      "lemma": "surprise",
+      "zh": "意外",
+      "pos": "n."
+    },
+    "switch": {
+      "lemma": "switch",
+      "zh": "軸體",
+      "pos": "n."
+    },
+    "switches": {
+      "lemma": "switch",
+      "zh": "軸體",
+      "pos": "n."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "travel": {
+      "lemma": "travel",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "使變成",
+      "pos": "v."
+    },
+    "very": {
+      "lemma": "very",
+      "zh": "非常",
+      "pos": "adv."
+    },
+    "well": {
+      "lemma": "well",
+      "zh": "相當",
+      "pos": "adv."
+    },
+    "where": {
+      "lemma": "where",
+      "zh": "哪裡",
+      "pos": "pron."
+    },
+    "word": {
+      "lemma": "word",
+      "zh": "字詞",
+      "pos": "n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    }
+  }
+}

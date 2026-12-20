@@ -1,0 +1,7 @@
+{
+  "appId": "app.dailyread.reader",
+  "appName": "Daily Read",
+  "webDir": "www",
+  "backgroundColor": "#080a09",
+  "android": { "adjustMarginsForEdgeToEdge": "auto" }
+}

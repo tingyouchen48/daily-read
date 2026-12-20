@@ -1,0 +1,423 @@
+{
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "title": "Why a Chatbot Keeps Notes",
+  "hook_zh": "AI 回答到一半，怎麼記得前面說了什麼？",
+  "category": "AI",
+  "source_title": "How caching works",
+  "source_url": "https://huggingface.co/docs/transformers/main/cache_explanation",
+  "sentences": [
+    {
+      "en": "Ask a chatbot for a story about a cat.",
+      "zh": "請聊天機器人講一個關於貓的故事。",
+      "simple_en": "Tell an AI to write a cat story."
+    },
+    {
+      "en": "It writes a little at a time.",
+      "zh": "它每次只寫一小段。",
+      "simple_en": "It writes in small steps."
+    },
+    {
+      "en": "To pick the next word, the model looks back at the text so far.",
+      "zh": "為了挑出下一個字，模型會回頭看目前的文字。",
+      "simple_en": "The model uses earlier text to choose a word."
+    },
+    {
+      "en": "Doing all that math again for every word would be slow.",
+      "zh": "每寫一個字都重算一次，速度會很慢。",
+      "simple_en": "Repeating the work takes time."
+    },
+    {
+      "en": "So the model keeps a set of notes called a KV cache.",
+      "zh": "所以模型會保留一份叫做 KV 快取的筆記。",
+      "simple_en": "The model saves some results."
+    },
+    {
+      "en": "The letters stand for keys and values.",
+      "zh": "這兩個字母代表鍵和值。",
+      "simple_en": "K means key. V means value."
+    },
+    {
+      "en": "These are numbers the model has already worked out for earlier pieces of text.",
+      "zh": "這些都是模型為先前文字片段算好的數字。",
+      "simple_en": "The numbers come from earlier steps."
+    },
+    {
+      "en": "Each new piece adds more notes.",
+      "zh": "每個新片段都會多添一些筆記。",
+      "simple_en": "The notes keep growing."
+    },
+    {
+      "en": "That saves time, but a long chat can fill up memory.",
+      "zh": "這樣很省時間，但聊久了可能會占滿記憶體。",
+      "simple_en": "Long chats can use a lot of memory."
+    }
+  ],
+  "phrases": {
+    "at a time": {
+      "zh": "每次",
+      "note": "表示每一步的份量。"
+    },
+    "looks back at": {
+      "zh": "回頭查看",
+      "note": "此處指重新參照文字。",
+      "lemma": "look back at"
+    },
+    "so far": {
+      "zh": "到目前為止",
+      "note": "指已經產生的內容。"
+    },
+    "stand for": {
+      "zh": "代表",
+      "note": "常用來解釋縮寫。"
+    },
+    "worked out": {
+      "zh": "計算出來",
+      "note": "原形是 work out。",
+      "lemma": "work out"
+    },
+    "fill up": {
+      "zh": "填滿",
+      "note": "此處是用光容量。"
+    }
+  },
+  "word_count": 91,
+  "reading_seconds": 46,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "about": {
+      "lemma": "about",
+      "zh": "關於",
+      "pos": "prep."
+    },
+    "adds": {
+      "lemma": "add",
+      "zh": "加上",
+      "pos": "v."
+    },
+    "again": {
+      "lemma": "again",
+      "zh": "再次",
+      "pos": "adv."
+    },
+    "all": {
+      "lemma": "all",
+      "zh": "全部",
+      "pos": "det."
+    },
+    "already": {
+      "lemma": "already",
+      "zh": "已經",
+      "pos": "adv."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "are": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "ask": {
+      "lemma": "ask",
+      "zh": "請求",
+      "pos": "v."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "back": {
+      "lemma": "back",
+      "zh": "往回",
+      "pos": "adv."
+    },
+    "be": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "but": {
+      "lemma": "but",
+      "zh": "但是",
+      "pos": "conj."
+    },
+    "cache": {
+      "lemma": "cache",
+      "zh": "快取",
+      "pos": "n."
+    },
+    "called": {
+      "lemma": "call",
+      "zh": "被稱為",
+      "pos": "v."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "cat": {
+      "lemma": "cat",
+      "zh": "貓",
+      "pos": "n."
+    },
+    "chat": {
+      "lemma": "chat",
+      "zh": "對話",
+      "pos": "n."
+    },
+    "chatbot": {
+      "lemma": "chatbot",
+      "zh": "聊天機器人",
+      "pos": "n."
+    },
+    "doing": {
+      "lemma": "do",
+      "zh": "進行",
+      "pos": "v."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "earlier": {
+      "lemma": "early",
+      "zh": "先前的",
+      "pos": "adj."
+    },
+    "every": {
+      "lemma": "every",
+      "zh": "每個",
+      "pos": "det."
+    },
+    "far": {
+      "lemma": "far",
+      "zh": "遠",
+      "pos": "adv."
+    },
+    "fill": {
+      "lemma": "fill",
+      "zh": "填滿",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "keeps": {
+      "lemma": "keep",
+      "zh": "保留",
+      "pos": "v."
+    },
+    "keys": {
+      "lemma": "key",
+      "zh": "鍵",
+      "pos": "n."
+    },
+    "kv": {
+      "lemma": "kv",
+      "zh": "鍵與值",
+      "pos": "name"
+    },
+    "letters": {
+      "lemma": "letter",
+      "zh": "字母",
+      "pos": "n."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "一點點",
+      "pos": "n."
+    },
+    "long": {
+      "lemma": "long",
+      "zh": "長的",
+      "pos": "adj."
+    },
+    "looks": {
+      "lemma": "look",
+      "zh": "看",
+      "pos": "v."
+    },
+    "math": {
+      "lemma": "math",
+      "zh": "數學運算",
+      "pos": "n."
+    },
+    "memory": {
+      "lemma": "memory",
+      "zh": "記憶體",
+      "pos": "n."
+    },
+    "model": {
+      "lemma": "model",
+      "zh": "模型",
+      "pos": "n."
+    },
+    "more": {
+      "lemma": "more",
+      "zh": "更多",
+      "pos": "adv."
+    },
+    "new": {
+      "lemma": "new",
+      "zh": "新的",
+      "pos": "adj."
+    },
+    "next": {
+      "lemma": "next",
+      "zh": "下一個",
+      "pos": "adj."
+    },
+    "notes": {
+      "lemma": "note",
+      "zh": "筆記",
+      "pos": "n."
+    },
+    "numbers": {
+      "lemma": "number",
+      "zh": "數字",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "out": {
+      "lemma": "out",
+      "zh": "向外",
+      "pos": "adv."
+    },
+    "pick": {
+      "lemma": "pick",
+      "zh": "選出",
+      "pos": "v."
+    },
+    "piece": {
+      "lemma": "piece",
+      "zh": "小塊",
+      "pos": "n."
+    },
+    "pieces": {
+      "lemma": "piece",
+      "zh": "片段",
+      "pos": "n."
+    },
+    "saves": {
+      "lemma": "save",
+      "zh": "省下",
+      "pos": "v."
+    },
+    "set": {
+      "lemma": "set",
+      "zh": "一組",
+      "pos": "n."
+    },
+    "slow": {
+      "lemma": "slow",
+      "zh": "緩慢的",
+      "pos": "adj."
+    },
+    "so": {
+      "lemma": "so",
+      "zh": "所以",
+      "pos": "conj."
+    },
+    "stand": {
+      "lemma": "stand",
+      "zh": "代表",
+      "pos": "v."
+    },
+    "story": {
+      "lemma": "story",
+      "zh": "故事",
+      "pos": "n."
+    },
+    "text": {
+      "lemma": "text",
+      "zh": "文字內容",
+      "pos": "n."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "these": {
+      "lemma": "these",
+      "zh": "這些",
+      "pos": "det."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間",
+      "pos": "n."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "up": {
+      "lemma": "up",
+      "zh": "向上",
+      "pos": "adv."
+    },
+    "values": {
+      "lemma": "value",
+      "zh": "值",
+      "pos": "n."
+    },
+    "why": {
+      "lemma": "why",
+      "zh": "為什麼",
+      "pos": "adv."
+    },
+    "word": {
+      "lemma": "word",
+      "zh": "字詞",
+      "pos": "n."
+    },
+    "worked": {
+      "lemma": "work",
+      "zh": "算出",
+      "pos": "v."
+    },
+    "would": {
+      "lemma": "would",
+      "zh": "會",
+      "pos": "aux."
+    },
+    "writes": {
+      "lemma": "write",
+      "zh": "寫",
+      "pos": "v."
+    }
+  }
+}

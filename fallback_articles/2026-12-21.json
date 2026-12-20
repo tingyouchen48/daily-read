@@ -1,0 +1,368 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "title": "When the Ghosts Turn Back",
+  "hook_zh": "小精靈沒吃到能量豆，鬼怎麼突然回頭了？",
+  "category": "Gaming",
+  "source_title": "The Pac-Man Dossier",
+  "source_url": "https://phil.rodgers.ai/pacmandossier/",
+  "sentences": [
+    {
+      "en": "Watch the ghosts at the start of a game of Pac-Man.",
+      "zh": "在一局《小精靈》剛開始時，觀察那些鬼。",
+      "simple_en": "Look at the ghosts in a new game."
+    },
+    {
+      "en": "For a few seconds, each one heads toward a different corner.",
+      "zh": "前幾秒，每隻鬼都往不同的角落前進。",
+      "simple_en": "The ghosts go to different corners."
+    },
+    {
+      "en": "Then the ghosts turn around and come after you.",
+      "zh": "接著鬼群掉頭來追你。",
+      "simple_en": "Then they turn and chase you."
+    },
+    {
+      "en": "A hidden clock tells them when to change plans.",
+      "zh": "一個隱藏的計時器會告訴牠們何時改變策略。",
+      "simple_en": "A timer changes their plan."
+    },
+    {
+      "en": "During one part of the game, they try to catch you.",
+      "zh": "在遊戲的某段時間裡，牠們設法抓住你。",
+      "simple_en": "Sometimes they try to get you."
+    },
+    {
+      "en": "During another, they head back toward their corners.",
+      "zh": "在另一段時間裡，牠們又會朝各自的角落前進。",
+      "simple_en": "At other times they go back."
+    },
+    {
+      "en": "That sudden change can open a path through the maze.",
+      "zh": "這個突然的變化可能會在迷宮中讓出一條路。",
+      "simple_en": "You may get a clear path."
+    },
+    {
+      "en": "If a ghost is right behind you, a turn of the clock can feel like a lucky break.",
+      "zh": "要是有鬼緊跟著你，計時器一跳就像走了大運。",
+      "simple_en": "A change at the right time can save you."
+    }
+  ],
+  "phrases": {
+    "at the start of": {
+      "zh": "在……開始時",
+      "note": "指開局的時候。"
+    },
+    "turn around": {
+      "zh": "掉頭",
+      "note": "指改變行進方向。"
+    },
+    "come after": {
+      "zh": "追趕",
+      "note": "這裡是追逐玩家。"
+    },
+    "a lucky break": {
+      "zh": "一次好運",
+      "note": "指意料之外的好機會。"
+    }
+  },
+  "word_count": 87,
+  "reading_seconds": 44,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "after": {
+      "lemma": "after",
+      "zh": "在……之後",
+      "pos": "prep."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "another": {
+      "lemma": "another",
+      "zh": "另一個",
+      "pos": "det."
+    },
+    "around": {
+      "lemma": "around",
+      "zh": "在……周圍",
+      "pos": "prep."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "back": {
+      "lemma": "back",
+      "zh": "往回",
+      "pos": "adv."
+    },
+    "behind": {
+      "lemma": "behind",
+      "zh": "在……後面",
+      "pos": "prep."
+    },
+    "break": {
+      "lemma": "break",
+      "zh": "機會",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "catch": {
+      "lemma": "catch",
+      "zh": "麻煩之處",
+      "pos": "n."
+    },
+    "change": {
+      "lemma": "change",
+      "zh": "變化",
+      "pos": "n."
+    },
+    "clock": {
+      "lemma": "clock",
+      "zh": "計時器",
+      "pos": "n."
+    },
+    "come": {
+      "lemma": "come",
+      "zh": "來",
+      "pos": "v."
+    },
+    "corner": {
+      "lemma": "corner",
+      "zh": "角落",
+      "pos": "n."
+    },
+    "corners": {
+      "lemma": "corner",
+      "zh": "角落",
+      "pos": "n."
+    },
+    "different": {
+      "lemma": "different",
+      "zh": "不同的",
+      "pos": "adj."
+    },
+    "during": {
+      "lemma": "during",
+      "zh": "在……期間",
+      "pos": "prep."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "feel": {
+      "lemma": "feel",
+      "zh": "感覺",
+      "pos": "v."
+    },
+    "few": {
+      "lemma": "few",
+      "zh": "幾個",
+      "pos": "det."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "ghost": {
+      "lemma": "ghost",
+      "zh": "鬼",
+      "pos": "n."
+    },
+    "ghosts": {
+      "lemma": "ghost",
+      "zh": "鬼",
+      "pos": "n."
+    },
+    "head": {
+      "lemma": "head",
+      "zh": "前往",
+      "pos": "v."
+    },
+    "heads": {
+      "lemma": "head",
+      "zh": "朝……前進",
+      "pos": "v."
+    },
+    "hidden": {
+      "lemma": "hide",
+      "zh": "隱藏的",
+      "pos": "adj."
+    },
+    "if": {
+      "lemma": "if",
+      "zh": "如果",
+      "pos": "conj."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "lucky": {
+      "lemma": "lucky",
+      "zh": "幸運的",
+      "pos": "adj."
+    },
+    "maze": {
+      "lemma": "maze",
+      "zh": "迷宮",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "open": {
+      "lemma": "open",
+      "zh": "打開",
+      "pos": "v."
+    },
+    "pac-man": {
+      "lemma": "pac-man",
+      "zh": "《小精靈》",
+      "pos": "name"
+    },
+    "part": {
+      "lemma": "part",
+      "zh": "部分",
+      "pos": "n."
+    },
+    "path": {
+      "lemma": "path",
+      "zh": "路徑",
+      "pos": "n."
+    },
+    "plans": {
+      "lemma": "plan",
+      "zh": "計畫",
+      "pos": "n."
+    },
+    "right": {
+      "lemma": "right",
+      "zh": "正好",
+      "pos": "adv."
+    },
+    "seconds": {
+      "lemma": "second",
+      "zh": "秒",
+      "pos": "n."
+    },
+    "start": {
+      "lemma": "start",
+      "zh": "開始",
+      "pos": "n."
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "zh": "突然的",
+      "pos": "adj."
+    },
+    "tells": {
+      "lemma": "tell",
+      "zh": "告訴",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "their": {
+      "lemma": "their",
+      "zh": "它們的",
+      "pos": "det."
+    },
+    "them": {
+      "lemma": "them",
+      "zh": "它們",
+      "pos": "pron."
+    },
+    "then": {
+      "lemma": "then",
+      "zh": "接著",
+      "pos": "adv."
+    },
+    "they": {
+      "lemma": "they",
+      "zh": "它們",
+      "pos": "pron."
+    },
+    "through": {
+      "lemma": "through",
+      "zh": "穿過",
+      "pos": "prep."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "toward": {
+      "lemma": "toward",
+      "zh": "朝向",
+      "pos": "prep."
+    },
+    "try": {
+      "lemma": "try",
+      "zh": "試著",
+      "pos": "v."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉動",
+      "pos": "n."
+    },
+    "watch": {
+      "lemma": "watch",
+      "zh": "觀察",
+      "pos": "v."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    }
+  }
+}

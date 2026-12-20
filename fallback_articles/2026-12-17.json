@@ -1,0 +1,393 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "title": "A Window Through a Wall",
+  "hook_zh": "《傳送門》裡的洞，為什麼換個角度看也對得上？",
+  "category": "Gaming",
+  "source_title": "Portals Part 2 – Rendering Portals in UD2",
+  "source_url": "https://blog.triangularpixels.com/uncategorized/portals-part-2-rendering-portals-in-ud2/",
+  "sentences": [
+    {
+      "en": "Stand beside a blue door in Portal and look through it.",
+      "zh": "站在《傳送門》的藍色入口旁往裡看。",
+      "simple_en": "Look through the blue opening in Portal."
+    },
+    {
+      "en": "You see the room beyond the orange door.",
+      "zh": "你看到的是橘色出口另一頭的房間。",
+      "simple_en": "The view comes from the orange side."
+    },
+    {
+      "en": "Take a step to the left and the view changes, just like a real window.",
+      "zh": "往左跨一步，景色也跟著改變，就像真的窗戶。",
+      "simple_en": "Move left and you see a different angle."
+    },
+    {
+      "en": "How can a game pull this off?",
+      "zh": "遊戲怎麼辦到的？",
+      "simple_en": "How does the trick work?"
+    },
+    {
+      "en": "One way is to put a second camera near the other door.",
+      "zh": "一種做法是在另一道門旁放第二台攝影機。",
+      "simple_en": "A second camera can show the other room."
+    },
+    {
+      "en": "The game matches its position and angle to your view at the first door.",
+      "zh": "遊戲會依照你看第一道門的視角，調整它的位置和角度。",
+      "simple_en": "The other camera moves to match your view."
+    },
+    {
+      "en": "Then it draws that picture inside the blue opening.",
+      "zh": "接著把那幅畫面畫在藍色入口裡。",
+      "simple_en": "The blue door shows that picture."
+    },
+    {
+      "en": "Lean closer, and the second camera moves too.",
+      "zh": "靠近一點，第二台攝影機也會跟著移動。",
+      "simple_en": "Both views move together."
+    },
+    {
+      "en": "The wall seems to open into another room.",
+      "zh": "這面牆看起來就像通往另一個房間。",
+      "simple_en": "You seem to see through the wall."
+    }
+  ],
+  "phrases": {
+    "look through": {
+      "zh": "透過……看",
+      "note": "視線穿過一個開口。"
+    },
+    "take a step": {
+      "zh": "跨出一步",
+      "note": "表示走一步。"
+    },
+    "pull this off": {
+      "zh": "成功辦到這件事",
+      "note": "口語，常指有難度的事。"
+    },
+    "lean closer": {
+      "zh": "傾身靠近",
+      "note": "把身體往前移。"
+    }
+  },
+  "word_count": 92,
+  "reading_seconds": 46,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "angle": {
+      "lemma": "angle",
+      "zh": "角度",
+      "pos": "n."
+    },
+    "another": {
+      "lemma": "another",
+      "zh": "另一個",
+      "pos": "det."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "beside": {
+      "lemma": "beside",
+      "zh": "在……旁邊",
+      "pos": "prep."
+    },
+    "beyond": {
+      "lemma": "beyond",
+      "zh": "在……另一頭",
+      "pos": "prep."
+    },
+    "blue": {
+      "lemma": "blue",
+      "zh": "藍色的",
+      "pos": "adj."
+    },
+    "camera": {
+      "lemma": "camera",
+      "zh": "攝影機",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "changes": {
+      "lemma": "change",
+      "zh": "改變",
+      "pos": "v."
+    },
+    "closer": {
+      "lemma": "close",
+      "zh": "更近",
+      "pos": "adv."
+    },
+    "door": {
+      "lemma": "door",
+      "zh": "門",
+      "pos": "n."
+    },
+    "draws": {
+      "lemma": "draw",
+      "zh": "繪製",
+      "pos": "v."
+    },
+    "first": {
+      "lemma": "first",
+      "zh": "第一個",
+      "pos": "adj."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "how": {
+      "lemma": "how",
+      "zh": "如何",
+      "pos": "adv."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "inside": {
+      "lemma": "inside",
+      "zh": "在……內",
+      "pos": "prep."
+    },
+    "into": {
+      "lemma": "into",
+      "zh": "進入",
+      "pos": "prep."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "its": {
+      "lemma": "its",
+      "zh": "它的",
+      "pos": "det."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "lean": {
+      "lemma": "lean",
+      "zh": "傾身",
+      "pos": "v."
+    },
+    "left": {
+      "lemma": "left",
+      "zh": "左邊",
+      "pos": "n."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "look": {
+      "lemma": "look",
+      "zh": "看",
+      "pos": "v."
+    },
+    "matches": {
+      "lemma": "match",
+      "zh": "使吻合",
+      "pos": "v."
+    },
+    "moves": {
+      "lemma": "move",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "near": {
+      "lemma": "near",
+      "zh": "靠近",
+      "pos": "prep."
+    },
+    "off": {
+      "lemma": "off",
+      "zh": "關閉",
+      "pos": "adv."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一種",
+      "pos": "num."
+    },
+    "open": {
+      "lemma": "open",
+      "zh": "打開",
+      "pos": "v."
+    },
+    "opening": {
+      "lemma": "opening",
+      "zh": "開口",
+      "pos": "n."
+    },
+    "orange": {
+      "lemma": "orange",
+      "zh": "橘色的",
+      "pos": "adj."
+    },
+    "other": {
+      "lemma": "other",
+      "zh": "其他的",
+      "pos": "det."
+    },
+    "picture": {
+      "lemma": "picture",
+      "zh": "圖片",
+      "pos": "n."
+    },
+    "portal": {
+      "lemma": "portal",
+      "zh": "《傳送門》",
+      "pos": "name"
+    },
+    "position": {
+      "lemma": "position",
+      "zh": "位置",
+      "pos": "n."
+    },
+    "pull": {
+      "lemma": "pull",
+      "zh": "完成",
+      "pos": "v."
+    },
+    "put": {
+      "lemma": "put",
+      "zh": "放置",
+      "pos": "v."
+    },
+    "real": {
+      "lemma": "real",
+      "zh": "真正的",
+      "pos": "adj."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "房間",
+      "pos": "n."
+    },
+    "second": {
+      "lemma": "second",
+      "zh": "第二台",
+      "pos": "adj."
+    },
+    "see": {
+      "lemma": "see",
+      "zh": "看見",
+      "pos": "v."
+    },
+    "seems": {
+      "lemma": "seem",
+      "zh": "似乎",
+      "pos": "v."
+    },
+    "stand": {
+      "lemma": "stand",
+      "zh": "站立",
+      "pos": "v."
+    },
+    "step": {
+      "lemma": "step",
+      "zh": "一步",
+      "pos": "n."
+    },
+    "take": {
+      "lemma": "take",
+      "zh": "跨出",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "then": {
+      "lemma": "then",
+      "zh": "接著",
+      "pos": "adv."
+    },
+    "this": {
+      "lemma": "this",
+      "zh": "這個",
+      "pos": "det."
+    },
+    "through": {
+      "lemma": "through",
+      "zh": "穿過",
+      "pos": "prep."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "too": {
+      "lemma": "too",
+      "zh": "也",
+      "pos": "adv."
+    },
+    "view": {
+      "lemma": "view",
+      "zh": "視野",
+      "pos": "n."
+    },
+    "wall": {
+      "lemma": "wall",
+      "zh": "牆壁",
+      "pos": "n."
+    },
+    "way": {
+      "lemma": "way",
+      "zh": "方向",
+      "pos": "n."
+    },
+    "window": {
+      "lemma": "window",
+      "zh": "窗戶",
+      "pos": "n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

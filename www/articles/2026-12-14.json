@@ -1,0 +1,339 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "title": "The Click Under Your Finger",
+  "hook_zh": "鍵盤按下去的那一下，手指到底感覺到了什麼？",
+  "category": "Hardware",
+  "source_title": "CHERRY MX Standard Switches",
+  "source_url": "https://www.cherry.de/en-us/products/switches/mx-standard",
+  "sentences": [
+    {
+      "en": "Press a key on a mechanical keyboard as slowly as you can.",
+      "zh": "盡量慢慢按下機械鍵盤上的一個鍵。",
+      "simple_en": "Push one key down very slowly."
+    },
+    {
+      "en": "Can you feel a tiny bump before the key hits the bottom?",
+      "zh": "在按鍵觸底前，你能感覺到一點段落感嗎？",
+      "simple_en": "Does the key push back a little on the way down?"
+    },
+    {
+      "en": "That little push comes from the switch under your finger.",
+      "zh": "那一點回推的力道來自指尖下的軸體。",
+      "simple_en": "The switch makes that feeling."
+    },
+    {
+      "en": "A linear switch feels smooth all the way down.",
+      "zh": "線性軸從頭按到底都很滑順。",
+      "simple_en": "A linear key moves without a bump."
+    },
+    {
+      "en": "A tactile switch gives you a bump as you press.",
+      "zh": "段落軸按下時會有一個明顯的段落。",
+      "simple_en": "You feel a small bump with a tactile key."
+    },
+    {
+      "en": "A clicky switch adds a sharp sound, too.",
+      "zh": "有聲段落軸還會加上一聲清脆的喀答聲。",
+      "simple_en": "A clicky key also makes a sound."
+    },
+    {
+      "en": "Try typing a letter without pushing the key all the way down.",
+      "zh": "試著別把鍵按到底就打出一個字母。",
+      "simple_en": "Press a key only part of the way."
+    },
+    {
+      "en": "The letter can appear on screen while your finger still has room to move.",
+      "zh": "手指還能往下壓，字母就已經出現在螢幕上了。",
+      "simple_en": "The letter can show up before the key stops."
+    }
+  ],
+  "phrases": {
+    "as slowly as you can": {
+      "zh": "盡你所能地慢",
+      "note": "as 加副詞再接 as you can 表示盡可能。"
+    },
+    "comes from": {
+      "zh": "來自",
+      "note": "說明來源。",
+      "lemma": "come from"
+    },
+    "all the way down": {
+      "zh": "一直到底",
+      "note": "指按鍵的完整行程。"
+    },
+    "on screen": {
+      "zh": "在螢幕上",
+      "note": "指畫面上出現的內容。"
+    }
+  },
+  "word_count": 87,
+  "reading_seconds": 44,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "adds": {
+      "lemma": "add",
+      "zh": "加上",
+      "pos": "v."
+    },
+    "all": {
+      "lemma": "all",
+      "zh": "全部",
+      "pos": "det."
+    },
+    "appear": {
+      "lemma": "appear",
+      "zh": "出現",
+      "pos": "v."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "和……一樣",
+      "pos": "adv."
+    },
+    "before": {
+      "lemma": "before",
+      "zh": "在……之前",
+      "pos": "prep."
+    },
+    "bottom": {
+      "lemma": "bottom",
+      "zh": "底部",
+      "pos": "n."
+    },
+    "bump": {
+      "lemma": "bump",
+      "zh": "按鍵的段落感",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "click": {
+      "lemma": "click",
+      "zh": "喀答聲",
+      "pos": "n."
+    },
+    "clicky": {
+      "lemma": "clicky",
+      "zh": "有聲段落的",
+      "pos": "adj."
+    },
+    "comes": {
+      "lemma": "come",
+      "zh": "來自",
+      "pos": "v."
+    },
+    "down": {
+      "lemma": "down",
+      "zh": "往下",
+      "pos": "adv."
+    },
+    "feel": {
+      "lemma": "feel",
+      "zh": "感覺",
+      "pos": "v."
+    },
+    "feels": {
+      "lemma": "feel",
+      "zh": "摸起來",
+      "pos": "v."
+    },
+    "finger": {
+      "lemma": "finger",
+      "zh": "手指",
+      "pos": "n."
+    },
+    "from": {
+      "lemma": "from",
+      "zh": "來自",
+      "pos": "prep."
+    },
+    "gives": {
+      "lemma": "give",
+      "zh": "給予",
+      "pos": "v."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "hits": {
+      "lemma": "hit",
+      "zh": "碰到",
+      "pos": "v."
+    },
+    "key": {
+      "lemma": "key",
+      "zh": "按鍵",
+      "pos": "n."
+    },
+    "keyboard": {
+      "lemma": "keyboard",
+      "zh": "鍵盤",
+      "pos": "n."
+    },
+    "letter": {
+      "lemma": "letter",
+      "zh": "字母",
+      "pos": "n."
+    },
+    "linear": {
+      "lemma": "linear",
+      "zh": "線性的",
+      "pos": "adj."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "mechanical": {
+      "lemma": "mechanical",
+      "zh": "機械式的",
+      "pos": "adj."
+    },
+    "move": {
+      "lemma": "move",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "press": {
+      "lemma": "press",
+      "zh": "按下",
+      "pos": "v."
+    },
+    "push": {
+      "lemma": "push",
+      "zh": "回推的力道",
+      "pos": "n."
+    },
+    "pushing": {
+      "lemma": "push",
+      "zh": "往下壓",
+      "pos": "v."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "screen": {
+      "lemma": "screen",
+      "zh": "螢幕",
+      "pos": "n."
+    },
+    "sharp": {
+      "lemma": "sharp",
+      "zh": "清脆的",
+      "pos": "adj."
+    },
+    "slowly": {
+      "lemma": "slow",
+      "zh": "慢慢地",
+      "pos": "adv."
+    },
+    "smooth": {
+      "lemma": "smooth",
+      "zh": "滑順的",
+      "pos": "adj."
+    },
+    "sound": {
+      "lemma": "sound",
+      "zh": "聲音",
+      "pos": "n."
+    },
+    "still": {
+      "lemma": "still",
+      "zh": "仍然",
+      "pos": "adv."
+    },
+    "switch": {
+      "lemma": "switch",
+      "zh": "軸體",
+      "pos": "n."
+    },
+    "tactile": {
+      "lemma": "tactile",
+      "zh": "有段落感的",
+      "pos": "adj."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "zh": "微小的",
+      "pos": "adj."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "too": {
+      "lemma": "too",
+      "zh": "也",
+      "pos": "adv."
+    },
+    "try": {
+      "lemma": "try",
+      "zh": "試試看",
+      "pos": "v."
+    },
+    "typing": {
+      "lemma": "type",
+      "zh": "打字",
+      "pos": "v."
+    },
+    "under": {
+      "lemma": "under",
+      "zh": "在……下方",
+      "pos": "prep."
+    },
+    "way": {
+      "lemma": "way",
+      "zh": "方向",
+      "pos": "n."
+    },
+    "while": {
+      "lemma": "while",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "without": {
+      "lemma": "without",
+      "zh": "沒有",
+      "pos": "prep."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

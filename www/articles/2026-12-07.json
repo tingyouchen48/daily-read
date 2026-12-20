@@ -1,0 +1,444 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "title": "The Sky That Never Gets Closer",
+  "hook_zh": "在《毀滅戰士》裡跑再遠，為什麼山還在原地？",
+  "category": "Gaming",
+  "source_title": "DOOM source code · R_DrawPlanes",
+  "source_url": "https://github.com/id-Software/DOOM/blob/master/linuxdoom-1.10/r_plane.c",
+  "sentences": [
+    {
+      "en": "Pick a mountain in the first Doom and run straight toward it.",
+      "zh": "在初代《毀滅戰士》裡挑一座山，朝它直直跑去。",
+      "simple_en": "Run at a mountain in Doom."
+    },
+    {
+      "en": "The walls rush past, but the mountain never gets any bigger.",
+      "zh": "牆壁從身旁飛快掠過，山卻一點也沒變大。",
+      "simple_en": "The walls move past you. The mountain stays the same size."
+    },
+    {
+      "en": "Now turn around.",
+      "zh": "現在轉過身來。",
+      "simple_en": "Face the other way."
+    },
+    {
+      "en": "The whole sky swings with you.",
+      "zh": "整片天空也跟著轉動。",
+      "simple_en": "Your view of the sky changes too."
+    },
+    {
+      "en": "A modern game might put a box around the world and paint the sky inside it.",
+      "zh": "現代遊戲可能會用一個盒子包住世界，把天空畫在盒子內側。",
+      "simple_en": "Some games draw the sky inside a big box."
+    },
+    {
+      "en": "That box is called a skybox.",
+      "zh": "這個盒子叫做天空盒。",
+      "simple_en": "Its name is a skybox."
+    },
+    {
+      "en": "Doom used a simpler trick.",
+      "zh": "《毀滅戰士》用了更簡單的技巧。",
+      "simple_en": "Doom had an easier way."
+    },
+    {
+      "en": "It took a wide picture and showed you one thin strip at a time.",
+      "zh": "它拿一張寬幅圖片，一次顯示一條細長的圖像。",
+      "simple_en": "It drew the sky in narrow pieces."
+    },
+    {
+      "en": "Each strip depended on the direction you faced.",
+      "zh": "每一條要畫什麼，取決於你面向哪裡。",
+      "simple_en": "The game used your viewing angle to pick each piece."
+    },
+    {
+      "en": "Your position on the map never came into it.",
+      "zh": "你在地圖上的位置完全無關緊要。",
+      "simple_en": "Your location did not matter."
+    },
+    {
+      "en": "That simple rule made a flat picture feel miles away.",
+      "zh": "這條簡單的規則讓平面圖片看起來遠在天邊。",
+      "simple_en": "A flat image looked very far away."
+    }
+  ],
+  "phrases": {
+    "turn around": {
+      "zh": "轉身",
+      "note": "指轉向背後。"
+    },
+    "at a time": {
+      "zh": "一次",
+      "note": "前面常接數量。"
+    },
+    "depended on": {
+      "zh": "取決於",
+      "note": "原形是 depend on。",
+      "lemma": "depend on"
+    },
+    "came into it": {
+      "zh": "與這件事有關",
+      "note": "前有 never，表示完全沒有影響。",
+      "lemma": "come into it"
+    },
+    "miles away": {
+      "zh": "非常遙遠",
+      "note": "強調距離感。"
+    }
+  },
+  "word_count": 100,
+  "reading_seconds": 50,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "any": {
+      "lemma": "any",
+      "zh": "絲毫",
+      "pos": "adv."
+    },
+    "around": {
+      "lemma": "around",
+      "zh": "轉身",
+      "pos": "adv."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "away": {
+      "lemma": "away",
+      "zh": "在遠處",
+      "pos": "adv."
+    },
+    "bigger": {
+      "lemma": "big",
+      "zh": "更大的",
+      "pos": "adj."
+    },
+    "box": {
+      "lemma": "box",
+      "zh": "箱子",
+      "pos": "n."
+    },
+    "but": {
+      "lemma": "but",
+      "zh": "但是",
+      "pos": "conj."
+    },
+    "came": {
+      "lemma": "come",
+      "zh": "出現",
+      "pos": "v."
+    },
+    "closer": {
+      "lemma": "close",
+      "zh": "更近",
+      "pos": "adv."
+    },
+    "depended": {
+      "lemma": "depend",
+      "zh": "取決於",
+      "pos": "v."
+    },
+    "direction": {
+      "lemma": "direction",
+      "zh": "方向",
+      "pos": "n."
+    },
+    "doom": {
+      "lemma": "doom",
+      "zh": "《毀滅戰士》",
+      "pos": "name"
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "faced": {
+      "lemma": "face",
+      "zh": "面向",
+      "pos": "v."
+    },
+    "feel": {
+      "lemma": "feel",
+      "zh": "感覺",
+      "pos": "v."
+    },
+    "first": {
+      "lemma": "first",
+      "zh": "第一個",
+      "pos": "adj."
+    },
+    "flat": {
+      "lemma": "flat",
+      "zh": "平面的",
+      "pos": "adj."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "gets": {
+      "lemma": "get",
+      "zh": "變得",
+      "pos": "v."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "inside": {
+      "lemma": "inside",
+      "zh": "在……內",
+      "pos": "prep."
+    },
+    "into": {
+      "lemma": "into",
+      "zh": "進入",
+      "pos": "prep."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "made": {
+      "lemma": "make",
+      "zh": "使",
+      "pos": "v."
+    },
+    "map": {
+      "lemma": "map",
+      "zh": "地圖",
+      "pos": "n."
+    },
+    "might": {
+      "lemma": "might",
+      "zh": "也許",
+      "pos": "aux."
+    },
+    "miles": {
+      "lemma": "mile",
+      "zh": "英里",
+      "pos": "n."
+    },
+    "modern": {
+      "lemma": "modern",
+      "zh": "現代的",
+      "pos": "adj."
+    },
+    "mountain": {
+      "lemma": "mountain",
+      "zh": "山",
+      "pos": "n."
+    },
+    "never": {
+      "lemma": "never",
+      "zh": "從未",
+      "pos": "adv."
+    },
+    "now": {
+      "lemma": "now",
+      "zh": "現在",
+      "pos": "adv."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "paint": {
+      "lemma": "paint",
+      "zh": "繪上",
+      "pos": "v."
+    },
+    "past": {
+      "lemma": "past",
+      "zh": "經過",
+      "pos": "prep."
+    },
+    "pick": {
+      "lemma": "pick",
+      "zh": "挑選",
+      "pos": "v."
+    },
+    "picture": {
+      "lemma": "picture",
+      "zh": "圖片",
+      "pos": "n."
+    },
+    "position": {
+      "lemma": "position",
+      "zh": "位置",
+      "pos": "n."
+    },
+    "put": {
+      "lemma": "put",
+      "zh": "放置",
+      "pos": "v."
+    },
+    "rule": {
+      "lemma": "rule",
+      "zh": "規則",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "跑",
+      "pos": "v."
+    },
+    "rush": {
+      "lemma": "rush",
+      "zh": "飛快掠過",
+      "pos": "v."
+    },
+    "showed": {
+      "lemma": "show",
+      "zh": "顯示",
+      "pos": "v."
+    },
+    "simple": {
+      "lemma": "simple",
+      "zh": "簡單的",
+      "pos": "adj."
+    },
+    "simpler": {
+      "lemma": "simple",
+      "zh": "更簡單的",
+      "pos": "adj."
+    },
+    "sky": {
+      "lemma": "sky",
+      "zh": "天空",
+      "pos": "n."
+    },
+    "straight": {
+      "lemma": "straight",
+      "zh": "筆直地",
+      "pos": "adv."
+    },
+    "strip": {
+      "lemma": "strip",
+      "zh": "細長的一條",
+      "pos": "n."
+    },
+    "swings": {
+      "lemma": "swing",
+      "zh": "轉動",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "thin": {
+      "lemma": "thin",
+      "zh": "細的",
+      "pos": "adj."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間",
+      "pos": "n."
+    },
+    "took": {
+      "lemma": "take",
+      "zh": "取用",
+      "pos": "v."
+    },
+    "toward": {
+      "lemma": "toward",
+      "zh": "朝向",
+      "pos": "prep."
+    },
+    "trick": {
+      "lemma": "trick",
+      "zh": "技巧",
+      "pos": "n."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉動",
+      "pos": "v."
+    },
+    "used": {
+      "lemma": "use",
+      "zh": "使用",
+      "pos": "v."
+    },
+    "walls": {
+      "lemma": "wall",
+      "zh": "牆壁",
+      "pos": "n."
+    },
+    "whole": {
+      "lemma": "whole",
+      "zh": "整個的",
+      "pos": "adj."
+    },
+    "wide": {
+      "lemma": "wide",
+      "zh": "寬的",
+      "pos": "adj."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "world": {
+      "lemma": "world",
+      "zh": "世界",
+      "pos": "n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    },
+    "skybox": {
+      "zh": "天空盒",
+      "pos": "n.",
+      "lemma": "skybox"
+    },
+    "called": {
+      "zh": "被稱為",
+      "pos": "v.",
+      "lemma": "call"
+    },
+    "is": {
+      "zh": "是",
+      "pos": "v.",
+      "lemma": "be"
+    }
+  }
+}

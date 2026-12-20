@@ -1,0 +1,418 @@
+{
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "title": "Quiet Made of Sound",
+  "hook_zh": "耳機竟然能用聲音讓世界安靜下來。",
+  "category": "Tech",
+  "source_title": "How Do Noise Cancelling Headphones Work?",
+  "source_url": "https://www.bose.com/stories/how-do-noise-cancelling-headphones-work",
+  "sentences": [
+    {
+      "en": "Put on your headphones during a flight and listen to the low hum of the engines.",
+      "zh": "搭飛機時戴上耳機，聽聽引擎低沉的嗡嗡聲。",
+      "simple_en": "Listen to the engine sound on a plane."
+    },
+    {
+      "en": "Switch on active noise cancellation, or ANC.",
+      "zh": "打開主動降噪，也就是 ANC。",
+      "simple_en": "Turn on ANC."
+    },
+    {
+      "en": "The hum fades away.",
+      "zh": "嗡嗡聲逐漸變小。",
+      "simple_en": "The sound gets quieter."
+    },
+    {
+      "en": "Here is the strange part.",
+      "zh": "奇妙的地方來了。",
+      "simple_en": "This may surprise you."
+    },
+    {
+      "en": "Your headphones just added more sound.",
+      "zh": "耳機其實又加了聲音進去。",
+      "simple_en": "The headphones made another sound."
+    },
+    {
+      "en": "Tiny microphones pick up the noise around you.",
+      "zh": "小小的麥克風收進周圍的噪音。",
+      "simple_en": "Small microphones hear the noise."
+    },
+    {
+      "en": "The headphones make a wave that goes down when the noise wave goes up.",
+      "zh": "噪音的聲波往上時，耳機就產生一道往下的波。",
+      "simple_en": "The new wave moves the other way."
+    },
+    {
+      "en": "When the two meet at your ear, they can cancel each other out.",
+      "zh": "兩道波在耳朵裡相遇時，就能互相抵銷。",
+      "simple_en": "Together the waves can make less noise."
+    },
+    {
+      "en": "A steady hum is easy to follow.",
+      "zh": "穩定的嗡嗡聲很容易跟上。",
+      "simple_en": "A regular sound is easier to match."
+    },
+    {
+      "en": "A sudden laugh from the next seat is much harder to catch.",
+      "zh": "隔壁座位突然傳來的笑聲就難掌握多了。",
+      "simple_en": "A quick laugh is harder to match."
+    }
+  ],
+  "phrases": {
+    "put on": {
+      "zh": "戴上",
+      "note": "指戴上耳機。"
+    },
+    "switch on": {
+      "zh": "開啟",
+      "note": "用於電器或功能。"
+    },
+    "fades away": {
+      "zh": "逐漸消失",
+      "note": "聲音慢慢變小。",
+      "lemma": "fade away"
+    },
+    "pick up": {
+      "zh": "接收到",
+      "note": "指麥克風收音。"
+    },
+    "cancel each other out": {
+      "zh": "互相抵銷",
+      "note": "兩個相反的作用彼此抵消。"
+    }
+  },
+  "word_count": 92,
+  "reading_seconds": 46,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "active": {
+      "lemma": "active",
+      "zh": "主動的",
+      "pos": "adj."
+    },
+    "added": {
+      "lemma": "add",
+      "zh": "加入",
+      "pos": "v."
+    },
+    "anc": {
+      "lemma": "anc",
+      "zh": "主動降噪",
+      "pos": "name"
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "around": {
+      "lemma": "around",
+      "zh": "在……周圍",
+      "pos": "prep."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "away": {
+      "lemma": "away",
+      "zh": "在遠處",
+      "pos": "adv."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "能夠",
+      "pos": "aux."
+    },
+    "cancel": {
+      "lemma": "cancel",
+      "zh": "抵銷",
+      "pos": "v."
+    },
+    "cancellation": {
+      "lemma": "cancellation",
+      "zh": "消除",
+      "pos": "n."
+    },
+    "catch": {
+      "lemma": "catch",
+      "zh": "捕捉",
+      "pos": "v."
+    },
+    "down": {
+      "lemma": "down",
+      "zh": "往下",
+      "pos": "adv."
+    },
+    "during": {
+      "lemma": "during",
+      "zh": "在……期間",
+      "pos": "prep."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "ear": {
+      "lemma": "ear",
+      "zh": "耳朵",
+      "pos": "n."
+    },
+    "easy": {
+      "lemma": "easy",
+      "zh": "容易的",
+      "pos": "adj."
+    },
+    "engines": {
+      "lemma": "engine",
+      "zh": "引擎",
+      "pos": "n."
+    },
+    "fades": {
+      "lemma": "fade",
+      "zh": "逐漸變弱",
+      "pos": "v."
+    },
+    "flight": {
+      "lemma": "flight",
+      "zh": "航程",
+      "pos": "n."
+    },
+    "follow": {
+      "lemma": "follow",
+      "zh": "跟上",
+      "pos": "v."
+    },
+    "from": {
+      "lemma": "from",
+      "zh": "來自",
+      "pos": "prep."
+    },
+    "goes": {
+      "lemma": "go",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "harder": {
+      "lemma": "hard",
+      "zh": "更難的",
+      "pos": "adj."
+    },
+    "headphones": {
+      "lemma": "headphones",
+      "zh": "耳機",
+      "pos": "n."
+    },
+    "here": {
+      "lemma": "here",
+      "zh": "這裡",
+      "pos": "adv."
+    },
+    "hum": {
+      "lemma": "hum",
+      "zh": "嗡嗡聲",
+      "pos": "n."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "laugh": {
+      "lemma": "laugh",
+      "zh": "笑聲",
+      "pos": "n."
+    },
+    "listen": {
+      "lemma": "listen",
+      "zh": "聽",
+      "pos": "v."
+    },
+    "low": {
+      "lemma": "low",
+      "zh": "低沉的",
+      "pos": "adj."
+    },
+    "made": {
+      "lemma": "make",
+      "zh": "使",
+      "pos": "v."
+    },
+    "make": {
+      "lemma": "make",
+      "zh": "製作",
+      "pos": "v."
+    },
+    "meet": {
+      "lemma": "meet",
+      "zh": "相遇",
+      "pos": "v."
+    },
+    "microphones": {
+      "lemma": "microphone",
+      "zh": "麥克風",
+      "pos": "n."
+    },
+    "more": {
+      "lemma": "more",
+      "zh": "更多的",
+      "pos": "det."
+    },
+    "much": {
+      "lemma": "much",
+      "zh": "很大程度",
+      "pos": "adv."
+    },
+    "next": {
+      "lemma": "next",
+      "zh": "下一個",
+      "pos": "adj."
+    },
+    "noise": {
+      "lemma": "noise",
+      "zh": "噪音",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "開啟",
+      "pos": "adv."
+    },
+    "or": {
+      "lemma": "or",
+      "zh": "或者",
+      "pos": "conj."
+    },
+    "other": {
+      "lemma": "other",
+      "zh": "其他的",
+      "pos": "det."
+    },
+    "out": {
+      "lemma": "out",
+      "zh": "向外",
+      "pos": "adv."
+    },
+    "part": {
+      "lemma": "part",
+      "zh": "部分",
+      "pos": "n."
+    },
+    "pick": {
+      "lemma": "pick",
+      "zh": "接收",
+      "pos": "v."
+    },
+    "put": {
+      "lemma": "put",
+      "zh": "戴上",
+      "pos": "v."
+    },
+    "quiet": {
+      "lemma": "quiet",
+      "zh": "安靜的",
+      "pos": "adj."
+    },
+    "seat": {
+      "lemma": "seat",
+      "zh": "座位",
+      "pos": "n."
+    },
+    "sound": {
+      "lemma": "sound",
+      "zh": "聲音",
+      "pos": "n."
+    },
+    "steady": {
+      "lemma": "steady",
+      "zh": "穩定的",
+      "pos": "adj."
+    },
+    "strange": {
+      "lemma": "strange",
+      "zh": "奇怪的",
+      "pos": "adj."
+    },
+    "sudden": {
+      "lemma": "sudden",
+      "zh": "突然的",
+      "pos": "adj."
+    },
+    "switch": {
+      "lemma": "switch",
+      "zh": "開啟",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "they": {
+      "lemma": "they",
+      "zh": "它們",
+      "pos": "pron."
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "zh": "微小的",
+      "pos": "adj."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "two": {
+      "lemma": "two",
+      "zh": "二",
+      "pos": "num."
+    },
+    "up": {
+      "lemma": "up",
+      "zh": "向上",
+      "pos": "adv."
+    },
+    "wave": {
+      "lemma": "wave",
+      "zh": "聲波",
+      "pos": "n."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

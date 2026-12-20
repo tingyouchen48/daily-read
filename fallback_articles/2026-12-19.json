@@ -1,0 +1,419 @@
+{
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "title": "A Cat Hidden in the Noise",
+  "hook_zh": "滿螢幕的雜訊，怎麼一步步變成一隻貓？",
+  "category": "AI",
+  "source_title": "The Annotated Diffusion Model",
+  "source_url": "https://huggingface.co/blog/annotated-diffusion",
+  "sentences": [
+    {
+      "en": "Ask an image model for a cat in a red hat.",
+      "zh": "請影像模型畫一隻戴紅帽的貓。",
+      "simple_en": "Tell the model to draw a cat with a red hat."
+    },
+    {
+      "en": "A diffusion model may start with something that looks like snow on an old TV.",
+      "zh": "擴散模型的起點可能很像老電視的雪花畫面。",
+      "simple_en": "It can begin with random dots."
+    },
+    {
+      "en": "There is no cat hiding in those dots.",
+      "zh": "那些點裡並沒有藏著貓。",
+      "simple_en": "No cat is there yet."
+    },
+    {
+      "en": "During training, the model saw pictures with different amounts of noise added to them.",
+      "zh": "訓練時，模型看過加入不同程度雜訊的圖片。",
+      "simple_en": "The model learned from noisy pictures."
+    },
+    {
+      "en": "It learned to guess what noise was there.",
+      "zh": "它學會推測裡面有哪些雜訊。",
+      "simple_en": "It learned to spot noise."
+    },
+    {
+      "en": "Now it can use that skill to take small steps toward a clear picture.",
+      "zh": "現在它可以利用這項能力，一小步一小步畫出清楚的圖。",
+      "simple_en": "It slowly builds a clear image."
+    },
+    {
+      "en": "Your words help guide each step.",
+      "zh": "你的文字會引導每一步。",
+      "simple_en": "The text helps shape the picture."
+    },
+    {
+      "en": "Start with a different set of dots, and the same words might give you a very different cat.",
+      "zh": "換一組點當起點，同樣的文字可能就會畫出完全不同的貓。",
+      "simple_en": "New starting dots can change the cat."
+    }
+  ],
+  "phrases": {
+    "start with": {
+      "zh": "從……開始",
+      "note": "說明最初的素材。"
+    },
+    "looks like": {
+      "zh": "看起來像",
+      "note": "用來比較外觀。",
+      "lemma": "look like"
+    },
+    "amounts of": {
+      "zh": "不同份量的",
+      "note": "後面接不可數名詞。"
+    },
+    "take small steps": {
+      "zh": "循序漸進",
+      "note": "比喻一點一點地進行。"
+    }
+  },
+  "word_count": 94,
+  "reading_seconds": 47,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "added": {
+      "lemma": "add",
+      "zh": "被加入",
+      "pos": "v."
+    },
+    "amounts": {
+      "lemma": "amount",
+      "zh": "份量",
+      "pos": "n."
+    },
+    "an": {
+      "lemma": "an",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "ask": {
+      "lemma": "ask",
+      "zh": "請求",
+      "pos": "v."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "cat": {
+      "lemma": "cat",
+      "zh": "貓",
+      "pos": "n."
+    },
+    "clear": {
+      "lemma": "clear",
+      "zh": "清除",
+      "pos": "v."
+    },
+    "different": {
+      "lemma": "different",
+      "zh": "不同的",
+      "pos": "adj."
+    },
+    "diffusion": {
+      "lemma": "diffusion",
+      "zh": "擴散",
+      "pos": "n."
+    },
+    "dots": {
+      "lemma": "dot",
+      "zh": "小點",
+      "pos": "n."
+    },
+    "during": {
+      "lemma": "during",
+      "zh": "在……期間",
+      "pos": "prep."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "give": {
+      "lemma": "give",
+      "zh": "給",
+      "pos": "v."
+    },
+    "guess": {
+      "lemma": "guess",
+      "zh": "推測",
+      "pos": "v."
+    },
+    "guide": {
+      "lemma": "guide",
+      "zh": "引導",
+      "pos": "v."
+    },
+    "hat": {
+      "lemma": "hat",
+      "zh": "帽子",
+      "pos": "n."
+    },
+    "help": {
+      "lemma": "help",
+      "zh": "幫助",
+      "pos": "v."
+    },
+    "hidden": {
+      "lemma": "hide",
+      "zh": "隱藏的",
+      "pos": "adj."
+    },
+    "hiding": {
+      "lemma": "hide",
+      "zh": "藏身",
+      "pos": "v."
+    },
+    "image": {
+      "lemma": "image",
+      "zh": "影像",
+      "pos": "n."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "learned": {
+      "lemma": "learn",
+      "zh": "學會",
+      "pos": "v."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "looks": {
+      "lemma": "look",
+      "zh": "看",
+      "pos": "v."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "might": {
+      "lemma": "might",
+      "zh": "也許",
+      "pos": "aux."
+    },
+    "model": {
+      "lemma": "model",
+      "zh": "模型",
+      "pos": "n."
+    },
+    "no": {
+      "lemma": "no",
+      "zh": "沒有",
+      "pos": "det."
+    },
+    "noise": {
+      "lemma": "noise",
+      "zh": "雜訊",
+      "pos": "n."
+    },
+    "now": {
+      "lemma": "now",
+      "zh": "現在",
+      "pos": "adv."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "old": {
+      "lemma": "old",
+      "zh": "舊的",
+      "pos": "adj."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "picture": {
+      "lemma": "picture",
+      "zh": "圖片",
+      "pos": "n."
+    },
+    "pictures": {
+      "lemma": "picture",
+      "zh": "圖片",
+      "pos": "n."
+    },
+    "red": {
+      "lemma": "red",
+      "zh": "紅色的",
+      "pos": "adj."
+    },
+    "same": {
+      "lemma": "same",
+      "zh": "相同的",
+      "pos": "adj."
+    },
+    "saw": {
+      "lemma": "see",
+      "zh": "看過",
+      "pos": "v."
+    },
+    "set": {
+      "lemma": "set",
+      "zh": "一組",
+      "pos": "n."
+    },
+    "skill": {
+      "lemma": "skill",
+      "zh": "能力",
+      "pos": "n."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "snow": {
+      "lemma": "snow",
+      "zh": "雪花雜訊",
+      "pos": "n."
+    },
+    "something": {
+      "lemma": "something",
+      "zh": "某個東西",
+      "pos": "pron."
+    },
+    "start": {
+      "lemma": "start",
+      "zh": "開始",
+      "pos": "v."
+    },
+    "step": {
+      "lemma": "step",
+      "zh": "步驟",
+      "pos": "n."
+    },
+    "steps": {
+      "lemma": "step",
+      "zh": "步驟",
+      "pos": "n."
+    },
+    "take": {
+      "lemma": "take",
+      "zh": "邁出",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "them": {
+      "lemma": "them",
+      "zh": "它們",
+      "pos": "pron."
+    },
+    "there": {
+      "lemma": "there",
+      "zh": "那裡",
+      "pos": "adv."
+    },
+    "those": {
+      "lemma": "those",
+      "zh": "那些",
+      "pos": "det."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "toward": {
+      "lemma": "toward",
+      "zh": "朝向",
+      "pos": "prep."
+    },
+    "training": {
+      "lemma": "train",
+      "zh": "訓練",
+      "pos": "n."
+    },
+    "tv": {
+      "lemma": "tv",
+      "zh": "電視",
+      "pos": "name"
+    },
+    "use": {
+      "lemma": "use",
+      "zh": "運用",
+      "pos": "v."
+    },
+    "very": {
+      "lemma": "very",
+      "zh": "非常",
+      "pos": "adv."
+    },
+    "was": {
+      "lemma": "be",
+      "zh": "當時是",
+      "pos": "v."
+    },
+    "what": {
+      "lemma": "what",
+      "zh": "什麼",
+      "pos": "pron."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "words": {
+      "lemma": "word",
+      "zh": "文字",
+      "pos": "n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

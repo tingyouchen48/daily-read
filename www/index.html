@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060807">
+  <meta name="description" content="A minute of English, every day. Short reads on games, AI and technology with offline word help.">
+  <title>Daily Read</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 8Q9 7 16.7 12V31Q9 26 2 27ZM34 8Q27 7 19.3 12V31Q27 26 34 27Z"/><path d="M10 3Q15 4 18 8Q21 4 26 3V6Q21 7 18 10Q15 7 10 6Z"/></svg>Daily Read</div>
+    <div class="tools">
+      <button id="type" aria-label="Reading appearance" aria-haspopup="dialog">Aa</button>
+      <button data-icon="settings" id="settings" aria-label="Settings" aria-haspopup="dialog"></button>
+    </div>
+  </header>
+  <main>
+    <p id="loading" role="status">Opening your read…</p>
+    <section id="review" lang="zh-Hant" hidden>
+      <div class="row"><button id="reviewTitle" aria-expanded="true" aria-controls="card"></button>
+        <button id="skip">先略過</button></div>
+      <div id="card" aria-live="polite"></div>
+    </section>
+    <article hidden>
+      <div class="cover"><img alt="" id="cover"></div>
+      <div class="meta"><span class="pill" id="category"></span><time></time><i></i><span id="duration"></span></div>
+      <h1></h1>
+      <div class="actions">
+        <div class="audio">
+          <button id="listen"></button>
+          <label class="rate"><select aria-label="Listening speed" id="rate">
+            <option value="0.75">0.75×</option><option value="0.9">0.9×</option><option value="1">1.0×</option>
+          </select></label>
+        </div>
+        <button id="tap" role="switch" aria-label="Tap to translate"></button>
+      </div>
+      <div class="segment" id="difficulty" lang="zh-Hant" role="group" aria-label="英文難度">
+        <button aria-pressed="true">自然原文</button><button aria-pressed="false">白話簡單版</button>
+      </div>
+      <div id="reading"></div>
+      <button id="like" class="secondary" lang="zh-Hant" aria-pressed="false">👍 喜歡這類題材</button>
+      <a id="source" lang="zh-Hant" target="_blank" rel="noopener noreferrer">延伸閱讀：原始英文來源 ↗</a>
+    </article>
+  </main>
+  <nav aria-label="Reading navigation">
+    <div>
+      <button id="today" data-icon="book">Today</button>
+      <button id="archive" data-icon="layers">Archive</button>
+      <button id="book" data-icon="bookmark">Wordbook</button>
+      <button id="paste" data-icon="paste" lang="zh-Hant">貼上英文</button>
+    </div>
+  </nav>
+  <button lang="zh-Hant" id="selection" hidden>翻譯選取內容</button>
+  <dialog aria-labelledby="heading">
+    <div class="handle"></div>
+    <div class="sheetTop">
+      <h2 id="heading"></h2>
+      <button id="close" data-icon="close" aria-label="Close"></button>
+    </div>
+    <div id="panel"></div>
+    <div id="notice" role="status"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

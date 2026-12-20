@@ -1,0 +1,423 @@
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "title": "How a Pig Became a Creeper",
+  "hook_zh": "《Minecraft》最令人緊張的嘶嘶聲，竟然始於一隻豬。",
+  "category": "Gaming",
+  "source_title": "Meet the Creeper · Minecraft",
+  "source_url": "https://www.minecraft.net/en-us/article/meet-creeper",
+  "sentences": [
+    {
+      "en": "You hear a soft hiss behind you.",
+      "zh": "你聽見身後傳來輕輕的嘶嘶聲。",
+      "simple_en": "Something hisses behind you."
+    },
+    {
+      "en": "If you play Minecraft, you know exactly what comes next.",
+      "zh": "如果你玩過 Minecraft，就很清楚接下來會發生什麼事。",
+      "simple_en": "Minecraft players know what will happen."
+    },
+    {
+      "en": "But did you know that the Creeper started out as a pig?",
+      "zh": "但你知道苦力怕最初其實是一隻豬嗎？",
+      "simple_en": "The first Creeper came from a pig."
+    },
+    {
+      "en": "One day, the creator of Minecraft was trying to build a pig out of blocks.",
+      "zh": "有一天，Minecraft 的創作者正試著用方塊做出一隻豬。",
+      "simple_en": "The game maker tried to make a blocky pig."
+    },
+    {
+      "en": "He got the shape wrong.",
+      "zh": "他把形狀弄錯了。",
+      "simple_en": "The shape was a mistake."
+    },
+    {
+      "en": "Instead of a long, low body, the pig had a tall, thin one with four little feet at the bottom.",
+      "zh": "這隻豬的身體又高又瘦，底下長了四隻小腳，和原本矮長的模樣差了好多。",
+      "simple_en": "The pig stood tall on four small feet."
+    },
+    {
+      "en": "He liked the strange shape enough to keep it.",
+      "zh": "他覺得這怪模樣挺有意思，便保留了下來。",
+      "simple_en": "He liked it and kept it."
+    },
+    {
+      "en": "That funny little mistake became the green monster that can blow up your house in seconds.",
+      "zh": "那個有趣的小失誤，變成了能在幾秒內炸掉你房子的綠色怪物。",
+      "simple_en": "The mistake became a green monster that can destroy your home."
+    }
+  ],
+  "phrases": {
+    "comes next": {
+      "zh": "接著發生",
+      "note": "在 what 後面表示接下來會發生的事。",
+      "lemma": "come next"
+    },
+    "started out as": {
+      "zh": "起初是",
+      "note": "用來說明事物最早的樣貌。",
+      "lemma": "start out as"
+    },
+    "out of": {
+      "zh": "用……做成",
+      "note": "指出製作的材料。"
+    },
+    "instead of": {
+      "zh": "而非；取代",
+      "note": "把實際結果與原本預期作對照。"
+    },
+    "at the bottom": {
+      "zh": "在底部",
+      "note": "表示物體最下面的地方。"
+    },
+    "blow up": {
+      "zh": "炸毀",
+      "note": "這裡是爆炸造成的破壞。"
+    },
+    "in seconds": {
+      "zh": "短短幾秒內",
+      "note": "強調速度之快。"
+    }
+  },
+  "word_count": 94,
+  "reading_seconds": 47,
+  "cover": "creeper",
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "如同",
+      "pos": "prep."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "became": {
+      "lemma": "become",
+      "zh": "變成",
+      "pos": "v."
+    },
+    "behind": {
+      "lemma": "behind",
+      "zh": "在……後面",
+      "pos": "prep."
+    },
+    "blocks": {
+      "lemma": "block",
+      "zh": "方塊",
+      "pos": "n."
+    },
+    "blow": {
+      "lemma": "blow",
+      "zh": "炸開",
+      "pos": "v."
+    },
+    "body": {
+      "lemma": "body",
+      "zh": "身體",
+      "pos": "n."
+    },
+    "bottom": {
+      "lemma": "bottom",
+      "zh": "底部",
+      "pos": "n."
+    },
+    "build": {
+      "lemma": "build",
+      "zh": "製作",
+      "pos": "v."
+    },
+    "but": {
+      "lemma": "but",
+      "zh": "不過",
+      "pos": "conj."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "comes": {
+      "lemma": "come",
+      "zh": "發生",
+      "pos": "v."
+    },
+    "creator": {
+      "lemma": "creator",
+      "zh": "創作者",
+      "pos": "n."
+    },
+    "creeper": {
+      "lemma": "creeper",
+      "zh": "苦力怕",
+      "pos": "name"
+    },
+    "day": {
+      "lemma": "day",
+      "zh": "天",
+      "pos": "n."
+    },
+    "did": {
+      "lemma": "do",
+      "zh": "過去式疑問助動詞",
+      "pos": "v."
+    },
+    "enough": {
+      "lemma": "enough",
+      "zh": "到……的程度",
+      "pos": "adv."
+    },
+    "exactly": {
+      "lemma": "exact",
+      "zh": "清楚地",
+      "pos": "adv."
+    },
+    "feet": {
+      "lemma": "foot",
+      "zh": "腳",
+      "pos": "n."
+    },
+    "four": {
+      "lemma": "four",
+      "zh": "四",
+      "pos": "num."
+    },
+    "funny": {
+      "lemma": "funny",
+      "zh": "有趣的",
+      "pos": "adj."
+    },
+    "got": {
+      "lemma": "get",
+      "zh": "把……弄得",
+      "pos": "v."
+    },
+    "green": {
+      "lemma": "green",
+      "zh": "綠色的",
+      "pos": "adj."
+    },
+    "had": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "he": {
+      "lemma": "he",
+      "zh": "他（遊戲創作者）",
+      "pos": "pron."
+    },
+    "hear": {
+      "lemma": "hear",
+      "zh": "聽見",
+      "pos": "v."
+    },
+    "hiss": {
+      "lemma": "hiss",
+      "zh": "嘶嘶聲",
+      "pos": "n."
+    },
+    "house": {
+      "lemma": "house",
+      "zh": "房子",
+      "pos": "n."
+    },
+    "how": {
+      "lemma": "how",
+      "zh": "如何",
+      "pos": "adv."
+    },
+    "if": {
+      "lemma": "if",
+      "zh": "如果",
+      "pos": "conj."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "instead": {
+      "lemma": "instead",
+      "zh": "反而",
+      "pos": "adv."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "keep": {
+      "lemma": "keep",
+      "zh": "保留",
+      "pos": "v."
+    },
+    "know": {
+      "lemma": "know",
+      "zh": "知道",
+      "pos": "v."
+    },
+    "liked": {
+      "lemma": "like",
+      "zh": "喜歡",
+      "pos": "v."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "long": {
+      "lemma": "long",
+      "zh": "長的",
+      "pos": "adj."
+    },
+    "low": {
+      "lemma": "low",
+      "zh": "矮的",
+      "pos": "adj."
+    },
+    "minecraft": {
+      "lemma": "minecraft",
+      "zh": "《我的世界》",
+      "pos": "name"
+    },
+    "mistake": {
+      "lemma": "mistake",
+      "zh": "失誤",
+      "pos": "n."
+    },
+    "monster": {
+      "lemma": "monster",
+      "zh": "怪物",
+      "pos": "n."
+    },
+    "next": {
+      "lemma": "next",
+      "zh": "下一個",
+      "pos": "adj."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一個；代指前面的身體",
+      "pos": "num. / pron."
+    },
+    "out": {
+      "lemma": "out",
+      "zh": "向外",
+      "pos": "adv."
+    },
+    "pig": {
+      "lemma": "pig",
+      "zh": "豬",
+      "pos": "n."
+    },
+    "play": {
+      "lemma": "play",
+      "zh": "玩",
+      "pos": "v."
+    },
+    "seconds": {
+      "lemma": "second",
+      "zh": "秒",
+      "pos": "n."
+    },
+    "shape": {
+      "lemma": "shape",
+      "zh": "形狀",
+      "pos": "n."
+    },
+    "soft": {
+      "lemma": "soft",
+      "zh": "輕柔的",
+      "pos": "adj."
+    },
+    "started": {
+      "lemma": "start",
+      "zh": "起初是",
+      "pos": "v."
+    },
+    "strange": {
+      "lemma": "strange",
+      "zh": "奇怪的",
+      "pos": "adj."
+    },
+    "tall": {
+      "lemma": "tall",
+      "zh": "高的",
+      "pos": "adj."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "引導子句；那個",
+      "pos": "conj. / det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "thin": {
+      "lemma": "thin",
+      "zh": "瘦的",
+      "pos": "adj."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "trying": {
+      "lemma": "try",
+      "zh": "嘗試",
+      "pos": "v."
+    },
+    "up": {
+      "lemma": "up",
+      "zh": "向上",
+      "pos": "adv."
+    },
+    "was": {
+      "lemma": "be",
+      "zh": "當時是",
+      "pos": "v."
+    },
+    "what": {
+      "lemma": "what",
+      "zh": "什麼事",
+      "pos": "pron."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "wrong": {
+      "lemma": "wrong",
+      "zh": "錯誤的",
+      "pos": "adj."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

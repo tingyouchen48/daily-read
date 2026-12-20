@@ -1,0 +1,429 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "title": "Why Black Saves Power on OLED",
+  "hook_zh": "把背景換成全黑，真的比較省電嗎？",
+  "category": "Tech",
+  "source_title": "Dark mode and phone battery life · Purdue University",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2021/dark-mode-may-not-save-your-phones-battery-life-as-much-as-you-think-but-there-are-a-few-silver-linings",
+  "sentences": [
+    {
+      "en": "Open a photo of the night sky on an OLED phone.",
+      "zh": "在 OLED 手機上打開一張夜空照片。",
+      "simple_en": "Look at a picture of stars on your phone."
+    },
+    {
+      "en": "Each star shines because tiny parts of the screen make their own light.",
+      "zh": "螢幕上細小的元件會自己發光，所以每顆星都亮著。",
+      "simple_en": "Small parts of the screen light up the stars."
+    },
+    {
+      "en": "What about the black space between the stars?",
+      "zh": "星星之間的黑色區域呢？",
+      "simple_en": "How does the screen show black?"
+    },
+    {
+      "en": "A pixel showing true black can turn off its light completely.",
+      "zh": "顯示純黑的像素可以完全關閉發光。",
+      "simple_en": "A black pixel can stop giving off light."
+    },
+    {
+      "en": "That is why a dark page can save battery power on this kind of screen.",
+      "zh": "這就是深色頁面在這種螢幕上可以省電的原因。",
+      "simple_en": "A dark page can use less power on OLED."
+    },
+    {
+      "en": "But the size of the saving depends on how bright your screen is.",
+      "zh": "但能省多少還要看螢幕有多亮。",
+      "simple_en": "Screen brightness affects the result."
+    },
+    {
+      "en": "In a dim room, the difference may be small.",
+      "zh": "在昏暗的房間裡，差距可能很小。",
+      "simple_en": "You may save little power indoors."
+    },
+    {
+      "en": "Outside in bright sunlight, switching from a white page to a black one can help much more.",
+      "zh": "在戶外強光下，把白底換成黑底可能更有效果。",
+      "simple_en": "A black page can save more power in the sun."
+    }
+  ],
+  "phrases": {
+    "what about": {
+      "zh": "那……呢",
+      "note": "用來引出另一個問題。"
+    },
+    "turn off": {
+      "zh": "關閉",
+      "note": "此處指停止發光。"
+    },
+    "depends on": {
+      "zh": "取決於",
+      "note": "指出影響結果的條件。",
+      "lemma": "depend on"
+    },
+    "true black": {
+      "zh": "純黑",
+      "note": "指像素完全不發光的黑色。"
+    }
+  },
+  "word_count": 97,
+  "reading_seconds": 49,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "about": {
+      "lemma": "about",
+      "zh": "關於",
+      "pos": "prep."
+    },
+    "an": {
+      "lemma": "an",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "battery": {
+      "lemma": "battery",
+      "zh": "電池",
+      "pos": "n."
+    },
+    "be": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "because": {
+      "lemma": "because",
+      "zh": "因為",
+      "pos": "conj."
+    },
+    "between": {
+      "lemma": "between",
+      "zh": "在……之間",
+      "pos": "prep."
+    },
+    "black": {
+      "lemma": "black",
+      "zh": "黑色的",
+      "pos": "adj."
+    },
+    "bright": {
+      "lemma": "bright",
+      "zh": "亮的",
+      "pos": "adj."
+    },
+    "but": {
+      "lemma": "but",
+      "zh": "但是",
+      "pos": "conj."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "completely": {
+      "lemma": "complete",
+      "zh": "完全地",
+      "pos": "adv."
+    },
+    "dark": {
+      "lemma": "dark",
+      "zh": "深色的",
+      "pos": "adj."
+    },
+    "depends": {
+      "lemma": "depend",
+      "zh": "取決於",
+      "pos": "v."
+    },
+    "difference": {
+      "lemma": "difference",
+      "zh": "差異",
+      "pos": "n."
+    },
+    "dim": {
+      "lemma": "dim",
+      "zh": "昏暗的",
+      "pos": "adj."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "from": {
+      "lemma": "from",
+      "zh": "來自",
+      "pos": "prep."
+    },
+    "help": {
+      "lemma": "help",
+      "zh": "幫助",
+      "pos": "v."
+    },
+    "how": {
+      "lemma": "how",
+      "zh": "有多",
+      "pos": "adv."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "its": {
+      "lemma": "its",
+      "zh": "它的",
+      "pos": "det."
+    },
+    "kind": {
+      "lemma": "kind",
+      "zh": "種類",
+      "pos": "n."
+    },
+    "light": {
+      "lemma": "light",
+      "zh": "光",
+      "pos": "n."
+    },
+    "make": {
+      "lemma": "make",
+      "zh": "製作",
+      "pos": "v."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "more": {
+      "lemma": "more",
+      "zh": "更有效",
+      "pos": "adv."
+    },
+    "much": {
+      "lemma": "much",
+      "zh": "很大程度",
+      "pos": "adv."
+    },
+    "night": {
+      "lemma": "night",
+      "zh": "夜晚",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "off": {
+      "lemma": "off",
+      "zh": "關閉",
+      "pos": "adv."
+    },
+    "oled": {
+      "lemma": "oled",
+      "zh": "有機發光二極體",
+      "pos": "name"
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "open": {
+      "lemma": "open",
+      "zh": "打開",
+      "pos": "v."
+    },
+    "outside": {
+      "lemma": "outside",
+      "zh": "在戶外",
+      "pos": "adv."
+    },
+    "own": {
+      "lemma": "own",
+      "zh": "自己的",
+      "pos": "adj."
+    },
+    "page": {
+      "lemma": "page",
+      "zh": "頁面",
+      "pos": "n."
+    },
+    "parts": {
+      "lemma": "part",
+      "zh": "部分",
+      "pos": "n."
+    },
+    "phone": {
+      "lemma": "phone",
+      "zh": "手機",
+      "pos": "n."
+    },
+    "photo": {
+      "lemma": "photo",
+      "zh": "照片",
+      "pos": "n."
+    },
+    "pixel": {
+      "lemma": "pixel",
+      "zh": "像素",
+      "pos": "n."
+    },
+    "power": {
+      "lemma": "power",
+      "zh": "電力",
+      "pos": "n."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "save": {
+      "lemma": "save",
+      "zh": "節省",
+      "pos": "v."
+    },
+    "saves": {
+      "lemma": "save",
+      "zh": "省下",
+      "pos": "v."
+    },
+    "saving": {
+      "lemma": "saving",
+      "zh": "省下的電量",
+      "pos": "n."
+    },
+    "screen": {
+      "lemma": "screen",
+      "zh": "螢幕",
+      "pos": "n."
+    },
+    "shines": {
+      "lemma": "shine",
+      "zh": "發光",
+      "pos": "v."
+    },
+    "showing": {
+      "lemma": "show",
+      "zh": "顯示",
+      "pos": "v."
+    },
+    "size": {
+      "lemma": "size",
+      "zh": "大小",
+      "pos": "n."
+    },
+    "sky": {
+      "lemma": "sky",
+      "zh": "天空",
+      "pos": "n."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "space": {
+      "lemma": "space",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "star": {
+      "lemma": "star",
+      "zh": "星星",
+      "pos": "n."
+    },
+    "stars": {
+      "lemma": "star",
+      "zh": "星星",
+      "pos": "n."
+    },
+    "sunlight": {
+      "lemma": "sunlight",
+      "zh": "陽光",
+      "pos": "n."
+    },
+    "switching": {
+      "lemma": "switch",
+      "zh": "切換",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "their": {
+      "lemma": "their",
+      "zh": "它們的",
+      "pos": "det."
+    },
+    "this": {
+      "lemma": "this",
+      "zh": "這個",
+      "pos": "det."
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "zh": "微小的",
+      "pos": "adj."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "true": {
+      "lemma": "true",
+      "zh": "純正的",
+      "pos": "adj."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉動",
+      "pos": "v."
+    },
+    "what": {
+      "lemma": "what",
+      "zh": "什麼",
+      "pos": "pron."
+    },
+    "white": {
+      "lemma": "white",
+      "zh": "白色的",
+      "pos": "adj."
+    },
+    "why": {
+      "lemma": "why",
+      "zh": "為什麼",
+      "pos": "adv."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

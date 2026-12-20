@@ -1,0 +1,420 @@
+{
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "title": "Four Ghosts, Four Plans",
+  "hook_zh": "小精靈背後的四隻鬼，追你的方式各不相同。",
+  "category": "Gaming",
+  "source_title": "The Pac-Man Dossier",
+  "source_url": "https://phil.rodgers.ai/pacmandossier/",
+  "sentences": [
+    {
+      "en": "Turn a corner in Pac-Man and the red ghost is right behind you.",
+      "zh": "在《小精靈》裡轉個彎，紅鬼就緊跟在後。",
+      "simple_en": "The red ghost follows you around a corner."
+    },
+    {
+      "en": "The pink one seems to know where you are going.",
+      "zh": "粉紅鬼好像知道你要往哪裡去。",
+      "simple_en": "The pink ghost may be waiting ahead."
+    },
+    {
+      "en": "During a chase, each ghost has a different plan.",
+      "zh": "追逐時，每隻鬼都有不同的策略。",
+      "simple_en": "They chase you in different ways."
+    },
+    {
+      "en": "Blinky aims for your current spot.",
+      "zh": "紅鬼 Blinky 瞄準你現在的位置。",
+      "simple_en": "Blinky targets your position."
+    },
+    {
+      "en": "Pinky usually aims four squares ahead of you.",
+      "zh": "粉紅鬼 Pinky 通常瞄準你前方四格。",
+      "simple_en": "Pinky tries to get in front of you."
+    },
+    {
+      "en": "Inky uses both your position and the position of Blinky to pick a target.",
+      "zh": "藍鬼 Inky 會用你和紅鬼的位置來選擇目標。",
+      "simple_en": "Inky checks where you and Blinky are."
+    },
+    {
+      "en": "Clyde heads your way until he gets close.",
+      "zh": "橘鬼 Clyde 一路朝你前進，直到靠近你。",
+      "simple_en": "Clyde comes near you."
+    },
+    {
+      "en": "Then he turns toward his corner of the maze.",
+      "zh": "接著他就轉向迷宮中自己的角落。",
+      "simple_en": "Then he goes toward his own corner."
+    },
+    {
+      "en": "Together, four simple rules feel like a team trying to trap you.",
+      "zh": "四條簡單的規則合在一起，就像一支隊伍在設法包圍你。",
+      "simple_en": "It feels like the ghosts work together."
+    }
+  ],
+  "phrases": {
+    "right behind": {
+      "zh": "緊緊跟在後面",
+      "note": "right 在這裡加強語氣。"
+    },
+    "aims for": {
+      "zh": "把……當作目標",
+      "note": "指追蹤的位置。",
+      "lemma": "aim for"
+    },
+    "ahead of": {
+      "zh": "在……前方",
+      "note": "可用來表示相對位置。"
+    },
+    "heads your way": {
+      "zh": "朝你走來",
+      "note": "head 在這裡是動詞。",
+      "lemma": "head your way"
+    },
+    "gets close": {
+      "zh": "靠近",
+      "note": "指距離縮短。",
+      "lemma": "get close"
+    }
+  },
+  "word_count": 89,
+  "reading_seconds": 45,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "ahead": {
+      "lemma": "ahead",
+      "zh": "在前方",
+      "pos": "adv."
+    },
+    "aims": {
+      "lemma": "aim",
+      "zh": "瞄準",
+      "pos": "v."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "are": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "behind": {
+      "lemma": "behind",
+      "zh": "在……後面",
+      "pos": "prep."
+    },
+    "blinky": {
+      "lemma": "blinky",
+      "zh": "紅鬼",
+      "pos": "name"
+    },
+    "both": {
+      "lemma": "both",
+      "zh": "兩者都",
+      "pos": "det."
+    },
+    "chase": {
+      "lemma": "chase",
+      "zh": "追逐",
+      "pos": "n."
+    },
+    "close": {
+      "lemma": "close",
+      "zh": "接近",
+      "pos": "adv."
+    },
+    "clyde": {
+      "lemma": "clyde",
+      "zh": "橘鬼",
+      "pos": "name"
+    },
+    "corner": {
+      "lemma": "corner",
+      "zh": "角落",
+      "pos": "n."
+    },
+    "current": {
+      "lemma": "current",
+      "zh": "目前的",
+      "pos": "adj."
+    },
+    "different": {
+      "lemma": "different",
+      "zh": "不同的",
+      "pos": "adj."
+    },
+    "during": {
+      "lemma": "during",
+      "zh": "在……期間",
+      "pos": "prep."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "feel": {
+      "lemma": "feel",
+      "zh": "感覺",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "four": {
+      "lemma": "four",
+      "zh": "四",
+      "pos": "num."
+    },
+    "gets": {
+      "lemma": "get",
+      "zh": "變得",
+      "pos": "v."
+    },
+    "ghost": {
+      "lemma": "ghost",
+      "zh": "鬼",
+      "pos": "n."
+    },
+    "ghosts": {
+      "lemma": "ghost",
+      "zh": "鬼",
+      "pos": "n."
+    },
+    "going": {
+      "lemma": "go",
+      "zh": "前往",
+      "pos": "v."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "he": {
+      "lemma": "he",
+      "zh": "他",
+      "pos": "pron."
+    },
+    "heads": {
+      "lemma": "head",
+      "zh": "朝……前進",
+      "pos": "v."
+    },
+    "his": {
+      "lemma": "his",
+      "zh": "他的",
+      "pos": "det."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "inky": {
+      "lemma": "inky",
+      "zh": "藍鬼",
+      "pos": "name"
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "know": {
+      "lemma": "know",
+      "zh": "知道",
+      "pos": "v."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "maze": {
+      "lemma": "maze",
+      "zh": "迷宮",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "那一隻",
+      "pos": "n."
+    },
+    "pac-man": {
+      "lemma": "pac-man",
+      "zh": "《小精靈》",
+      "pos": "name"
+    },
+    "pick": {
+      "lemma": "pick",
+      "zh": "挑選",
+      "pos": "v."
+    },
+    "pink": {
+      "lemma": "pink",
+      "zh": "粉紅色的",
+      "pos": "adj."
+    },
+    "pinky": {
+      "lemma": "pinky",
+      "zh": "粉紅鬼",
+      "pos": "name"
+    },
+    "plan": {
+      "lemma": "plan",
+      "zh": "計畫",
+      "pos": "n."
+    },
+    "plans": {
+      "lemma": "plan",
+      "zh": "計畫",
+      "pos": "n."
+    },
+    "position": {
+      "lemma": "position",
+      "zh": "位置",
+      "pos": "n."
+    },
+    "red": {
+      "lemma": "red",
+      "zh": "紅色的",
+      "pos": "adj."
+    },
+    "right": {
+      "lemma": "right",
+      "zh": "緊緊地",
+      "pos": "adv."
+    },
+    "rules": {
+      "lemma": "rule",
+      "zh": "規則",
+      "pos": "n."
+    },
+    "seems": {
+      "lemma": "seem",
+      "zh": "似乎",
+      "pos": "v."
+    },
+    "simple": {
+      "lemma": "simple",
+      "zh": "簡單的",
+      "pos": "adj."
+    },
+    "spot": {
+      "lemma": "spot",
+      "zh": "位置",
+      "pos": "n."
+    },
+    "squares": {
+      "lemma": "square",
+      "zh": "方格",
+      "pos": "n."
+    },
+    "target": {
+      "lemma": "target",
+      "zh": "目標",
+      "pos": "n."
+    },
+    "team": {
+      "lemma": "team",
+      "zh": "團隊",
+      "pos": "n."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "then": {
+      "lemma": "then",
+      "zh": "接著",
+      "pos": "adv."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "together": {
+      "lemma": "together",
+      "zh": "合在一起",
+      "pos": "adv."
+    },
+    "toward": {
+      "lemma": "toward",
+      "zh": "朝向",
+      "pos": "prep."
+    },
+    "trap": {
+      "lemma": "trap",
+      "zh": "困住",
+      "pos": "v."
+    },
+    "trying": {
+      "lemma": "try",
+      "zh": "嘗試",
+      "pos": "v."
+    },
+    "turn": {
+      "lemma": "turn",
+      "zh": "轉過",
+      "pos": "v."
+    },
+    "turns": {
+      "lemma": "turn",
+      "zh": "轉向",
+      "pos": "v."
+    },
+    "until": {
+      "lemma": "until",
+      "zh": "直到",
+      "pos": "conj."
+    },
+    "uses": {
+      "lemma": "use",
+      "zh": "使用",
+      "pos": "v."
+    },
+    "usually": {
+      "lemma": "usual",
+      "zh": "通常",
+      "pos": "adv."
+    },
+    "way": {
+      "lemma": "way",
+      "zh": "方向",
+      "pos": "n."
+    },
+    "where": {
+      "lemma": "where",
+      "zh": "哪裡",
+      "pos": "pron."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

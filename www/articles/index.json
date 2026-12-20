@@ -1,0 +1,129 @@
+[
+  {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "title": "How a Pig Became a Creeper",
+    "hook_zh": "《Minecraft》最令人緊張的嘶嘶聲，竟然始於一隻豬。",
+    "category": "Gaming",
+    "word_count": 94,
+    "reading_seconds": 47,
+    "cover": "creeper"
+  },
+  {
+    "id": "2026-12-19",
+    "date": "2026-12-19",
+    "title": "A Cat Hidden in the Noise",
+    "hook_zh": "滿螢幕的雜訊，怎麼一步步變成一隻貓？",
+    "category": "AI",
+    "word_count": 94,
+    "reading_seconds": 47
+  },
+  {
+    "id": "2026-12-18",
+    "date": "2026-12-18",
+    "title": "Why a GPU Needs Thousands of Cores",
+    "hook_zh": "一片藍天，為什麼需要數千顆核心一起畫？",
+    "category": "Hardware",
+    "word_count": 97,
+    "reading_seconds": 49
+  },
+  {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "title": "A Window Through a Wall",
+    "hook_zh": "《傳送門》裡的洞，為什麼換個角度看也對得上？",
+    "category": "Gaming",
+    "word_count": 92,
+    "reading_seconds": 46
+  },
+  {
+    "id": "2026-12-16",
+    "date": "2026-12-16",
+    "title": "Why Black Saves Power on OLED",
+    "hook_zh": "把背景換成全黑，真的比較省電嗎？",
+    "category": "Tech",
+    "word_count": 97,
+    "reading_seconds": 49
+  },
+  {
+    "id": "2026-12-15",
+    "date": "2026-12-15",
+    "title": "A New Skill in 8GB",
+    "hook_zh": "只有 8GB 顯示記憶體，也能教模型新本事嗎？",
+    "category": "AI",
+    "word_count": 93,
+    "reading_seconds": 47
+  },
+  {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "title": "The Click Under Your Finger",
+    "hook_zh": "鍵盤按下去的那一下，手指到底感覺到了什麼？",
+    "category": "Hardware",
+    "word_count": 87,
+    "reading_seconds": 44
+  },
+  {
+    "id": "2026-12-13",
+    "date": "2026-12-13",
+    "title": "Four Ghosts, Four Plans",
+    "hook_zh": "小精靈背後的四隻鬼，追你的方式各不相同。",
+    "category": "Gaming",
+    "word_count": 89,
+    "reading_seconds": 45
+  },
+  {
+    "id": "2026-12-12",
+    "date": "2026-12-12",
+    "title": "Why a Chatbot Keeps Notes",
+    "hook_zh": "AI 回答到一半，怎麼記得前面說了什麼？",
+    "category": "AI",
+    "word_count": 91,
+    "reading_seconds": 46
+  },
+  {
+    "id": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "Quiet Made of Sound",
+    "hook_zh": "耳機竟然能用聲音讓世界安靜下來。",
+    "category": "Tech",
+    "word_count": 92,
+    "reading_seconds": 46
+  },
+  {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "title": "How Crash Fit a Jungle into Memory",
+    "hook_zh": "只有 2 MB 記憶體，怎麼裝下一整座叢林？",
+    "category": "Gaming",
+    "word_count": 92,
+    "reading_seconds": 46
+  },
+  {
+    "id": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "Why a Full SSD Slows Down",
+    "hook_zh": "硬碟快滿時，存一張照片為什麼得先搬家？",
+    "category": "Hardware",
+    "word_count": 95,
+    "reading_seconds": 48
+  },
+  {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "title": "Four Bits for a Big Idea",
+    "hook_zh": "把模型裡的數字變小，筆電也能跑大模型嗎？",
+    "category": "AI",
+    "word_count": 94,
+    "reading_seconds": 47
+  },
+  {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "title": "The Sky That Never Gets Closer",
+    "hook_zh": "在《毀滅戰士》裡跑再遠，為什麼山還在原地？",
+    "category": "Gaming",
+    "word_count": 100,
+    "reading_seconds": 50
+  }
+]

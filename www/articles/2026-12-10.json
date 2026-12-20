@@ -1,0 +1,452 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "title": "How Crash Fit a Jungle into Memory",
+  "hook_zh": "只有 2 MB 記憶體，怎麼裝下一整座叢林？",
+  "category": "Gaming",
+  "source_title": "War Stories · How Crash Bandicoot hacked the original PlayStation",
+  "source_url": "https://arstechnica.com/gaming/2021/09/war-stories-how-crash-bandicoot-hacked-the-original-playstation/",
+  "sentences": [
+    {
+      "en": "Crash Bandicoot runs past a tree, jumps over a hole and lands on a box.",
+      "zh": "袋狼大進擊的主角衝過樹旁，跳過坑洞，落在箱子上。",
+      "simple_en": "Crash runs, jumps and lands on a box."
+    },
+    {
+      "en": "Behind him, part of the jungle can already disappear from memory.",
+      "zh": "在他身後，部分叢林已經可以從記憶體中移除了。",
+      "simple_en": "The game can forget some trees behind him."
+    },
+    {
+      "en": "The first PlayStation had just two megabytes of main RAM.",
+      "zh": "初代 PlayStation 的主記憶體只有兩百萬位元組左右。",
+      "simple_en": "The PS1 had very little memory."
+    },
+    {
+      "en": "A whole level could be much bigger than that.",
+      "zh": "完整的關卡可能遠比這還大。",
+      "simple_en": "A level could need more space."
+    },
+    {
+      "en": "So the team broke each level into small pieces.",
+      "zh": "於是團隊把每一關拆成小塊。",
+      "simple_en": "They split the level into parts."
+    },
+    {
+      "en": "As Crash ran along the path, the game loaded new pieces from the CD.",
+      "zh": "袋狼沿著路前進時，遊戲會從光碟載入新的區塊。",
+      "simple_en": "The game read new parts from the disc as he ran."
+    },
+    {
+      "en": "Old pieces made room for the next bend in the road.",
+      "zh": "舊區塊騰出空間，讓下一個彎道能載入。",
+      "simple_en": "The next area took the place of an old one."
+    },
+    {
+      "en": "To the player, it all looked like one long run through the trees.",
+      "zh": "在玩家眼中，這就是一趟穿越樹林的長跑。",
+      "simple_en": "Players saw one long path through a forest."
+    }
+  ],
+  "phrases": {
+    "made room for": {
+      "zh": "為……騰出空間",
+      "note": "原形是 make room for。",
+      "lemma": "make room for"
+    },
+    "looked like": {
+      "zh": "看起來像",
+      "note": "後面描述看見的景象。",
+      "lemma": "look like"
+    },
+    "runs past": {
+      "zh": "跑過……旁邊",
+      "note": "past 表示經過。",
+      "lemma": "run past"
+    }
+  },
+  "word_count": 92,
+  "reading_seconds": 46,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "all": {
+      "lemma": "all",
+      "zh": "全部",
+      "pos": "det."
+    },
+    "along": {
+      "lemma": "along",
+      "zh": "沿著",
+      "pos": "prep."
+    },
+    "already": {
+      "lemma": "already",
+      "zh": "已經",
+      "pos": "adv."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "bandicoot": {
+      "lemma": "bandicoot",
+      "zh": "袋狼（遊戲角色名的一部分）",
+      "pos": "name"
+    },
+    "be": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "behind": {
+      "lemma": "behind",
+      "zh": "在……後面",
+      "pos": "prep."
+    },
+    "bend": {
+      "lemma": "bend",
+      "zh": "彎道",
+      "pos": "n."
+    },
+    "bigger": {
+      "lemma": "big",
+      "zh": "更大的",
+      "pos": "adj."
+    },
+    "box": {
+      "lemma": "box",
+      "zh": "箱子",
+      "pos": "n."
+    },
+    "broke": {
+      "lemma": "break",
+      "zh": "拆分",
+      "pos": "v."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "cd": {
+      "lemma": "cd",
+      "zh": "光碟",
+      "pos": "name"
+    },
+    "could": {
+      "lemma": "could",
+      "zh": "能夠",
+      "pos": "aux."
+    },
+    "crash": {
+      "lemma": "crash",
+      "zh": "袋狼主角",
+      "pos": "name"
+    },
+    "disappear": {
+      "lemma": "disappear",
+      "zh": "消失",
+      "pos": "v."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "first": {
+      "lemma": "first",
+      "zh": "第一個",
+      "pos": "adj."
+    },
+    "fit": {
+      "lemma": "fit",
+      "zh": "容納得下",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "from": {
+      "lemma": "from",
+      "zh": "來自",
+      "pos": "prep."
+    },
+    "game": {
+      "lemma": "game",
+      "zh": "遊戲",
+      "pos": "n."
+    },
+    "had": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "him": {
+      "lemma": "him",
+      "zh": "他",
+      "pos": "pron."
+    },
+    "hole": {
+      "lemma": "hole",
+      "zh": "坑洞",
+      "pos": "n."
+    },
+    "how": {
+      "lemma": "how",
+      "zh": "如何",
+      "pos": "adv."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "into": {
+      "lemma": "into",
+      "zh": "進入",
+      "pos": "prep."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "jumps": {
+      "lemma": "jump",
+      "zh": "跳起",
+      "pos": "v."
+    },
+    "jungle": {
+      "lemma": "jungle",
+      "zh": "叢林",
+      "pos": "n."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "lands": {
+      "lemma": "land",
+      "zh": "落下",
+      "pos": "v."
+    },
+    "level": {
+      "lemma": "level",
+      "zh": "關卡",
+      "pos": "n."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "loaded": {
+      "lemma": "load",
+      "zh": "載入",
+      "pos": "v."
+    },
+    "long": {
+      "lemma": "long",
+      "zh": "長的",
+      "pos": "adj."
+    },
+    "looked": {
+      "lemma": "look",
+      "zh": "看起來",
+      "pos": "v."
+    },
+    "made": {
+      "lemma": "make",
+      "zh": "騰出",
+      "pos": "v."
+    },
+    "main": {
+      "lemma": "main",
+      "zh": "主要的",
+      "pos": "adj."
+    },
+    "megabytes": {
+      "lemma": "megabyte",
+      "zh": "百萬位元組",
+      "pos": "n."
+    },
+    "memory": {
+      "lemma": "memory",
+      "zh": "記憶體",
+      "pos": "n."
+    },
+    "much": {
+      "lemma": "much",
+      "zh": "很大程度",
+      "pos": "adv."
+    },
+    "new": {
+      "lemma": "new",
+      "zh": "新的",
+      "pos": "adj."
+    },
+    "next": {
+      "lemma": "next",
+      "zh": "下一個",
+      "pos": "adj."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "old": {
+      "lemma": "old",
+      "zh": "舊的",
+      "pos": "adj."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "over": {
+      "lemma": "over",
+      "zh": "越過",
+      "pos": "prep."
+    },
+    "part": {
+      "lemma": "part",
+      "zh": "部分",
+      "pos": "n."
+    },
+    "past": {
+      "lemma": "past",
+      "zh": "經過",
+      "pos": "prep."
+    },
+    "path": {
+      "lemma": "path",
+      "zh": "路徑",
+      "pos": "n."
+    },
+    "pieces": {
+      "lemma": "piece",
+      "zh": "關卡區塊",
+      "pos": "n."
+    },
+    "player": {
+      "lemma": "player",
+      "zh": "玩家",
+      "pos": "n."
+    },
+    "playstation": {
+      "lemma": "playstation",
+      "zh": "索尼遊戲主機",
+      "pos": "name"
+    },
+    "ram": {
+      "lemma": "ram",
+      "zh": "隨機存取記憶體",
+      "pos": "name"
+    },
+    "ran": {
+      "lemma": "run",
+      "zh": "跑",
+      "pos": "v."
+    },
+    "road": {
+      "lemma": "road",
+      "zh": "道路",
+      "pos": "n."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "奔跑",
+      "pos": "n."
+    },
+    "runs": {
+      "lemma": "run",
+      "zh": "跑",
+      "pos": "v."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "so": {
+      "lemma": "so",
+      "zh": "所以",
+      "pos": "conj."
+    },
+    "team": {
+      "lemma": "team",
+      "zh": "團隊",
+      "pos": "n."
+    },
+    "than": {
+      "lemma": "than",
+      "zh": "比",
+      "pos": "prep."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "through": {
+      "lemma": "through",
+      "zh": "穿過",
+      "pos": "prep."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "tree": {
+      "lemma": "tree",
+      "zh": "樹",
+      "pos": "n."
+    },
+    "trees": {
+      "lemma": "tree",
+      "zh": "樹",
+      "pos": "n."
+    },
+    "two": {
+      "lemma": "two",
+      "zh": "二",
+      "pos": "num."
+    },
+    "whole": {
+      "lemma": "whole",
+      "zh": "完整的",
+      "pos": "adj."
+    }
+  }
+}

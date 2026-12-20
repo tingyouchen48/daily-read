@@ -1,0 +1,454 @@
+{
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "title": "Why a GPU Needs Thousands of Cores",
+  "hook_zh": "一片藍天，為什麼需要數千顆核心一起畫？",
+  "category": "Hardware",
+  "source_title": "CUDA C++ Best Practices Guide · NVIDIA",
+  "source_url": "https://docs.nvidia.com/cuda/archive/13.0.0/cuda-c-best-practices-guide/index.html",
+  "sentences": [
+    {
+      "en": "Imagine painting a blue sky with a million tiny dots.",
+      "zh": "想像用一百萬個小點畫一片藍天。",
+      "simple_en": "Think of a sky made of many dots."
+    },
+    {
+      "en": "You could hire one very fast painter.",
+      "zh": "你可以請一位動作飛快的畫家。",
+      "simple_en": "One person could paint very fast."
+    },
+    {
+      "en": "Or you could give a brush to thousands of people and let them work at the same time.",
+      "zh": "也可以發給幾千人每人一支畫筆，讓大家同時動手。",
+      "simple_en": "Many people could paint together."
+    },
+    {
+      "en": "A GPU takes the second approach.",
+      "zh": "GPU 採用第二種做法。",
+      "simple_en": "A GPU shares the work."
+    },
+    {
+      "en": "Many of its small cores can run the same set of steps on different pixels.",
+      "zh": "許多小核心能對不同的像素執行同一套步驟。",
+      "simple_en": "Many cores do similar work on different dots."
+    },
+    {
+      "en": "One works out the color near a cloud while another handles a patch of clear sky.",
+      "zh": "一個算出雲邊的顏色，另一個處理一小片晴空。",
+      "simple_en": "Each core can color a different area."
+    },
+    {
+      "en": "This works best when the jobs are alike.",
+      "zh": "各項工作相似時，這種方式最有效。",
+      "simple_en": "Similar jobs work well together."
+    },
+    {
+      "en": "If every painter has to wait for the last one to finish, extra brushes will hardly help.",
+      "zh": "如果每位畫家都得等前一位畫完，多幾支畫筆也幫不上什麼忙。",
+      "simple_en": "More painters cannot help much if they must take turns."
+    }
+  ],
+  "phrases": {
+    "at the same time": {
+      "zh": "同時",
+      "note": "表示動作並行。"
+    },
+    "works out": {
+      "zh": "計算出",
+      "note": "此處是算出顏色。",
+      "lemma": "work out"
+    },
+    "a patch of": {
+      "zh": "一小片",
+      "note": "形容一小塊區域。"
+    },
+    "wait for": {
+      "zh": "等待",
+      "note": "後面接等待的對象。"
+    }
+  },
+  "word_count": 97,
+  "reading_seconds": 49,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "alike": {
+      "lemma": "alike",
+      "zh": "相似的",
+      "pos": "adj."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "another": {
+      "lemma": "another",
+      "zh": "另一個",
+      "pos": "det."
+    },
+    "approach": {
+      "lemma": "approach",
+      "zh": "做法",
+      "pos": "n."
+    },
+    "are": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "best": {
+      "lemma": "well",
+      "zh": "最有效",
+      "pos": "adv."
+    },
+    "blue": {
+      "lemma": "blue",
+      "zh": "藍色的",
+      "pos": "adj."
+    },
+    "brush": {
+      "lemma": "brush",
+      "zh": "畫筆",
+      "pos": "n."
+    },
+    "brushes": {
+      "lemma": "brush",
+      "zh": "畫筆",
+      "pos": "n."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "clear": {
+      "lemma": "clear",
+      "zh": "晴朗的",
+      "pos": "adj."
+    },
+    "cloud": {
+      "lemma": "cloud",
+      "zh": "雲",
+      "pos": "n."
+    },
+    "color": {
+      "lemma": "color",
+      "zh": "顏色",
+      "pos": "n."
+    },
+    "cores": {
+      "lemma": "core",
+      "zh": "運算核心",
+      "pos": "n."
+    },
+    "could": {
+      "lemma": "could",
+      "zh": "能夠",
+      "pos": "aux."
+    },
+    "different": {
+      "lemma": "different",
+      "zh": "不同的",
+      "pos": "adj."
+    },
+    "dots": {
+      "lemma": "dot",
+      "zh": "小點",
+      "pos": "n."
+    },
+    "every": {
+      "lemma": "every",
+      "zh": "每個",
+      "pos": "det."
+    },
+    "extra": {
+      "lemma": "extra",
+      "zh": "額外的",
+      "pos": "adj."
+    },
+    "fast": {
+      "lemma": "fast",
+      "zh": "快的",
+      "pos": "adj."
+    },
+    "finish": {
+      "lemma": "finish",
+      "zh": "做完",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "give": {
+      "lemma": "give",
+      "zh": "給",
+      "pos": "v."
+    },
+    "gpu": {
+      "lemma": "gpu",
+      "zh": "圖形處理器",
+      "pos": "name"
+    },
+    "handles": {
+      "lemma": "handle",
+      "zh": "處理",
+      "pos": "v."
+    },
+    "hardly": {
+      "lemma": "hardly",
+      "zh": "幾乎不",
+      "pos": "adv."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "help": {
+      "lemma": "help",
+      "zh": "幫助",
+      "pos": "v."
+    },
+    "hire": {
+      "lemma": "hire",
+      "zh": "聘請",
+      "pos": "v."
+    },
+    "if": {
+      "lemma": "if",
+      "zh": "如果",
+      "pos": "conj."
+    },
+    "imagine": {
+      "lemma": "imagine",
+      "zh": "想像",
+      "pos": "v."
+    },
+    "its": {
+      "lemma": "its",
+      "zh": "它的",
+      "pos": "det."
+    },
+    "jobs": {
+      "lemma": "job",
+      "zh": "工作",
+      "pos": "n."
+    },
+    "last": {
+      "lemma": "last",
+      "zh": "前一位",
+      "pos": "adj."
+    },
+    "let": {
+      "lemma": "let",
+      "zh": "讓",
+      "pos": "v."
+    },
+    "many": {
+      "lemma": "many",
+      "zh": "許多",
+      "pos": "adj."
+    },
+    "million": {
+      "lemma": "million",
+      "zh": "百萬",
+      "pos": "n."
+    },
+    "near": {
+      "lemma": "near",
+      "zh": "靠近",
+      "pos": "prep."
+    },
+    "needs": {
+      "lemma": "need",
+      "zh": "需要",
+      "pos": "v."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "or": {
+      "lemma": "or",
+      "zh": "或者",
+      "pos": "conj."
+    },
+    "out": {
+      "lemma": "out",
+      "zh": "向外",
+      "pos": "adv."
+    },
+    "painter": {
+      "lemma": "painter",
+      "zh": "畫家",
+      "pos": "n."
+    },
+    "painting": {
+      "lemma": "paint",
+      "zh": "繪畫",
+      "pos": "v."
+    },
+    "patch": {
+      "lemma": "patch",
+      "zh": "一小片",
+      "pos": "n."
+    },
+    "people": {
+      "lemma": "person",
+      "zh": "人",
+      "pos": "n."
+    },
+    "pixels": {
+      "lemma": "pixel",
+      "zh": "像素",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "執行",
+      "pos": "v."
+    },
+    "same": {
+      "lemma": "same",
+      "zh": "相同的",
+      "pos": "adj."
+    },
+    "second": {
+      "lemma": "second",
+      "zh": "第二個",
+      "pos": "adj."
+    },
+    "set": {
+      "lemma": "set",
+      "zh": "一組",
+      "pos": "n."
+    },
+    "sky": {
+      "lemma": "sky",
+      "zh": "天空",
+      "pos": "n."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "steps": {
+      "lemma": "step",
+      "zh": "步驟",
+      "pos": "n."
+    },
+    "takes": {
+      "lemma": "take",
+      "zh": "採取",
+      "pos": "v."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "them": {
+      "lemma": "them",
+      "zh": "它們",
+      "pos": "pron."
+    },
+    "this": {
+      "lemma": "this",
+      "zh": "這個",
+      "pos": "det."
+    },
+    "thousands": {
+      "lemma": "thousand",
+      "zh": "數千",
+      "pos": "n."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間",
+      "pos": "n."
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "zh": "微小的",
+      "pos": "adj."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "very": {
+      "lemma": "very",
+      "zh": "非常",
+      "pos": "adv."
+    },
+    "wait": {
+      "lemma": "wait",
+      "zh": "等待",
+      "pos": "v."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "while": {
+      "lemma": "while",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "why": {
+      "lemma": "why",
+      "zh": "為什麼",
+      "pos": "adv."
+    },
+    "will": {
+      "lemma": "will",
+      "zh": "將會",
+      "pos": "aux."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "work": {
+      "lemma": "work",
+      "zh": "工作",
+      "pos": "v."
+    },
+    "works": {
+      "lemma": "work",
+      "zh": "計算；發揮作用",
+      "pos": "v."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    }
+  }
+}

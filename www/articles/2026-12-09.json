@@ -1,0 +1,428 @@
+{
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "title": "Why a Full SSD Slows Down",
+  "hook_zh": "硬碟快滿時，存一張照片為什麼得先搬家？",
+  "category": "Hardware",
+  "source_title": "SSD Over-provisioning",
+  "source_url": "https://www.kingston.com/en/blog/pc-performance/overprovisioning",
+  "sentences": [
+    {
+      "en": "You save a photo, and your nearly full SSD takes a little longer than usual.",
+      "zh": "你存了一張照片，快滿的 SSD 花的時間比平常長了一點。",
+      "simple_en": "Saving a photo takes more time on your full drive."
+    },
+    {
+      "en": "What is going on inside the drive?",
+      "zh": "硬碟裡正在發生什麼事？",
+      "simple_en": "Why does this happen?"
+    },
+    {
+      "en": "Picture a notebook where you can write one page at a time.",
+      "zh": "想像一本每次可以寫一頁的筆記本。",
+      "simple_en": "Think of writing on a single page."
+    },
+    {
+      "en": "There is just one catch.",
+      "zh": "只是有個麻煩。",
+      "simple_en": "There is one problem."
+    },
+    {
+      "en": "To erase anything, you must clear a whole group of pages at once.",
+      "zh": "想擦掉任何內容，都得一次清空一整組頁面。",
+      "simple_en": "You have to erase many pages together."
+    },
+    {
+      "en": "An SSD works much like that.",
+      "zh": "SSD 的運作方式也很類似。",
+      "simple_en": "A drive has a similar rule."
+    },
+    {
+      "en": "When empty pages run low, the drive may have to move good data before it can erase a group.",
+      "zh": "空白頁面快用完時，硬碟可能得先搬走還有用的資料，才能清除整組頁面。",
+      "simple_en": "The drive may need to move data to make space."
+    },
+    {
+      "en": "That extra work can slow down a write.",
+      "zh": "這些額外的工作可能拖慢寫入速度。",
+      "simple_en": "Moving data takes time."
+    },
+    {
+      "en": "A little free space gives the drive room to work.",
+      "zh": "留點空間，硬碟就有餘裕整理資料。",
+      "simple_en": "Free space helps the drive."
+    }
+  ],
+  "phrases": {
+    "going on": {
+      "zh": "正在發生",
+      "note": "指當下的情況。",
+      "lemma": "go on"
+    },
+    "at a time": {
+      "zh": "每次",
+      "note": "強調一次處理的數量。"
+    },
+    "at once": {
+      "zh": "一次全部",
+      "note": "指同時完成。"
+    },
+    "run low": {
+      "zh": "快要用完",
+      "note": "表示剩下的量很少。"
+    },
+    "slow down": {
+      "zh": "使變慢",
+      "note": "此處指拖慢寫入。"
+    }
+  },
+  "word_count": 95,
+  "reading_seconds": 48,
+  "glossary": {
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "an": {
+      "lemma": "an",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "anything": {
+      "lemma": "anything",
+      "zh": "任何東西",
+      "pos": "pron."
+    },
+    "at": {
+      "lemma": "at",
+      "zh": "在",
+      "pos": "prep."
+    },
+    "before": {
+      "lemma": "before",
+      "zh": "在……之前",
+      "pos": "prep."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "catch": {
+      "lemma": "catch",
+      "zh": "麻煩之處",
+      "pos": "n."
+    },
+    "clear": {
+      "lemma": "clear",
+      "zh": "清除",
+      "pos": "v."
+    },
+    "data": {
+      "lemma": "data",
+      "zh": "資料",
+      "pos": "n."
+    },
+    "down": {
+      "lemma": "down",
+      "zh": "往下",
+      "pos": "adv."
+    },
+    "drive": {
+      "lemma": "drive",
+      "zh": "硬碟",
+      "pos": "n."
+    },
+    "empty": {
+      "lemma": "empty",
+      "zh": "空白的",
+      "pos": "adj."
+    },
+    "erase": {
+      "lemma": "erase",
+      "zh": "清除",
+      "pos": "v."
+    },
+    "extra": {
+      "lemma": "extra",
+      "zh": "額外的",
+      "pos": "adj."
+    },
+    "free": {
+      "lemma": "free",
+      "zh": "可用的",
+      "pos": "adj."
+    },
+    "full": {
+      "lemma": "full",
+      "zh": "滿的",
+      "pos": "adj."
+    },
+    "gives": {
+      "lemma": "give",
+      "zh": "給予",
+      "pos": "v."
+    },
+    "going": {
+      "lemma": "go",
+      "zh": "發生",
+      "pos": "v."
+    },
+    "good": {
+      "lemma": "good",
+      "zh": "仍有效的",
+      "pos": "adj."
+    },
+    "group": {
+      "lemma": "group",
+      "zh": "一組",
+      "pos": "n."
+    },
+    "have": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "inside": {
+      "lemma": "inside",
+      "zh": "在……內",
+      "pos": "prep."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "longer": {
+      "lemma": "long",
+      "zh": "更久",
+      "pos": "adv."
+    },
+    "low": {
+      "lemma": "low",
+      "zh": "剩下不多的",
+      "pos": "adj."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "move": {
+      "lemma": "move",
+      "zh": "移動",
+      "pos": "v."
+    },
+    "much": {
+      "lemma": "much",
+      "zh": "很大程度",
+      "pos": "adv."
+    },
+    "must": {
+      "lemma": "must",
+      "zh": "必須",
+      "pos": "aux."
+    },
+    "nearly": {
+      "lemma": "near",
+      "zh": "幾乎",
+      "pos": "adv."
+    },
+    "notebook": {
+      "lemma": "notebook",
+      "zh": "筆記本",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "once": {
+      "lemma": "once",
+      "zh": "一次",
+      "pos": "adv."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "page": {
+      "lemma": "page",
+      "zh": "頁面",
+      "pos": "n."
+    },
+    "pages": {
+      "lemma": "page",
+      "zh": "頁面",
+      "pos": "n."
+    },
+    "photo": {
+      "lemma": "photo",
+      "zh": "照片",
+      "pos": "n."
+    },
+    "picture": {
+      "lemma": "picture",
+      "zh": "想像",
+      "pos": "v."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "跑",
+      "pos": "v."
+    },
+    "save": {
+      "lemma": "save",
+      "zh": "儲存",
+      "pos": "v."
+    },
+    "slow": {
+      "lemma": "slow",
+      "zh": "使變慢",
+      "pos": "v."
+    },
+    "slows": {
+      "lemma": "slow",
+      "zh": "變慢",
+      "pos": "v."
+    },
+    "space": {
+      "lemma": "space",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "ssd": {
+      "lemma": "ssd",
+      "zh": "固態硬碟",
+      "pos": "name"
+    },
+    "takes": {
+      "lemma": "take",
+      "zh": "花費",
+      "pos": "v."
+    },
+    "than": {
+      "lemma": "than",
+      "zh": "比",
+      "pos": "prep."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "there": {
+      "lemma": "there",
+      "zh": "那裡",
+      "pos": "adv."
+    },
+    "time": {
+      "lemma": "time",
+      "zh": "時間",
+      "pos": "n."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "usual": {
+      "lemma": "usual",
+      "zh": "平常的",
+      "pos": "adj."
+    },
+    "what": {
+      "lemma": "what",
+      "zh": "什麼",
+      "pos": "pron."
+    },
+    "when": {
+      "lemma": "when",
+      "zh": "當……時",
+      "pos": "conj."
+    },
+    "where": {
+      "lemma": "where",
+      "zh": "哪裡",
+      "pos": "pron."
+    },
+    "whole": {
+      "lemma": "whole",
+      "zh": "整個的",
+      "pos": "adj."
+    },
+    "why": {
+      "lemma": "why",
+      "zh": "為什麼",
+      "pos": "adv."
+    },
+    "work": {
+      "lemma": "work",
+      "zh": "工作",
+      "pos": "n."
+    },
+    "works": {
+      "lemma": "work",
+      "zh": "運作",
+      "pos": "v."
+    },
+    "write": {
+      "lemma": "write",
+      "zh": "寫入；一次寫入操作",
+      "pos": "v. / n."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}

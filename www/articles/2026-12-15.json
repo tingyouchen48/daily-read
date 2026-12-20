@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "title": "A New Skill in 8GB",
+  "hook_zh": "只有 8GB 顯示記憶體，也能教模型新本事嗎？",
+  "category": "AI",
+  "source_title": "Making LLMs even more accessible with bitsandbytes",
+  "source_url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes",
+  "sentences": [
+    {
+      "en": "Say you want a small AI model to write like a pirate.",
+      "zh": "假設你想讓小型 AI 模型用海盜的口吻寫作。",
+      "simple_en": "You want an AI to sound like a pirate."
+    },
+    {
+      "en": "Your card has just 8GB of VRAM.",
+      "zh": "你的顯示卡只有 8GB 顯示記憶體。",
+      "simple_en": "Your graphics card has limited memory."
+    },
+    {
+      "en": "Do you have to train the whole model again?",
+      "zh": "你得把整個模型重新訓練一遍嗎？",
+      "simple_en": "Must the full model learn again?"
+    },
+    {
+      "en": "With LoRA, you can leave the main weights alone.",
+      "zh": "使用 LoRA 時，你可以讓主要權重保持原樣。",
+      "simple_en": "LoRA keeps the original numbers fixed."
+    },
+    {
+      "en": "Think of a book with a few notes in the margins.",
+      "zh": "想像一本頁邊寫了幾條筆記的書。",
+      "simple_en": "Picture a book with notes on the sides."
+    },
+    {
+      "en": "Only the notes change as you teach the model.",
+      "zh": "教模型的時候，只有筆記會改變。",
+      "simple_en": "Training changes only the extra parts."
+    },
+    {
+      "en": "A method called QLoRA also stores the main weights in four bits each.",
+      "zh": "還有一種叫 QLoRA 的方法，用四個位元儲存每個主要權重。",
+      "simple_en": "QLoRA also makes the main model smaller."
+    },
+    {
+      "en": "That can leave enough room for a short training run with a small model.",
+      "zh": "這可能就能騰出足夠空間，讓小模型跑一輪短訓練。",
+      "simple_en": "A small model may now fit for training."
+    },
+    {
+      "en": "Long examples still eat up memory, so start small.",
+      "zh": "長範例還是很吃記憶體，所以先從短的開始。",
+      "simple_en": "Try short examples first to save memory."
+    }
+  ],
+  "phrases": {
+    "have to": {
+      "zh": "必須",
+      "note": "表示必要性。"
+    },
+    "think of": {
+      "zh": "想像一下",
+      "note": "用來引入比喻。"
+    },
+    "a few": {
+      "zh": "幾個",
+      "note": "用來修飾可數名詞。"
+    },
+    "eat up": {
+      "zh": "大量消耗",
+      "note": "形容很快用光資源。"
+    },
+    "start small": {
+      "zh": "從小規模開始",
+      "note": "先試簡單短小的例子。"
+    }
+  },
+  "word_count": 93,
+  "reading_seconds": 47,
+  "glossary": {
+    "8gb": {
+      "lemma": "8gb",
+      "zh": "8GB（記憶體容量）",
+      "pos": "n."
+    },
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "again": {
+      "lemma": "again",
+      "zh": "再次",
+      "pos": "adv."
+    },
+    "ai": {
+      "lemma": "ai",
+      "zh": "人工智慧",
+      "pos": "name"
+    },
+    "alone": {
+      "lemma": "alone",
+      "zh": "保持原狀",
+      "pos": "adv."
+    },
+    "also": {
+      "lemma": "also",
+      "zh": "也",
+      "pos": "adv."
+    },
+    "as": {
+      "lemma": "as",
+      "zh": "如同",
+      "pos": "prep."
+    },
+    "bits": {
+      "lemma": "bit",
+      "zh": "位元",
+      "pos": "n."
+    },
+    "book": {
+      "lemma": "book",
+      "zh": "書",
+      "pos": "n."
+    },
+    "called": {
+      "lemma": "call",
+      "zh": "被稱為",
+      "pos": "v."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "card": {
+      "lemma": "card",
+      "zh": "顯示卡",
+      "pos": "n."
+    },
+    "change": {
+      "lemma": "change",
+      "zh": "變化",
+      "pos": "n."
+    },
+    "do": {
+      "lemma": "do",
+      "zh": "做",
+      "pos": "v."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "eat": {
+      "lemma": "eat",
+      "zh": "吃掉",
+      "pos": "v."
+    },
+    "enough": {
+      "lemma": "enough",
+      "zh": "足夠地",
+      "pos": "adv."
+    },
+    "examples": {
+      "lemma": "example",
+      "zh": "範例",
+      "pos": "n."
+    },
+    "few": {
+      "lemma": "few",
+      "zh": "幾個",
+      "pos": "det."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "four": {
+      "lemma": "four",
+      "zh": "四",
+      "pos": "num."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "have": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "in": {
+      "lemma": "in",
+      "zh": "在……裡",
+      "pos": "prep."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "leave": {
+      "lemma": "leave",
+      "zh": "使維持；留下",
+      "pos": "v."
+    },
+    "like": {
+      "lemma": "like",
+      "zh": "像",
+      "pos": "prep."
+    },
+    "long": {
+      "lemma": "long",
+      "zh": "長的",
+      "pos": "adj."
+    },
+    "lora": {
+      "lemma": "lora",
+      "zh": "低秩適應技術",
+      "pos": "name"
+    },
+    "main": {
+      "lemma": "main",
+      "zh": "主要的",
+      "pos": "adj."
+    },
+    "margins": {
+      "lemma": "margin",
+      "zh": "書頁空白處",
+      "pos": "n."
+    },
+    "memory": {
+      "lemma": "memory",
+      "zh": "記憶體",
+      "pos": "n."
+    },
+    "method": {
+      "lemma": "method",
+      "zh": "方法",
+      "pos": "n."
+    },
+    "model": {
+      "lemma": "model",
+      "zh": "人工智慧模型",
+      "pos": "n."
+    },
+    "new": {
+      "lemma": "new",
+      "zh": "新的",
+      "pos": "adj."
+    },
+    "notes": {
+      "lemma": "note",
+      "zh": "筆記",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "only": {
+      "lemma": "only",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "pirate": {
+      "lemma": "pirate",
+      "zh": "海盜",
+      "pos": "n."
+    },
+    "qlora": {
+      "lemma": "qlora",
+      "zh": "量化低秩適應技術",
+      "pos": "name"
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "一次訓練",
+      "pos": "n."
+    },
+    "say": {
+      "lemma": "say",
+      "zh": "假設",
+      "pos": "v."
+    },
+    "short": {
+      "lemma": "short",
+      "zh": "短的",
+      "pos": "adj."
+    },
+    "skill": {
+      "lemma": "skill",
+      "zh": "能力",
+      "pos": "n."
+    },
+    "small": {
+      "lemma": "small",
+      "zh": "小規模的",
+      "pos": "adj."
+    },
+    "so": {
+      "lemma": "so",
+      "zh": "所以",
+      "pos": "conj."
+    },
+    "start": {
+      "lemma": "start",
+      "zh": "開始",
+      "pos": "v."
+    },
+    "still": {
+      "lemma": "still",
+      "zh": "仍然",
+      "pos": "adv."
+    },
+    "stores": {
+      "lemma": "store",
+      "zh": "儲存",
+      "pos": "v."
+    },
+    "teach": {
+      "lemma": "teach",
+      "zh": "教",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "think": {
+      "lemma": "think",
+      "zh": "想像",
+      "pos": "v."
+    },
+    "to": {
+      "lemma": "to",
+      "zh": "向",
+      "pos": "prep."
+    },
+    "train": {
+      "lemma": "train",
+      "zh": "訓練",
+      "pos": "v."
+    },
+    "training": {
+      "lemma": "train",
+      "zh": "訓練",
+      "pos": "n."
+    },
+    "up": {
+      "lemma": "up",
+      "zh": "向上",
+      "pos": "adv."
+    },
+    "vram": {
+      "lemma": "vram",
+      "zh": "顯示記憶體",
+      "pos": "name"
+    },
+    "want": {
+      "lemma": "want",
+      "zh": "想要",
+      "pos": "v."
+    },
+    "weights": {
+      "lemma": "weight",
+      "zh": "模型權重",
+      "pos": "n."
+    },
+    "whole": {
+      "lemma": "whole",
+      "zh": "整個的",
+      "pos": "adj."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "write": {
+      "lemma": "write",
+      "zh": "寫",
+      "pos": "v."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}
