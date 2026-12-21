@@ -237,12 +237,13 @@ test('simple mode has offline definitions for every starter token and speaks the
 
 test('review cards preserve the first context, escape markup, and cap the session at three',()=>{
   const {run,node,widgets,speech}=readerUI();
-  run(`current={...article,title:'<img onerror="bad">'}; translated('hiss',article.glossary.hiss,article.sentences[0])`);
+  run(`articles=[article,...articles.filter(a=>a.id!==article.id)];
+    current={...article,title:'<img onerror="bad">'}; translated('hiss',article.glossary.hiss,article.sentences[0])`);
   const w=run('book.hiss');
   assert.equal(w.srsStage,0);
   assert.equal(Date.parse(w.nextReviewAt)-Date.parse(w.lastSeen),86400000);
   assert.equal(w.exampleZh,read('2026-12-20').sentences[0].zh);
-  assert.equal(widgets.at(-1).headline,read('index')[0].title);
+  assert.equal(widgets.at(-1).headline,read('2026-12-20').title);
   run(`current={...article,date:'2026-12-19'}; translated('hiss',article.glossary.hiss,{en:'A hiss!',zh:'<script>'})`);
   assert.match(node('#panel').innerHTML,/id="definition" hidden/);
   assert.doesNotMatch(node('#panel').innerHTML,/<img|<script>/);
