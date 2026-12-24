@@ -1,0 +1,424 @@
+{
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "title": "Four Bits for a Big Idea",
+  "hook_zh": "把模型裡的數字變小，筆電也能跑大模型嗎？",
+  "category": "AI",
+  "source_title": "Making LLMs even more accessible with bitsandbytes",
+  "source_url": "https://huggingface.co/blog/4bit-transformers-bitsandbytes",
+  "sentences": [
+    {
+      "en": "Your laptop has room for a movie, but can it run a language model?",
+      "zh": "筆電放得下一部電影，但跑得動語言模型嗎？",
+      "simple_en": "Can your laptop handle an AI model?"
+    },
+    {
+      "en": "One big limit is memory.",
+      "zh": "記憶體是一大限制。",
+      "simple_en": "Memory can be a problem."
+    },
+    {
+      "en": "A model stores billions of numbers called weights.",
+      "zh": "模型儲存了數十億個稱為權重的數字。",
+      "simple_en": "A model holds many numbers."
+    },
+    {
+      "en": "Imagine writing each number on a tiny card.",
+      "zh": "想像你把每個數字寫在一張小卡片上。",
+      "simple_en": "Think of one card for each number."
+    },
+    {
+      "en": "With four bits, you get just sixteen possible marks on each card.",
+      "zh": "用四個位元，每張卡片只能有十六種不同的記號。",
+      "simple_en": "Four bits give you sixteen choices."
+    },
+    {
+      "en": "You pick a nearby value and keep its mark instead of the full number.",
+      "zh": "你選個接近的值，只留下它的記號來代替完整數字。",
+      "simple_en": "Save a short code for a similar value."
+    },
+    {
+      "en": "This trick is called 4-bit quantization.",
+      "zh": "這個技巧叫做四位元量化。",
+      "simple_en": "We call this 4-bit quantization."
+    },
+    {
+      "en": "The model may lose a little detail, but its weights take up much less space.",
+      "zh": "模型可能損失一點細節，但權重佔用的空間會小很多。",
+      "simple_en": "The weights get smaller and may be less exact."
+    },
+    {
+      "en": "Suddenly, a model that was too big can fit on your laptop.",
+      "zh": "原本太大的模型，這下可能就能在筆電上跑了。",
+      "simple_en": "Now your laptop may have enough memory."
+    }
+  ],
+  "phrases": {
+    "has room for": {
+      "zh": "有空間放得下",
+      "note": "room 在此指可用空間。",
+      "lemma": "have room for"
+    },
+    "instead of": {
+      "zh": "代替",
+      "note": "後面接名詞或動名詞。"
+    },
+    "take up": {
+      "zh": "佔用",
+      "note": "可以指時間或空間。"
+    },
+    "a little": {
+      "zh": "一點點",
+      "note": "修飾不可數名詞。"
+    }
+  },
+  "word_count": 94,
+  "reading_seconds": 47,
+  "glossary": {
+    "4-bit": {
+      "lemma": "4-bit",
+      "zh": "四位元的",
+      "pos": "adj."
+    },
+    "a": {
+      "lemma": "a",
+      "zh": "一個",
+      "pos": "det."
+    },
+    "and": {
+      "lemma": "and",
+      "zh": "和",
+      "pos": "conj."
+    },
+    "big": {
+      "lemma": "big",
+      "zh": "大的",
+      "pos": "adj."
+    },
+    "billions": {
+      "lemma": "billion",
+      "zh": "數十億",
+      "pos": "n."
+    },
+    "bits": {
+      "lemma": "bit",
+      "zh": "位元",
+      "pos": "n."
+    },
+    "but": {
+      "lemma": "but",
+      "zh": "但是",
+      "pos": "conj."
+    },
+    "called": {
+      "lemma": "call",
+      "zh": "被稱為",
+      "pos": "v."
+    },
+    "can": {
+      "lemma": "can",
+      "zh": "可以",
+      "pos": "aux."
+    },
+    "card": {
+      "lemma": "card",
+      "zh": "卡片",
+      "pos": "n."
+    },
+    "detail": {
+      "lemma": "detail",
+      "zh": "細節",
+      "pos": "n."
+    },
+    "each": {
+      "lemma": "each",
+      "zh": "每一個",
+      "pos": "det."
+    },
+    "fit": {
+      "lemma": "fit",
+      "zh": "放得下",
+      "pos": "v."
+    },
+    "for": {
+      "lemma": "for",
+      "zh": "為了",
+      "pos": "prep."
+    },
+    "four": {
+      "lemma": "four",
+      "zh": "四",
+      "pos": "num."
+    },
+    "full": {
+      "lemma": "full",
+      "zh": "完整的",
+      "pos": "adj."
+    },
+    "get": {
+      "lemma": "get",
+      "zh": "可以使用",
+      "pos": "v."
+    },
+    "has": {
+      "lemma": "have",
+      "zh": "有",
+      "pos": "v."
+    },
+    "idea": {
+      "lemma": "idea",
+      "zh": "點子",
+      "pos": "n."
+    },
+    "imagine": {
+      "lemma": "imagine",
+      "zh": "想像",
+      "pos": "v."
+    },
+    "instead": {
+      "lemma": "instead",
+      "zh": "反而",
+      "pos": "adv."
+    },
+    "is": {
+      "lemma": "be",
+      "zh": "是",
+      "pos": "v."
+    },
+    "it": {
+      "lemma": "it",
+      "zh": "它",
+      "pos": "pron."
+    },
+    "its": {
+      "lemma": "its",
+      "zh": "它的",
+      "pos": "det."
+    },
+    "just": {
+      "lemma": "just",
+      "zh": "只有",
+      "pos": "adv."
+    },
+    "keep": {
+      "lemma": "keep",
+      "zh": "保留",
+      "pos": "v."
+    },
+    "language": {
+      "lemma": "language",
+      "zh": "語言",
+      "pos": "n."
+    },
+    "laptop": {
+      "lemma": "laptop",
+      "zh": "筆記型電腦",
+      "pos": "n."
+    },
+    "less": {
+      "lemma": "less",
+      "zh": "較少",
+      "pos": "adv."
+    },
+    "limit": {
+      "lemma": "limit",
+      "zh": "限制",
+      "pos": "n."
+    },
+    "little": {
+      "lemma": "little",
+      "zh": "小的",
+      "pos": "adj."
+    },
+    "lose": {
+      "lemma": "lose",
+      "zh": "失去",
+      "pos": "v."
+    },
+    "mark": {
+      "lemma": "mark",
+      "zh": "記號",
+      "pos": "n."
+    },
+    "marks": {
+      "lemma": "mark",
+      "zh": "記號；編碼",
+      "pos": "n."
+    },
+    "may": {
+      "lemma": "may",
+      "zh": "可能",
+      "pos": "aux."
+    },
+    "memory": {
+      "lemma": "memory",
+      "zh": "記憶體",
+      "pos": "n."
+    },
+    "model": {
+      "lemma": "model",
+      "zh": "模型",
+      "pos": "n."
+    },
+    "movie": {
+      "lemma": "movie",
+      "zh": "電影",
+      "pos": "n."
+    },
+    "much": {
+      "lemma": "much",
+      "zh": "很大程度",
+      "pos": "adv."
+    },
+    "nearby": {
+      "lemma": "nearby",
+      "zh": "接近的",
+      "pos": "adj."
+    },
+    "number": {
+      "lemma": "number",
+      "zh": "數字",
+      "pos": "n."
+    },
+    "numbers": {
+      "lemma": "number",
+      "zh": "數字",
+      "pos": "n."
+    },
+    "of": {
+      "lemma": "of",
+      "zh": "的",
+      "pos": "prep."
+    },
+    "on": {
+      "lemma": "on",
+      "zh": "在……上",
+      "pos": "prep."
+    },
+    "one": {
+      "lemma": "one",
+      "zh": "一",
+      "pos": "num."
+    },
+    "pick": {
+      "lemma": "pick",
+      "zh": "挑選",
+      "pos": "v."
+    },
+    "possible": {
+      "lemma": "possible",
+      "zh": "可能的",
+      "pos": "adj."
+    },
+    "quantization": {
+      "lemma": "quantization",
+      "zh": "量化",
+      "pos": "n."
+    },
+    "room": {
+      "lemma": "room",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "run": {
+      "lemma": "run",
+      "zh": "執行",
+      "pos": "v."
+    },
+    "sixteen": {
+      "lemma": "sixteen",
+      "zh": "十六",
+      "pos": "num."
+    },
+    "space": {
+      "lemma": "space",
+      "zh": "空間",
+      "pos": "n."
+    },
+    "stores": {
+      "lemma": "store",
+      "zh": "儲存",
+      "pos": "v."
+    },
+    "suddenly": {
+      "lemma": "sudden",
+      "zh": "突然",
+      "pos": "adv."
+    },
+    "take": {
+      "lemma": "take",
+      "zh": "採取",
+      "pos": "v."
+    },
+    "that": {
+      "lemma": "that",
+      "zh": "那個",
+      "pos": "det."
+    },
+    "the": {
+      "lemma": "the",
+      "zh": "這個（特指）",
+      "pos": "det."
+    },
+    "this": {
+      "lemma": "this",
+      "zh": "這個",
+      "pos": "det."
+    },
+    "tiny": {
+      "lemma": "tiny",
+      "zh": "微小的",
+      "pos": "adj."
+    },
+    "too": {
+      "lemma": "too",
+      "zh": "太",
+      "pos": "adv."
+    },
+    "trick": {
+      "lemma": "trick",
+      "zh": "技巧",
+      "pos": "n."
+    },
+    "up": {
+      "lemma": "up",
+      "zh": "向上",
+      "pos": "adv."
+    },
+    "value": {
+      "lemma": "value",
+      "zh": "數值",
+      "pos": "n."
+    },
+    "was": {
+      "lemma": "be",
+      "zh": "當時是",
+      "pos": "v."
+    },
+    "weights": {
+      "lemma": "weight",
+      "zh": "模型權重",
+      "pos": "n."
+    },
+    "with": {
+      "lemma": "with",
+      "zh": "帶有",
+      "pos": "prep."
+    },
+    "writing": {
+      "lemma": "write",
+      "zh": "寫下",
+      "pos": "v."
+    },
+    "you": {
+      "lemma": "you",
+      "zh": "你",
+      "pos": "pron."
+    },
+    "your": {
+      "lemma": "your",
+      "zh": "你的",
+      "pos": "det."
+    }
+  }
+}
