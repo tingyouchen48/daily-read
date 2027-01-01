@@ -1,5 +1,14 @@
 [
   {
+    "id": "2027-01-01",
+    "date": "2027-01-01",
+    "title": "A New Skill in 8GB",
+    "hook_zh": "只有 8GB 顯示記憶體，也能教模型新本事嗎？",
+    "category": "AI",
+    "word_count": 93,
+    "reading_seconds": 47
+  },
+  {
     "id": "2026-12-31",
     "date": "2026-12-31",
     "title": "The Click Under Your Finger",
